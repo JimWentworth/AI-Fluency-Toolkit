@@ -4,6 +4,10 @@ Version 0.2 · December 6, 2026 · Working draft, not a policy or tested release
 ## What you are building
 A reusable institutional environment for educational development, independent of any particular AI vendor. Complete it once, maintain it centrally, and extend it with task-specific resources. Use it without AI as a design handbook or with AI as a project setup.
 
+## Interactive context builder
+
+Use [Define your context](index.html) to work through six guided decisions, review unresolved fields, and download a locally supplied draft project kit as a ZIP or individual documents. You can also save and resume a JSON session. Entries are processed in the browser and are not automatically stored or sent to an AI service. Review all facts, permissions and requirements locally before using the exported materials.
+
 ## 1. Learn the three layers
 | Layer | Function | Example |
 |---|---|---|

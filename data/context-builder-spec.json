@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "steps": [
+    {
+      "id": "profile",
+      "title": "Describe your institution",
+      "purpose": "Establish who the resources serve and the conditions in which they will be used.",
+      "action": "Consult a program lead or public institutional information. Record only information appropriate to share with an AI tool.",
+      "fields": [
+        {
+          "id": "institution",
+          "label": "Institution or unit name",
+          "type": "text",
+          "placeholder": "e.g. Center for Teaching and Learning",
+          "key": true
+        },
+        {
+          "id": "audience",
+          "label": "Primary audiences",
+          "type": "textarea",
+          "placeholder": "Faculty, instructors, students, staff; disciplines and experience levels",
+          "key": true
+        },
+        {
+          "id": "need",
+          "label": "Educational needs and priorities",
+          "type": "textarea",
+          "placeholder": "What problems or opportunities are you addressing?",
+          "key": true
+        },
+        {
+          "id": "capacity",
+          "label": "Resources and constraints",
+          "type": "textarea",
+          "placeholder": "Staff time, budget, connectivity, accessibility, delivery modes"
+        },
+        {
+          "id": "profileSource",
+          "label": "Source or responsible reviewer",
+          "type": "textarea",
+          "placeholder": "Public strategic plan URL, program owner, date; omit sensitive names"
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "title": "Establish your educational purpose",
+      "purpose": "Make learning and informed judgment the foundation, not AI adoption.",
+      "action": "Use the faculty engagement framework to articulate your local purpose. Do not equate participation or frequent use with learning.",
+      "fields": [
+        {
+          "id": "goals",
+          "label": "Intended learning outcomes",
+          "type": "textarea",
+          "placeholder": "What should educators and students know, do and judge?",
+          "key": true
+        },
+        {
+          "id": "stance",
+          "label": "Approach to AI use",
+          "type": "select",
+          "options": [
+            [
+              "",
+              "Not yet decided"
+            ],
+            [
+              "judgment",
+              "Informed judgment; AI-free, limited-AI and AI-enabled approaches all legitimate"
+            ],
+            [
+              "bounded",
+              "Informed judgment with explicitly bounded approved use"
+            ],
+            [
+              "manual",
+              "Begin with a manual / AI-free development process"
+            ]
+          ],
+          "key": true
+        },
+        {
+          "id": "evidence",
+          "label": "How will you recognize success?",
+          "type": "textarea",
+          "placeholder": "Examples of reasoning, aligned assessment, evidence of learning; participation alone is insufficient",
+          "key": true
+        },
+        {
+          "id": "principleSource",
+          "label": "Relevant principles or sources",
+          "type": "textarea",
+          "placeholder": "Framework, local educational principles, discipline requirements"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "Identify technology and governance",
+      "purpose": "Determine which environments can be used, with which information, and under what conditions.",
+      "action": "Consult the appropriate campus authorities before authorizing a use. Unknown means unknown; do not enter restricted data or assume campus availability establishes permission.",
+      "fields": [
+        {
+          "id": "tools",
+          "label": "Tools and deployment arrangements",
+          "type": "textarea",
+          "placeholder": "Independently accessed vendor, institution-managed platform, campus-hosted; note approval status",
+          "key": true
+        },
+        {
+          "id": "dataRules",
+          "label": "Data handling and authorization boundaries",
+          "type": "textarea",
+          "placeholder": "What information is allowed or restricted? Who can confirm?",
+          "key": true
+        },
+        {
+          "id": "policies",
+          "label": "Relevant local policies and requirements",
+          "type": "textarea",
+          "placeholder": "Privacy, security, accessibility, academic integrity, copyright, procurement"
+        },
+        {
+          "id": "support",
+          "label": "Support and infrastructure",
+          "type": "textarea",
+          "placeholder": "Consultation, authentication, hosting, licensing, maintenance, alternatives"
+        },
+        {
+          "id": "governanceSource",
+          "label": "Sources / authority / date",
+          "type": "textarea",
+          "placeholder": "Public policy links or office responsible for confirmation",
+          "key": true
+        }
+      ]
+    },
+    {
+      "id": "branding",
+      "title": "Define visual and accessibility context",
+      "purpose": "Establish reusable design tokens and accessibility requirements without prescribing a single layout.",
+      "action": "Use locally approved brand sources. Preview the selected colors; a contrast calculation is not a complete accessibility audit.",
+      "fields": [
+        {
+          "id": "primary",
+          "label": "Primary color (hex)",
+          "type": "text",
+          "placeholder": "#13294B",
+          "color": true
+        },
+        {
+          "id": "accent",
+          "label": "Accent color (hex)",
+          "type": "text",
+          "placeholder": "#FF5F05",
+          "color": true
+        },
+        {
+          "id": "headings",
+          "label": "Heading font",
+          "type": "text",
+          "placeholder": "Approved family or system-ui"
+        },
+        {
+          "id": "bodyFont",
+          "label": "Body font",
+          "type": "text",
+          "placeholder": "Approved family or system-ui"
+        },
+        {
+          "id": "brandSource",
+          "label": "Brand sources and mark/font restrictions",
+          "type": "textarea",
+          "placeholder": "Official source, approved assets, hosting or license limits"
+        },
+        {
+          "id": "accessibility",
+          "label": "Accessibility requirements and review process",
+          "type": "textarea",
+          "placeholder": "Local requirements; keyboard, screen reader, contrast, captions, alternatives, reviewer",
+          "key": true
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "Define instructional quality standards",
+      "purpose": "Set criteria against which drafts can be evaluated before generating materials.",
+      "action": "Start from learning objectives and intellectual work. Specify non-negotiable quality requirements, leaving layout and pedagogical representations flexible.",
+      "fields": [
+        {
+          "id": "alignment",
+          "label": "Instructional design and alignment requirements",
+          "type": "textarea",
+          "placeholder": "Observable outcomes, practice, feedback, assessment, learner agency",
+          "key": true
+        },
+        {
+          "id": "depth",
+          "label": "Instructional depth and evidence standards",
+          "type": "textarea",
+          "placeholder": "What should explanations accomplish? How will claims and examples be checked?",
+          "key": true
+        },
+        {
+          "id": "formats",
+          "label": "Delivery and format requirements",
+          "type": "textarea",
+          "placeholder": "LMS, accessible HTML, editable sources, media, completion and assessment"
+        },
+        {
+          "id": "reviewers",
+          "label": "Review, ownership and maintenance",
+          "type": "textarea",
+          "placeholder": "Who reviews accuracy, accessibility, rights and release? How will versions be maintained?",
+          "key": true
+        }
+      ]
+    },
+    {
+      "id": "instructions",
+      "title": "Establish operating instructions",
+      "purpose": "Separate how an AI assistant should work from the reference context it receives.",
+      "action": "Review the shared master instructions and choose how collaborators should handle uncertainty and revision. Local facts remain reference context, not commands.",
+      "fields": [
+        {
+          "id": "workflow",
+          "label": "Preferred collaboration process",
+          "type": "select",
+          "options": [
+            [
+              "",
+              "Not yet decided"
+            ],
+            [
+              "staged",
+              "Plan → draft → critique → human decision → revise"
+            ],
+            [
+              "small",
+              "Work in small reviewed batches; obtain approval before scaling"
+            ],
+            [
+              "manual",
+              "Use the same review process manually; no AI required"
+            ]
+          ],
+          "key": true
+        },
+        {
+          "id": "approval",
+          "label": "Human decision and release boundaries",
+          "type": "textarea",
+          "placeholder": "Which decisions require review? Who approves publication?",
+          "key": true
+        },
+        {
+          "id": "open",
+          "label": "Unresolved decisions or questions",
+          "type": "textarea",
+          "placeholder": "Missing sources, permissions, decisions, or dependencies"
+        },
+        {
+          "id": "owner",
+          "label": "Context owner or responsible role",
+          "type": "text",
+          "placeholder": "e.g. educational development lead (role, not personal data)",
+          "key": true
+        },
+        {
+          "id": "reviewDate",
+          "label": "Local review date (if known)",
+          "type": "date"
+        }
+      ]
+    }
+  ],
+  "stanceLabels": {
+    "": "Not yet decided",
+    "judgment": "Informed judgment; AI-free, limited-AI and AI-enabled approaches all legitimate",
+    "bounded": "Informed judgment with explicitly bounded approved use",
+    "manual": "Begin with a manual / AI-free development process"
+  },
+  "workflowLabels": {
+    "": "Not yet decided",
+    "staged": "Plan → draft → critique → human decision → revise",
+    "small": "Work in small reviewed batches; obtain approval before scaling",
+    "manual": "Use the same review process manually; no AI required"
+  }
+}

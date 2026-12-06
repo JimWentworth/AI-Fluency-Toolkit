@@ -35,8 +35,8 @@
       "id": "starter-kit",
       "title": "Institutional starter kit",
       "status": "draft",
-      "path": "starter-kit/START-HERE.md",
-      "note": "Editable v0.2 source aligned with judgment-centered framework; human review and environment tests pending."
+      "path": "starter-kit/index.html",
+      "note": "Interactive Define your context builder: six guided decisions, local session import/export, individual editable documents and ZIP draft package. Core output and archive checks passed; live browser and local approval pending."
     },
     {
       "id": "knowledge",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Toolkit framework, examples, tutorials and audience web layer developed",
+      "title": "Toolkit framework, examples, website and institutional context builder developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]
