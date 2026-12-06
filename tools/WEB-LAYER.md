@@ -25,3 +25,7 @@ For every practical task, use a consistent sequence: (1) show the Illinois examp
 ## Usability and public resources
 
 Use a common four-part development landing-page structure, concise action labels, expandable supporting resources, one active global navigation item, breadcrumbs and clear parent return links. The prompt catalog in data/prompts.json is a derived index of authoritative source sequences; regenerate it when prompts change. Keep the source-linked review checkpoints. Downloads are organized by task, with START-HERE instructions. Separate provenance from readiness: an Illinois example or worked example can still be in development. Reserve ready-to-use labels for reviewed and tested resources. See planning/usability-review.md for the acceptance test plan.
+
+## Development dashboard page inventory
+
+The dashboard contains one complete static inventory of all tracked HTML pages, including legacy redirects and maintenance pages. Maintain each page's title, intended purpose and type in data/page-index.json. Whenever a page is added, removed, renamed or repurposed, update the metadata and run `python tools/sync-page-index.py --write` followed by `--check` from a clean repository checkout. The public-facing homepage remains separate and uncluttered. The inventory is a description of intended purpose, not proof of release readiness or successful browser testing.

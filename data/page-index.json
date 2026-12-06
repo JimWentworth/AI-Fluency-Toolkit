@@ -1,0 +1,697 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-06",
+  "scope": "All tracked .html files in the repository, including landing pages, reference readers, interactive activities, maintenance pages and legacy redirects.",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "AI Fluency Toolkit — homepage",
+      "purpose": "Introduce the toolkit, its educational purpose and example-led workflow; direct visitors to main sections.",
+      "type": "Landing page"
+    },
+    {
+      "path": "development.html",
+      "title": "Development dashboard",
+      "purpose": "Track project progress, milestones, reports and the complete page inventory.",
+      "type": "Development page"
+    },
+    {
+      "path": "starter-kit/index.html",
+      "title": "Institutional Context",
+      "purpose": "Guide users through examining, creating and applying a canonical institutional context document.",
+      "type": "Landing page"
+    },
+    {
+      "path": "tasks/index.html",
+      "title": "Training Development",
+      "purpose": "Help users choose asynchronous training, faculty workshops or faculty institutes.",
+      "type": "Landing page"
+    },
+    {
+      "path": "knowledge-library/index.html",
+      "title": "Knowledge library",
+      "purpose": "Search and filter instructional knowledge, references and examples by topic and type.",
+      "type": "Landing page"
+    },
+    {
+      "path": "prompt-library/index.html",
+      "title": "Prompt library",
+      "purpose": "Find, filter, inspect and copy individual prompts with context, outputs and human review checkpoints.",
+      "type": "Landing page"
+    },
+    {
+      "path": "downloads/index.html",
+      "title": "Downloads",
+      "purpose": "Offer four goal-based example packages and individual editable resources with setup guidance.",
+      "type": "Landing page"
+    },
+    {
+      "path": "framework/index.html",
+      "title": "Faculty Engagement Framework",
+      "purpose": "Present the judgment-centered framework, supporting capacities, flexible pathways and institutional support.",
+      "type": "Landing page"
+    },
+    {
+      "path": "assets/README.html",
+      "title": "Assets overview",
+      "purpose": "Describe shared visual and interaction assets used across the site.",
+      "type": "Reference document"
+    },
+    {
+      "path": "canvas-cartridges/index.html",
+      "title": "Canvas cartridges",
+      "purpose": "Show availability of original module exports and the distribution process; approved cartridges remain pending.",
+      "type": "Landing page"
+    },
+    {
+      "path": "canvas-cartridges/README.html",
+      "title": "Canvas cartridge collection overview",
+      "purpose": "Document the purpose, organization and status of portable Canvas learning packages.",
+      "type": "Reference document"
+    },
+    {
+      "path": "canvas-cartridges/RELEASE-WORKFLOW.html",
+      "title": "Canvas cartridge release workflow",
+      "purpose": "Guide intake, permission review, accessibility checks, import testing and release of cartridges.",
+      "type": "Reference document"
+    },
+    {
+      "path": "curriculum/README.html",
+      "title": "Curriculum overview",
+      "purpose": "Explain the location and intended organization of reusable curriculum source materials.",
+      "type": "Reference document"
+    },
+    {
+      "path": "data/README.html",
+      "title": "Structured data overview",
+      "purpose": "Describe the machine-readable records supporting the toolkit and its dashboard.",
+      "type": "Reference document"
+    },
+    {
+      "path": "dissemination/README.html",
+      "title": "Dissemination overview",
+      "purpose": "Organize conference, outreach and public-sharing materials and future dissemination work.",
+      "type": "Reference document"
+    },
+    {
+      "path": "downloads/README.html",
+      "title": "Downloads collection overview",
+      "purpose": "Describe packaged materials, distribution conventions and release limitations.",
+      "type": "Reference document"
+    },
+    {
+      "path": "evidence/case-studies/README.html",
+      "title": "Case studies overview",
+      "purpose": "Organize documented educational development examples and transferable lessons.",
+      "type": "Reference document"
+    },
+    {
+      "path": "evidence/evaluation/README.html",
+      "title": "Evaluation overview",
+      "purpose": "Track evaluation materials and evidence needs without claiming unverified outcomes.",
+      "type": "Reference document"
+    },
+    {
+      "path": "evidence/index.html",
+      "title": "Evidence and practice",
+      "purpose": "Provide access to case studies and evaluation resources, distinguishing evidence from proposals.",
+      "type": "Landing page"
+    },
+    {
+      "path": "evidence/README.html",
+      "title": "Evidence and practice overview",
+      "purpose": "Explain the purpose and boundaries of evidence collection and sharing.",
+      "type": "Reference document"
+    },
+    {
+      "path": "framework/FRAMEWORK.html",
+      "title": "Former framework reader",
+      "purpose": "Redirect an older framework URL to the consolidated framework page.",
+      "type": "Redirect"
+    },
+    {
+      "path": "framework/README.html",
+      "title": "Framework overview",
+      "purpose": "Explain the role of the framework and its relationship to toolkit resources.",
+      "type": "Reference document"
+    },
+    {
+      "path": "infrastructure/README.html",
+      "title": "Infrastructure overview",
+      "purpose": "Organize guidance on technical infrastructure and institutional AI support.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/CURATION-QUEUE.html",
+      "title": "Knowledge curation queue",
+      "purpose": "Track candidate materials for verification, classification and possible inclusion.",
+      "type": "Development page"
+    },
+    {
+      "path": "knowledge-library/README.html",
+      "title": "Knowledge library overview",
+      "purpose": "Explain curation principles and the scope of the knowledge collection.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/TAXONOMY.html",
+      "title": "Knowledge taxonomy",
+      "purpose": "Define topic categories and resource types used to classify knowledge.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/educational-judgment.html",
+      "title": "Informed educational judgment",
+      "purpose": "Explain a decision-centered approach and proposed criteria for AI fluency.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/institutional-technology-choices.html",
+      "title": "Institutional technology choices",
+      "purpose": "Compare vendor and campus-supported AI deployment and support arrangements.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/instructions-context-prompts.html",
+      "title": "Instructions, context and prompts",
+      "purpose": "Distinguish AI operating instructions, reusable reference knowledge and task requests.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/learning-and-intellectual-work.html",
+      "title": "Learning and intellectual work",
+      "purpose": "Connect AI integration decisions to the thinking learners need to practice.",
+      "type": "Reference document"
+    },
+    {
+      "path": "planning/progress/2026-12-06.html",
+      "title": "December 6, 2026 progress report",
+      "purpose": "Record the day's development decisions, completed changes and remaining work.",
+      "type": "Development page"
+    },
+    {
+      "path": "planning/progress/README.html",
+      "title": "Progress reports overview",
+      "purpose": "Explain how dated development reports are maintained.",
+      "type": "Development page"
+    },
+    {
+      "path": "planning/README.html",
+      "title": "Planning overview",
+      "purpose": "Organize the initiative's planning, milestones and development records.",
+      "type": "Development page"
+    },
+    {
+      "path": "planning/ROADMAP.html",
+      "title": "Strategic roadmap",
+      "purpose": "Describe the two-phase toolkit development and dissemination plan.",
+      "type": "Development page"
+    },
+    {
+      "path": "planning/usability-review.html",
+      "title": "Usability and acceptance review",
+      "purpose": "Define source checks and pending browser, accessibility and participant acceptance tests.",
+      "type": "Development page"
+    },
+    {
+      "path": "prompt-library/README.html",
+      "title": "Prompt library overview",
+      "purpose": "Explain how individual prompts are indexed and maintained from authoritative sequences.",
+      "type": "Reference document"
+    },
+    {
+      "path": "README.html",
+      "title": "Repository overview",
+      "purpose": "Explain repository organization, scope and how to navigate or reuse the project.",
+      "type": "Reference document"
+    },
+    {
+      "path": "resources/about.html",
+      "title": "Former Toolkit Overview page",
+      "purpose": "Redirect the retired overview URL to the public toolkit homepage.",
+      "type": "Redirect"
+    },
+    {
+      "path": "resources/index.html",
+      "title": "Former Explore page",
+      "purpose": "Redirect the retired Explore page to the public toolkit homepage.",
+      "type": "Redirect"
+    },
+    {
+      "path": "resources/reuse.html",
+      "title": "Reuse the toolkit",
+      "purpose": "Explain ways to download, adapt, fork or host toolkit materials and review permissions.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/builder.html",
+      "title": "Interactive context builder",
+      "purpose": "Offer an optional guided research, review and export workflow for institutional context.",
+      "type": "Interactive tool"
+    },
+    {
+      "path": "starter-kit/consolidated/README.html",
+      "title": "Consolidated context overview",
+      "purpose": "Explain the generated reference snapshot and its relationship to individual source documents.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/accessibility-standards.html",
+      "title": "Accessibility standards",
+      "purpose": "Provide a reusable context template for applicable digital accessibility requirements.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/ai-fluency-principles.html",
+      "title": "AI fluency principles",
+      "purpose": "Record educational commitments to judgment, critical engagement and responsible choice.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/content-standards.html",
+      "title": "Content development standards",
+      "purpose": "Specify localizable instructional quality, format and packaging expectations.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/institutional-decisions.html",
+      "title": "Institutional decisions",
+      "purpose": "Record agreed local decisions and unresolved questions that require human approval.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/institutional-profile.html",
+      "title": "Institutional profile",
+      "purpose": "Capture the institution, audience, purpose, unit and relevant resources.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/README.html",
+      "title": "Editable context templates",
+      "purpose": "Describe the institutional reference files available for local adaptation.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/context/technology-and-governance.html",
+      "title": "Technology and governance",
+      "purpose": "Record tool availability, institutional policies, data permissions and support constraints.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/examples/illinois.html",
+      "title": "Illinois canonical institutional context",
+      "purpose": "Present the Illinois reference document and provide Google Docs copy and adaptation options.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/examples/README.html",
+      "title": "Institutional examples overview",
+      "purpose": "Explain how worked institutional examples support local adaptation.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/instructions/master-ai-instructions.html",
+      "title": "Master AI instructions",
+      "purpose": "Provide reusable operating instructions for responsible, human-led educational development.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/instructions/README.html",
+      "title": "Operating instructions overview",
+      "purpose": "Explain the separate instruction layer used to guide AI-assisted development.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/PLATFORM-SETUP.html",
+      "title": "Platform setup tutorials",
+      "purpose": "Guide setup and verification in supported AI project environments or manual workflows.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/prompts/README.html",
+      "title": "Setup prompts overview",
+      "purpose": "Explain how setup prompts support institutional research and verification.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/prompts/setup-sequence.html",
+      "title": "Institutional setup prompt sequence",
+      "purpose": "Guide six steps for establishing, testing and applying institutional context and instructions.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/QA.html",
+      "title": "Starter kit quality assurance",
+      "purpose": "Provide tests for grounding, instruction adherence, permissions, accessibility and portability.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/README.html",
+      "title": "Institutional starter kit overview",
+      "purpose": "Explain the reusable context, instruction, prompt and quality assurance resources.",
+      "type": "Reference document"
+    },
+    {
+      "path": "starter-kit/START-HERE.html",
+      "title": "Institutional project setup guide",
+      "purpose": "Explain the three layers of AI project setup and how to adapt, install and review the starter kit.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/ADOPT-ADAPT.html",
+      "title": "Adopt and adapt curriculum",
+      "purpose": "Guide localization of existing modules, branding changes and LMS migration.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html",
+      "title": "Canonical document crosswalk",
+      "purpose": "Map historical curriculum development documents to portable reference and instruction files.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/CREATE.html",
+      "title": "Create your own curriculum",
+      "purpose": "Provide a step-by-step process for developing an asynchronous AI fluency program.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+      "title": "Illinois module development case study",
+      "purpose": "Describe the original curriculum development process, AI-assisted production and iterative review.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/curriculum-map.html",
+      "title": "Example curriculum map",
+      "purpose": "Connect program learning outcomes to learning experiences and assessment evidence.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/instructional-quality.html",
+      "title": "Example instructional quality criteria",
+      "purpose": "Define review criteria for the demonstration module's depth and instructional quality.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/interaction-specification.html",
+      "title": "Example interaction specification",
+      "purpose": "Describe learner interactions, feedback and accessibility alternatives.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/media-specification.html",
+      "title": "Example media specification",
+      "purpose": "Define planned media, narration, visual and accessibility requirements.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/module-specification.html",
+      "title": "Example module specification",
+      "purpose": "Record the module's scope, outcomes, structure and learning evidence.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/page-patterns.html",
+      "title": "Example page patterns",
+      "purpose": "Provide reusable page structures for explanation, practice and reflection.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/program-brief.html",
+      "title": "Example program brief",
+      "purpose": "Establish the fictional demonstration's audience, purpose and constraints.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/context/source-register.html",
+      "title": "Example source register",
+      "purpose": "Record source provenance and evidence boundaries for the sample module.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/instructions/task-instructions.html",
+      "title": "Example task instructions",
+      "purpose": "Guide AI-assisted work within the specific demonstration project.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/preview/index.html",
+      "title": "Sample module — evaluating AI-generated explanations",
+      "purpose": "Present a learner-facing worked module for examining an AI-generated explanation.",
+      "type": "Interactive preview"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/prompts/worked-sequence.html",
+      "title": "Worked example prompt sequence",
+      "purpose": "Show seven sequential steps for producing, critiquing and reviewing the sample module.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/review/decision-log.html",
+      "title": "Example decision log",
+      "purpose": "Record instructional decisions, rationale and changes in the worked project.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/review/QA.html",
+      "title": "Example quality assurance record",
+      "purpose": "Document the sample project's checks, limitations and pending validation.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/review/worked-development.html",
+      "title": "Worked draft, critique and revision",
+      "purpose": "Illustrate how human critique and accepted revisions shape a developing learning resource.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/sources/assessment.html",
+      "title": "Example assessment source",
+      "purpose": "Provide the editable assessment and feedback content for the worked module.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/sources/media-script.html",
+      "title": "Example media script",
+      "purpose": "Provide editable narration or media production content aligned to the sample module.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/START-HERE.html",
+      "title": "Worked example AI project — setup",
+      "purpose": "Explain how to use the populated sample project, its sources and review materials.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/index.html",
+      "title": "Asynchronous AI fluency training",
+      "purpose": "Guide curriculum development through the Illinois example, process, reusable package and review.",
+      "type": "Landing page"
+    },
+    {
+      "path": "tasks/asynchronous-training/PROMPTS.html",
+      "title": "Curriculum production prompts",
+      "purpose": "Provide nine staged prompts from program planning through evaluation and revision.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/README.html",
+      "title": "Asynchronous training package overview",
+      "purpose": "Document the scope, components and limitations of the curriculum development kit.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/TEMPLATES.html",
+      "title": "Curriculum development worksheets",
+      "purpose": "Provide editable planning, alignment, source and review worksheets.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/tutorials/LOCALIZE.html",
+      "title": "Institutional customization tutorial",
+      "purpose": "Demonstrate how to localize institutional appearance and context while preserving instructional goals.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/asynchronous-training/tutorials/localized-preview.html",
+      "title": "Localized module preview",
+      "purpose": "Show a fictional institutional visual adaptation of the worked module.",
+      "type": "Interactive preview"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.html",
+      "title": "Course Design Sprint facilitator guide",
+      "purpose": "Guide a 20-minute adapted design activity with comparison, peer critique and revision.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/EIGHT-LENSES.html",
+      "title": "Eight Lenses facilitator guide",
+      "purpose": "Explain how to facilitate the original eight-lens approach with adapted prompts and reflection.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/index.html",
+      "title": "Studio activities and Canvas resources",
+      "purpose": "Collect phase-specific activities, facilitator guides and editable Canvas resources.",
+      "type": "Landing page"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/INTEGRATION-PLAN.html",
+      "title": "Draft an integration plan",
+      "purpose": "Guide faculty reflection, identification of lens insights and planning of a next step.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/lenses-activity.html",
+      "title": "8 Lenses interactive activity",
+      "purpose": "Support structured consideration of AI integration, reflection and transfer to a sprint.",
+      "type": "Interactive tool"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/PHASE-ACTIVITIES.html",
+      "title": "Phase-specific Studio activities",
+      "purpose": "Map adaptable activities and Canvas HTML to the five development phases.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/SOURCE-INVENTORY.html",
+      "title": "Original Studio resource inventory",
+      "purpose": "Identify source artifacts and distinguish recovered resources from proposed adaptations.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/activities/sprint-activity.html",
+      "title": "Course Design Sprint interactive activity",
+      "purpose": "Turn a teaching challenge and lens insights into a draft decision, critique and next step.",
+      "type": "Interactive tool"
+    },
+    {
+      "path": "tasks/faculty-institute/EVALUATION.html",
+      "title": "Institute and project evaluation",
+      "purpose": "Guide evidence collection and interpretation while distinguishing participation from learning.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/index.html",
+      "title": "Faculty institute development",
+      "purpose": "Guide sustained faculty program development using the Summer AI Studio case and adaptation kit.",
+      "type": "Landing page"
+    },
+    {
+      "path": "tasks/faculty-institute/PHASES.html",
+      "title": "Five phases of faculty project development",
+      "purpose": "Explain Explore, Prototype, Design, Develop and Implement activities and outputs.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/PROJECT-DEVELOPMENT.html",
+      "title": "From teaching challenge to course-ready component",
+      "purpose": "Describe project development milestones, outputs and review checkpoints.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/PROMPTS.html",
+      "title": "Faculty institute development prompts",
+      "purpose": "Provide six staged prompts for program planning, support, implementation and evaluation.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/README.html",
+      "title": "Faculty institute package overview",
+      "purpose": "Describe the institute kit, its source materials and remaining evidence gaps.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/START-HERE.html",
+      "title": "Faculty institute kit setup",
+      "purpose": "Explain how to use and adapt the downloadable institute materials.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/STUDIO-CASE-STUDY.html",
+      "title": "2026 Summer AI Studio case study",
+      "purpose": "Document the Illinois five-week program, participants, mentoring and completed projects.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/SUPPORT-MODEL.html",
+      "title": "Staffing and mentoring model",
+      "purpose": "Guide cohort staffing, faculty mentoring, consultation and support planning.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-institute/TEMPLATES.html",
+      "title": "Institute planning worksheets",
+      "purpose": "Offer editable templates for program scope, roles, milestones and evaluation.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/DESIGN-GUIDE.html",
+      "title": "Designing experiential faculty development",
+      "purpose": "Explain how educational purpose, inquiry, application and evidence shape workshop design.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/index.html",
+      "title": "Faculty workshop development",
+      "purpose": "Guide focused faculty workshop development using a worked example, process, kit and review.",
+      "type": "Landing page"
+    },
+    {
+      "path": "tasks/faculty-workshop/PROMPTS.html",
+      "title": "Workshop development prompts",
+      "purpose": "Provide six staged prompts for planning, developing, critiquing and evaluating a workshop.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/QA.html",
+      "title": "Evaluate and revise a faculty workshop",
+      "purpose": "Guide review of alignment, access, permission, facilitation and evidence of learning.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/README.html",
+      "title": "Faculty workshop package overview",
+      "purpose": "Describe the workshop kit and the distinction between Illinois practice and new demonstrations.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/START-HERE.html",
+      "title": "Workshop development kit setup",
+      "purpose": "Explain how to use the editable workshop package in a local setting.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/TEMPLATES.html",
+      "title": "Workshop planning and participant worksheets",
+      "purpose": "Provide editable agenda, planning and participant activity templates.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/faculty-workshop/WORKED-WORKSHOP.html",
+      "title": "Worked assessment workshop",
+      "purpose": "Provide a 60-minute illustrative workshop with fictional case, activities and facilitator guidance.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tasks/README.html",
+      "title": "Development task library overview",
+      "purpose": "Describe the task-package approach and the organization of development guides.",
+      "type": "Reference document"
+    },
+    {
+      "path": "tools/README.html",
+      "title": "Maintenance tools overview",
+      "purpose": "Explain the purpose of repository maintenance and development utilities.",
+      "type": "Development page"
+    },
+    {
+      "path": "tools/WEB-LAYER.html",
+      "title": "Web architecture and maintenance",
+      "purpose": "Document navigation, source rendering, catalog maintenance and site standards.",
+      "type": "Development page"
+    }
+  ]
+}
