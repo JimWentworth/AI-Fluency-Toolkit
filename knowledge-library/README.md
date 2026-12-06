@@ -9,6 +9,7 @@ The library introduces key AI concepts and practical educational development wor
 ## Knowledge topics
 - [Retrieval-Augmented Generation (RAG)](topics/rag.html)
 - [AI projects and canonical documents](topics/ai-projects.html)
+- [Organizing educational development with ChatGPT Projects](topics/chatgpt-projects.html)
 - [Creating media resources with NotebookLM](topics/notebooklm-media.html)
 - [Scripted video production with HeyGen](topics/heygen-video.html)
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
@@ -16,6 +17,10 @@ The library introduces key AI concepts and practical educational development wor
 - [Using AI to develop a curriculum map](topics/curriculum-mapping.html)
 - [Using AI as a critical reader](topics/critical-reader.html)
 - [Reviewing Canvas course content outside the LMS](topics/canvas-content-review.html)
+- [Iterative collaboration with AI](topics/iterative-collaboration.html)
+- [Using JSON to communicate context](topics/json-context.html)
+- [Generating images from visual references](topics/image-reference-generation.html)
+- [Generating and reviewing alternative text](topics/alt-text.html)
 - [Informed educational judgment](topics/educational-judgment.md)
 - [Instructions, reference context and task prompts](topics/instructions-context-prompts.md)
 - [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)

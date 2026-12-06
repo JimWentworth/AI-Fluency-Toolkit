@@ -108,6 +108,33 @@
       "rights": "Working draft; original source artifacts not redistributed"
     },
     {
+      "id": "chatgpt-projects",
+      "title": "Organizing educational development with ChatGPT Projects",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/chatgpt-projects.html"
+      },
+      "summary": "Organize related conversations, reference documents and development instructions in a sustained project workspace.",
+      "tags": [
+        "ChatGPT Projects",
+        "organization",
+        "project management",
+        "conversation history",
+        "canonical documents",
+        "memory"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Illinois certificate development case study; OpenAI Help Center Projects documentation checked December 6, 2026; proposed organizing workflow",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples linked, not redistributed"
+    },
+    {
       "id": "notebooklm-media",
       "title": "Creating media resources with NotebookLM",
       "category": "content",
@@ -281,6 +308,113 @@
       "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
       "reviewed_on": null,
       "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "iterative-collaboration",
+      "title": "Iterative collaboration with AI",
+      "category": "collaboration",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/iterative-collaboration.html"
+      },
+      "summary": "Use expansion, evaluation, refinement and deeper inquiry to develop educational resources through successive conversations.",
+      "tags": [
+        "prompting",
+        "iteration",
+        "human agency",
+        "critique",
+        "collaboration"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Original Iterative Prompt Loop Simulation; certificate development case study; adapted guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples linked, not redistributed"
+    },
+    {
+      "id": "json-context",
+      "title": "Using JSON to communicate context",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/json-context.html"
+      },
+      "summary": "Represent selected content and design requirements in a structured, editable format that can travel between AI tools.",
+      "tags": [
+        "JSON",
+        "JSON Schema",
+        "structured context",
+        "visual reference",
+        "multimodal",
+        "design specifications"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Original CITL Quick Tips Image to JSON Context File; adapted workflow",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples linked, not redistributed"
+    },
+    {
+      "id": "image-reference-generation",
+      "title": "Generating images from visual references",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/image-reference-generation.html"
+      },
+      "summary": "Use approved visual examples and targeted revisions to maintain a coherent instructional image collection.",
+      "tags": [
+        "image generation",
+        "multimodal",
+        "visual consistency",
+        "branding",
+        "module covers",
+        "reference images"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "November 2026 module-cover development exchanges; original CITL creative prompting activity; adapted guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples linked, not redistributed"
+    },
+    {
+      "id": "alt-text",
+      "title": "Generating and reviewing alternative text",
+      "category": "responsibility",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/alt-text.html"
+      },
+      "summary": "Use multimodal AI to draft image alternatives that communicate instructional meaning, then verify them yourself.",
+      "tags": [
+        "alt text",
+        "accessibility",
+        "multimodal",
+        "Gemini",
+        "images",
+        "long descriptions"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Original Illinois Gemini Multimodal + Alt Text and Multimodal Prompting Basics activities; adapted accessibility guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples linked, not redistributed"
     },
     {
       "id": "judgment",

@@ -196,6 +196,12 @@
       "type": "Knowledge topic"
     },
     {
+      "path": "knowledge-library/topics/chatgpt-projects.html",
+      "title": "Organizing educational development with ChatGPT Projects",
+      "purpose": "Explain how ChatGPT Projects can organize ongoing educational development work, with separate threads and maintained sources.",
+      "type": "Knowledge topic"
+    },
+    {
       "path": "knowledge-library/topics/notebooklm-media.html",
       "title": "Creating media resources with NotebookLM",
       "purpose": "Introduce a practical source-to-media workflow and its instructional review requirements.",
@@ -235,6 +241,30 @@
       "path": "knowledge-library/topics/canvas-content-review.html",
       "title": "Reviewing Canvas course content outside the LMS",
       "purpose": "Introduce a safe workflow for extracting and reviewing course content from a Canvas Common Cartridge.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/iterative-collaboration.html",
+      "title": "Iterative collaboration with AI",
+      "purpose": "Introduce an iterative development cycle with an original Illinois simulation.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/json-context.html",
+      "title": "Using JSON to communicate context",
+      "purpose": "Explain how to develop, verify and reuse purpose-driven JSON context files.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/image-reference-generation.html",
+      "title": "Generating images from visual references",
+      "purpose": "Teach reference-driven image generation grounded in Illinois module-cover development.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/alt-text.html",
+      "title": "Generating and reviewing alternative text",
+      "purpose": "Explain contextual alternative text drafting and human review using the original Illinois multimodal activity.",
       "type": "Knowledge topic"
     },
     {

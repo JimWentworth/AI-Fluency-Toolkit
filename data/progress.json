@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "13 knowledge topics, including three new guides on curriculum mapping, critique-first development and Canvas content review; 16 supporting internal resources including Platform Setup. Browser and contributor review pending."
+      "note": "18 knowledge topics; new guides on organizing ChatGPT Projects, iterative collaboration, JSON context, reference-image generation and alternative text. 16 supporting internal resources preserved. Browser and contributor review pending."
     },
     {
       "id": "prompts",
