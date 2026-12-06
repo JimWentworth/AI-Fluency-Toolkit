@@ -36,7 +36,7 @@
       "title": "Institutional starter kit",
       "status": "draft",
       "path": "starter-kit/index.html",
-      "note": "Example-first landing page: examine Illinois canonical context, download and adapt in preferred AI environment, then use reviewed context in tasks. Optional guided builder preserved at starter-kit/builder.html; browser tests pending."
+      "note": "Example-first landing page: examine Illinois canonical context, download and adapt in preferred AI environment, then use reviewed context in tasks. Optional guided builder preserved at starter-kit/builder.html; browser tests pending. Downloadable three-file adaptation ZIP added."
     },
     {
       "id": "knowledge",
@@ -100,6 +100,13 @@
       "status": "planned",
       "path": "dissemination/README.md",
       "note": "Outreach and future funding remain proposed."
+    },
+    {
+      "id": "usability",
+      "title": "Public interface usability and accessibility",
+      "status": "draft",
+      "path": "planning/usability-review.html",
+      "note": "Consistent development landing pages, active navigation, breadcrumbs, searchable prompts, four download packages; source checks passed. Live browser, accessibility and participant tests pending."
     }
   ],
   "milestones": [
