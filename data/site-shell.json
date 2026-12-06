@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "site_title": "AI Fluency Toolkit",
+  "stylesheet": "assets/toolkit.css",
+  "home": "resources/index.html",
+  "navigation": [
+    {
+      "label": "Explore",
+      "path": "resources/index.html"
+    },
+    {
+      "label": "Tasks",
+      "path": "tasks/index.html"
+    },
+    {
+      "label": "Framework",
+      "path": "framework/index.html"
+    },
+    {
+      "label": "Starter kit",
+      "path": "starter-kit/index.html"
+    },
+    {
+      "label": "Knowledge",
+      "path": "knowledge-library/index.html"
+    },
+    {
+      "label": "Prompts",
+      "path": "prompt-library/index.html"
+    },
+    {
+      "label": "Downloads",
+      "path": "downloads/index.html"
+    }
+  ],
+  "footer": {
+    "notice": "Working draft · Educational judgment, not AI adoption. Review locally before implementation.",
+    "links": [
+      {
+        "label": "Reuse the toolkit",
+        "path": "resources/reuse.html"
+      },
+      {
+        "label": "Development dashboard",
+        "path": "index.html"
+      }
+    ]
+  },
+  "exceptions": [
+    {
+      "path": "index.html",
+      "reason": "Development dashboard, separate reviewer navigation until pre-conference transition."
+    },
+    {
+      "path": "tasks/asynchronous-training/example-project/preview/index.html",
+      "reason": "Standalone portable learning module, not a website landing page."
+    },
+    {
+      "path": "tasks/asynchronous-training/tutorials/localized-preview.html",
+      "reason": "Standalone palette transformation demonstration; content must match the original module."
+    }
+  ]
+}
