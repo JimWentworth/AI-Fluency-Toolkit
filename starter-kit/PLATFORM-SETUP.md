@@ -36,4 +36,3 @@ Compare the response with your document. Correct any misunderstandings before pr
 
 Use an institutionally approved account and authorized information. Project and notebook features vary by account, and adding a document does not guarantee that the AI will use all of its contents correctly.
 
-[Continue to Training Development](../tasks/index.html)
