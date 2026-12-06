@@ -21,8 +21,8 @@
       "id": "dashboard",
       "title": "Visual progress dashboard",
       "status": "committed",
-      "path": "index.html",
-      "note": "Development dashboard preserved; linked audience resource hub and HTML reading pages added. Browser and deployment validation pending."
+      "path": "development.html",
+      "note": "Development dashboard preserved separately; toolkit overview is now the public homepage."
     },
     {
       "id": "framework",

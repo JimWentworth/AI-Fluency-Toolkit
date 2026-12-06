@@ -2,15 +2,11 @@
   "schema_version": "1.0",
   "site_title": "AI Fluency Toolkit",
   "stylesheet": "assets/toolkit.css",
-  "home": "resources/index.html",
+  "home": "index.html",
   "navigation": [
     {
-      "label": "Explore",
-      "path": "resources/index.html"
-    },
-    {
       "label": "Toolkit Overview",
-      "path": "resources/about.html"
+      "path": "index.html"
     },
     {
       "label": "Institutional Context",
@@ -42,14 +38,14 @@
       },
       {
         "label": "Development dashboard",
-        "path": "index.html"
+        "path": "development.html"
       }
     ]
   },
   "exceptions": [
     {
-      "path": "index.html",
-      "reason": "Development dashboard, separate reviewer navigation until pre-conference transition."
+      "path": "development.html",
+      "reason": "Separate development dashboard, not standard audience navigation."
     },
     {
       "path": "tasks/asynchronous-training/example-project/preview/index.html",
