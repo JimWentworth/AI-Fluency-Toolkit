@@ -1,3 +1,9 @@
-# Faculty engagement framework
+# Faculty Engagement Framework
 
-Working location for the AI-fluent campus vision, pedagogical principles, flexible engagement pathways, experiential facilitation approach and institutional enabling conditions. Document the framework and its intellectual foundations; distinguish proposed models from validated findings. AI fluency, not adoption, is the outcome.
+**[Read the working framework v0.1](FRAMEWORK.md)**
+
+A pedagogically grounded, experiential approach to AI fluency and curricular change. The working document defines the purpose, six proposed fluency dimensions, three flexible engagement pathways, shared inquiry practices, institutional enabling conditions and evaluation approach. It connects these concepts to the toolkit task packages.
+
+Status: substantive draft for discussion, December 6, 2026. Proposed dimensions and contribution pathway are not validated measures or causal evidence. Further review, visual refinement and approved evaluation findings are pending.
+
+See the [strategic roadmap](../planning/ROADMAP.md) for development milestones and the [institutional starter kit](../starter-kit/START-HERE.md) for reusable project guidance.

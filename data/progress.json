@@ -28,8 +28,8 @@
       "id": "framework",
       "title": "Faculty engagement framework",
       "status": "draft",
-      "path": "framework/README.md",
-      "note": "Framework concept established; substantive source document pending."
+      "path": "framework/FRAMEWORK.md",
+      "note": "Substantive v0.1 draft: purpose, dimensions, pathways, inquiry practices, institutional conditions and evaluation; review pending."
     },
     {
       "id": "starter-kit",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Foundation established; starter kit v0.1 drafted",
+      "title": "Foundation, starter kit and faculty engagement framework drafted",
       "path": "planning/progress/2026-12-06.md"
     }
   ]
