@@ -16,7 +16,7 @@ The starter-kit landing page introduces the example-led workflow. The optional i
 
 ## Audience navigation
 
-The Toolkit Overview is the public homepage. Global navigation: Toolkit Overview, Institutional Context, Tasks, Knowledge, Prompts, Downloads. The homepage explains the example-led workflow and provides direct links to main sections; do not add a long individual-resource listing. The Faculty Engagement Framework remains under educational foundations. The development dashboard is separate. Keep pages aligned with data/site-shell.json.
+The Toolkit Overview is the public homepage. Global navigation: Toolkit Overview, Institutional Context, Development, Knowledge, Prompts, Downloads. The homepage explains the example-led workflow and provides direct links to main sections; do not add a long individual-resource listing. The Faculty Engagement Framework remains under educational foundations. The development dashboard is separate. Keep pages aligned with data/site-shell.json.
 
 ## Example-led replication (December 6, 2026)
 
