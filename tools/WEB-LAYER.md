@@ -1,10 +1,10 @@
 # Web layer and maintenance
 
-The static website is the primary audience interface. Markdown and JSON remain authoritative editable sources. Every Markdown source currently in the repository has a sibling HTML reading page; the reader fetches the source directly rather than embedding a duplicate. The resource hub curates discoverable documents; development materials remain reachable through the dashboard. Public pages are not access-controlled. The `.nojekyll` file disables GitHub Pages' Jekyll processing so Markdown is served as a source file. The site uses no CDN or third-party renderer. The small local Markdown renderer supports the current collection's headings, paragraphs, emphasis, links, lists, simple tables, blockquotes and fenced code. Complex Markdown, nested structures and Mermaid diagrams may need a richer renderer or dedicated visual page. Preserve editable downloads as a fallback. No raw HTML is executed from reference documents.
+The static website is the primary audience interface. Markdown and JSON remain authoritative editable sources. Every Markdown source currently in the repository has a sibling HTML reading page; the reader fetches the source directly rather than embedding a duplicate. Task landing pages and the knowledge and prompt libraries provide discovery; development materials remain reachable through the dashboard. Public pages are not access-controlled. The `.nojekyll` file disables GitHub Pages' Jekyll processing so Markdown is served as a source file. The site uses no CDN or third-party renderer. The small local Markdown renderer supports the current collection's headings, paragraphs, emphasis, links, lists, simple tables, blockquotes and fenced code. Complex Markdown, nested structures and Mermaid diagrams may need a richer renderer or dedicated visual page. Preserve editable downloads as a fallback. No raw HTML is executed from reference documents.
 
 For each new source: add the HTML wrapper using the existing pattern, update data/web-catalog.json, link from the relevant task landing page and add discovery metadata if appropriate. The wrapper data-source is repository-relative; data-root is relative to the repository root. Keep all site-internal links relative to the root or page, not hard-coded to a GitHub account. Review absolute external and historical source references when adapting a fork. Run via an HTTP server locally and test navigation, headings, link targets, copy buttons, downloads, keyboard interaction, screen reader output and mobile reflow. Verify Pages deployment after commits. Source access does not imply reuse rights.
 
-The current index.html remains the development dashboard. The resource hub is resources/index.html; pre-conference, preserve the dashboard separately and move or repurpose the public homepage as previously planned. Browser and accessibility tests are pending.
+The public homepage is index.html. The development dashboard is preserved at development.html, with its original progress data and scripts. The former Explore and Toolkit Overview URLs redirect to the homepage. Browser and accessibility tests are pending.
 
 ## Consistent site navigation
 
@@ -16,7 +16,7 @@ The starter-kit landing page introduces the example-led workflow. The optional i
 
 ## Audience navigation
 
-Explore is the primary resource hub. Its six tiles follow the global navigation order: Toolkit Overview, Institutional Context, Tasks, Knowledge, Prompts, Downloads. The overview explains the toolkit and its Adopt / Adapt / Create options; the Faculty Engagement Framework is linked as an educational foundation there and remains searchable. The framework is not a required entry step. The development dashboard retains its separate role. Keep new pages aligned with data/site-shell.json.
+The Toolkit Overview is the public homepage. Global navigation: Toolkit Overview, Institutional Context, Tasks, Knowledge, Prompts, Downloads. The homepage explains the example-led workflow and provides direct links to main sections; do not add a long individual-resource listing. The Faculty Engagement Framework remains under educational foundations. The development dashboard is separate. Keep pages aligned with data/site-shell.json.
 
 ## Example-led replication (December 6, 2026)
 
