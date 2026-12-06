@@ -1,11 +1,12 @@
 # Develop Online, Asynchronous AI Fluency Training
 
-Version 0.1 · December 6, 2026 · Working package
+Version 0.2 · December 6, 2026 · Working package
 
 **Purpose:** Help institutions develop their own judgment-centered AI fluency curriculum, learn from the Illinois experience, and adopt or adapt cleared learning materials.
 
 ## Learn and explore
 - [Development case study: Illinois Generative AI Fluency Modules](DEVELOPMENT-CASE-STUDY.md) — the evolution of the program, canonical context, AI-assisted production, media, pilot feedback and refinements.
+- [Canonical document crosswalk](CANONICAL-DOCUMENT-CROSSWALK.md) — documented historical roles and proposed reusable project artifacts.
 - [Faculty Engagement Framework](../../framework/FRAMEWORK.md) and [Knowledge Library](../../knowledge-library/README.md).
 
 ## Adopt / Adapt / Create

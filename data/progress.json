@@ -57,7 +57,7 @@
       "title": "Online, asynchronous AI fluency training",
       "status": "draft",
       "path": "tasks/asynchronous-training/README.md",
-      "note": "v0.1 case study, Adopt/Adapt guide, Create workflow, nine production prompts and worksheets; source exports, release review and tests pending."
+      "note": "v0.2 historical case study and canonical-document crosswalk; Adopt/Adapt guide, Create workflow, nine prompts and worksheets. Original project inventory, exports, review and tests pending."
     },
     {
       "id": "workshop",

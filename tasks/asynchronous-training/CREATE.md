@@ -43,6 +43,7 @@ Use small batches, one source of truth and versioned decisions. If outputs are r
 - [Production prompt sequence](PROMPTS.md): ready-to-copy prompts and manual equivalents.
 - [Curriculum and module worksheet](TEMPLATES.md): project brief, mapping, source inventory and review records.
 - [Case study](DEVELOPMENT-CASE-STUDY.md): historical rationale and lessons.
+- [Canonical document crosswalk](CANONICAL-DOCUMENT-CROSSWALK.md): reconstruct the functions of the historical production documents, including quality and review standards.
 - [Knowledge library](../../knowledge-library/README.md): reference content.
 - [Adopt and Adapt](ADOPT-ADAPT.md): packaging and migration.
 
