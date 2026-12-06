@@ -1,3 +1,2 @@
-# Website catalog data
-
-Maintain structured task, prompt, knowledge and progress indexes for the website. Use stable identifiers, source paths, status, dates and release information. Do not duplicate underlying educational content here. No private survey or institutional data.
+# Structured catalog and progress data
+Edit [progress.json](progress.json) to update the homepage. Status vocabulary: committed (repository artifact exists, not necessarily approved), draft (substantive content requires review), scaffold (outline only), planned, awaiting (external dependency), ready (reviewed and tested for release). Never infer readiness from file existence. Update the date, item notes, milestone list and dated report references. Use stable IDs and root-relative-in-repository paths. The dashboard reads this JSON directly over HTTP(S); local file:// viewing may require a local server. Future task and prompt catalogs will live here.

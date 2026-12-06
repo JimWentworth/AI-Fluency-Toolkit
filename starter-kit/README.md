@@ -1,11 +1,15 @@
 # Shared AI Project Starter Kit
+Version 0.1 · December 6, 2026 · Editable draft
 
-Establish institutional context once and reuse it across every task. Begin with branding and project core documents. Teach the distinction between instructions (how the AI should work), context (what it should know) and task prompts (what it should do). The kit is platform-independent and usable without AI.
+[Start here](START-HERE.md) for the Learn / Explore / Create / Evaluate workflow. Configure institutional context once, then extend with task-specific materials.
 
-1. [Instructions](instructions/README.md)
-2. [Context](context/README.md)
-3. [Setup prompts](prompts/README.md)
-4. [Examples](examples/README.md)
-5. [Consolidated exports](consolidated/README.md)
+| Resource | Role |
+|---|---|
+| [Master instructions](instructions/master-ai-instructions.md) | Operating instructions, separate from knowledge |
+| [Institutional context](context/README.md) | Editable templates and Illinois branding example |
+| [Setup prompts](prompts/setup-sequence.md) | Six guided steps |
+| [Illinois example](examples/illinois.md) | Public-source institutional context |
+| [QA protocol](QA.md) | Human validation and environment tests |
+| [Consolidated JSON](consolidated/institutional-context.json) | Reference-only snapshot |
 
-Use the designated instruction layer for critical behavior requirements when available. Reference files or RAG do not guarantee retrieval or adherence. Validate outputs and review institutional requirements. Status: architecture established; content integration and testing pending.
+Use local review before implementation. PDF and ZIP exports, environment testing and publication permissions remain pending.

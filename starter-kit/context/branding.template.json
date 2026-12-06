@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "status": "unverified-template",
+  "institution": null,
+  "reviewed_sources_date": null,
+  "colors": {
+    "primary": {
+      "color_1": null,
+      "color_2": null
+    },
+    "secondary": {}
+  },
+  "typography": {
+    "headings": null,
+    "body": null,
+    "serif": null,
+    "fallbacks": [
+      "system-ui",
+      "sans-serif"
+    ]
+  },
+  "layout": {
+    "prescription": "Flexible; choose layouts based on content and audience.",
+    "accessibility": "Validate contrast and semantic structure.",
+    "marks": "Use only approved assets.",
+    "font_hosting": "Verify font licenses and hosting terms."
+  },
+  "sources": [],
+  "localization": "Complete and review locally; null means unknown."
+}

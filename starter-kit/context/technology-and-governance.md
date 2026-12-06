@@ -1,0 +1,4 @@
+# Technology and governance — local template
+Record one entry per proposed environment: vendor/product; independent, institutionally managed vendor, or campus-developed deployment; eligible users; authentication; permitted data classifications; retention/training settings; accessibility; integration; cost/compute; support owner; approval source/date; review date; limitations and non-AI alternative.
+
+Before use: verify policy and contracts with the appropriate institutional authority. Do not infer approval for sensitive data from a general tool listing or assume all editions have identical protections. Use public or synthetic data unless the specific use and data are authorized. Consider ongoing maintenance, model changes, export portability, incident reporting and sunsetting. Route unresolved requirements to local decision-makers.

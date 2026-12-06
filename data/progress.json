@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-06",
+  "target": "2027-01-15",
+  "items": [
+    {
+      "id": "roadmap",
+      "title": "Strategic roadmap",
+      "status": "committed",
+      "path": "planning/ROADMAP.md",
+      "note": "Working two-phase plan; not an approved institutional commitment."
+    },
+    {
+      "id": "architecture",
+      "title": "Repository architecture",
+      "status": "committed",
+      "path": "README.md",
+      "note": "Directory scaffold with documented responsibilities."
+    },
+    {
+      "id": "dashboard",
+      "title": "Visual progress dashboard",
+      "status": "committed",
+      "path": "index.html",
+      "note": "Structured status and milestone display; browser/accessibility validation pending."
+    },
+    {
+      "id": "framework",
+      "title": "Faculty engagement framework",
+      "status": "draft",
+      "path": "framework/README.md",
+      "note": "Framework concept established; substantive source document pending."
+    },
+    {
+      "id": "starter-kit",
+      "title": "Institutional starter kit",
+      "status": "draft",
+      "path": "starter-kit/START-HERE.md",
+      "note": "Editable v0.1 source, examples and prompts; human review and environment tests pending."
+    },
+    {
+      "id": "knowledge",
+      "title": "Knowledge library",
+      "status": "scaffold",
+      "path": "knowledge-library/README.md",
+      "note": "Curation and review pending."
+    },
+    {
+      "id": "prompts",
+      "title": "Prompt library",
+      "status": "scaffold",
+      "path": "prompt-library/README.md",
+      "note": "Setup sequence drafted; cross-task catalog pending."
+    },
+    {
+      "id": "async",
+      "title": "Online, asynchronous AI fluency training",
+      "status": "scaffold",
+      "path": "tasks/asynchronous-training/README.md",
+      "note": "Priority MVP package 1; outline only."
+    },
+    {
+      "id": "workshop",
+      "title": "Faculty workshop",
+      "status": "scaffold",
+      "path": "tasks/faculty-workshop/README.md",
+      "note": "Priority MVP package 2; outline only."
+    },
+    {
+      "id": "institute",
+      "title": "Faculty AI institute",
+      "status": "scaffold",
+      "path": "tasks/faculty-institute/README.md",
+      "note": "Priority MVP package 3; outline only."
+    },
+    {
+      "id": "canvas",
+      "title": "Tested Canvas cartridge",
+      "status": "planned",
+      "path": "canvas-cartridges/README.md",
+      "note": "Import and content review not yet performed."
+    },
+    {
+      "id": "conference",
+      "title": "AAC&U seminar and demonstration",
+      "status": "planned",
+      "path": "dissemination/README.md",
+      "note": "Prepare and test conference materials."
+    },
+    {
+      "id": "evaluation",
+      "title": "Studio evaluation and evidence",
+      "status": "awaiting",
+      "path": "evidence/evaluation/README.md",
+      "note": "Instructor and student feedback pending; no outcome claims."
+    },
+    {
+      "id": "spring",
+      "title": "Spring dissemination and sustainability",
+      "status": "planned",
+      "path": "dissemination/README.md",
+      "note": "Outreach and future funding remain proposed."
+    }
+  ],
+  "milestones": [
+    {
+      "label": "Dec 7–13",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "title": "Website architecture and institutional starter kit",
+      "item_id": "starter-kit"
+    },
+    {
+      "label": "Dec 14–20",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "title": "Knowledge library and asynchronous training",
+      "item_id": "async"
+    },
+    {
+      "label": "Dec 21–27",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "title": "Faculty workshop package",
+      "item_id": "workshop"
+    },
+    {
+      "label": "Dec 28–Jan 3",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "title": "Faculty institute package",
+      "item_id": "institute"
+    },
+    {
+      "label": "Jan 4–10",
+      "start": "2027-01-04",
+      "end": "2027-01-10",
+      "title": "Integration, validation and presentation",
+      "item_id": "canvas"
+    },
+    {
+      "label": "Jan 11–15",
+      "start": "2027-01-11",
+      "end": "2027-01-15",
+      "title": "Quality assurance and MVP release",
+      "item_id": "conference"
+    },
+    {
+      "label": "Spring 2027",
+      "start": "2027-01-16",
+      "end": "2027-05-31",
+      "title": "Expand, engage and sustain",
+      "item_id": "spring"
+    }
+  ],
+  "reports": [
+    {
+      "date": "2026-12-06",
+      "title": "Foundation established; starter kit v0.1 drafted",
+      "path": "planning/progress/2026-12-06.md"
+    }
+  ]
+}

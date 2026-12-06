@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "version": "0.1",
+  "generated_on": "2026-12-06",
+  "purpose": "Reference context only, not operating instructions; includes local templates and a labeled Illinois example.",
+  "sources": [
+    {
+      "path": "starter-kit/context/branding.json",
+      "content": {
+        "schema_version": "1.0",
+        "status": "reference-example",
+        "institution": "University of Illinois Urbana-Champaign",
+        "reviewed_sources_date": "2026-12-06",
+        "colors": {
+          "primary": {
+            "orange": "#FF5F05",
+            "blue": "#13294B"
+          },
+          "secondary": {
+            "white": "#FFFFFF",
+            "storm": "#707372"
+          }
+        },
+        "typography": {
+          "headings": "Montserrat",
+          "body": "Source Sans Pro",
+          "serif": "Georgia",
+          "fallbacks": [
+            "system-ui",
+            "sans-serif"
+          ]
+        },
+        "layout": {
+          "prescription": "Use content-appropriate layouts; do not lock every page to a single arrangement.",
+          "accessibility": "Verify contrast for actual text/background combinations; do not convey meaning through color alone.",
+          "marks": "Obtain approved logo assets and review use requirements; no logo files included.",
+          "font_hosting": "Do not redistribute campus-provided font files or self-host them on this repository."
+        },
+        "sources": [
+          "https://brand.illinois.edu/visual-identity/color",
+          "https://brand.illinois.edu/visual-identity/typography",
+          "https://brand.illinois.edu/web/web-color",
+          "https://brand.illinois.edu/visual-identity/logo"
+        ],
+        "localization": "Replace institutional names, colors, typography and sources with verified local standards before use at another institution."
+      }
+    },
+    {
+      "path": "starter-kit/context/institutional-profile.md",
+      "content": "# Institutional profile — local template\nStatus: fillable; unverified until locally reviewed.\n\n- Institution and unit: [name, mandate, authoritative URL]\n- Mission and public purpose: [institutional mission source; relationship to educational development]\n- Audiences: [faculty, staff, students, partners; disciplinary needs]\n- Learning environment: [modalities, LMS, credentialing, language and access needs]\n- Support network: [educational development, IT, library, accessibility, governance]\n- Resource constraints: [staffing, time, licensing, compute and support capacity]\n- Decision authority and review cadence: [roles and dates]\n- Sources: [URL, document owner, effective date, last verification]\n\nDo not add personal details, student records or nonpublic institutional plans to public copies. Refer to the Illinois example for a filled public-source illustration.\n"
+    },
+    {
+      "path": "starter-kit/context/ai-fluency-principles.md",
+      "content": "# AI fluency principles\nStatus: proposed toolkit design principles; adapt and approve locally.\n\nAI fluency means being able to understand, use, critique and make informed choices about AI, including deciding not to use it. Proposed dimensions: conceptual understanding, applied collaboration, critical evaluation, metacognitive awareness, ethical/societal responsibility and intentional agency. These are design lenses, not a validated measurement instrument.\n\nPrioritize disciplinary goals, productive intellectual work, human judgment and equitable access. Provide flexible entry and exit points; do not equate tool use or confidence with learning. Explore potential benefits and harms through experience, comparison, reflection and revision. Seek appropriate evidence before claiming educational impact.\n"
+    },
+    {
+      "path": "starter-kit/context/technology-and-governance.md",
+      "content": "# Technology and governance — local template\nRecord one entry per proposed environment: vendor/product; independent, institutionally managed vendor, or campus-developed deployment; eligible users; authentication; permitted data classifications; retention/training settings; accessibility; integration; cost/compute; support owner; approval source/date; review date; limitations and non-AI alternative.\n\nBefore use: verify policy and contracts with the appropriate institutional authority. Do not infer approval for sensitive data from a general tool listing or assume all editions have identical protections. Use public or synthetic data unless the specific use and data are authorized. Consider ongoing maintenance, model changes, export portability, incident reporting and sunsetting. Route unresolved requirements to local decision-makers.\n"
+    },
+    {
+      "path": "starter-kit/context/content-standards.md",
+      "content": "# Content standards — local template\nFor each learning resource record purpose, audience, prerequisites, observable outcomes, instructional sequence, estimated effort, materials, assessment/feedback, accessibility and sources. Align activities to outcomes. Distinguish research, professional expertise, illustrative examples and evaluation findings. Include authorship, version, review date, reuse permissions and appropriate attribution.\n\nMaintain editable source separate from presentation and LMS packaging. Avoid artificial uniformity: use a layout that fits the content. Identify external assets, check licenses, and do not publish third-party materials or participant work without authority. Test exports and LMS imports in the target environment.\n"
+    },
+    {
+      "path": "starter-kit/context/accessibility-standards.md",
+      "content": "# Accessibility standards — local template\nRecord the locally applicable standards and authority, effective date, review owner and remediation process. Use WCAG 2.2 AA as a proposed design target unless local rules require something else; verify legal and institutional requirements separately.\n\nCheck heading hierarchy, meaningful links, text alternatives, captions/transcripts, contrast, keyboard/focus order, zoom/reflow, accessible forms/tables, reduced-motion needs and equivalent non-AI participation routes. Use automated checks plus manual keyboard and assistive-technology review. Provide an accessible alternative when a third-party tool cannot be made usable. Record unresolved barriers and avoid claiming conformance without testing.\n"
+    },
+    {
+      "path": "starter-kit/context/institutional-decisions.md",
+      "content": "# Institutional decisions — template\nMaintain one row per decision; do not confuse a proposal with approval.\n\n| ID | Date | Decision or open question | Status | Authority / source | Review date |\n|---|---|---|---|---|---|\n| D-001 | TBD | Which audiences and learning outcomes are in scope? | Open | Local owner | TBD |\n| D-002 | TBD | Which AI environments and data uses are permitted? | Open | Local IT/privacy authority | TBD |\n| D-003 | TBD | Which accessibility and brand requirements apply? | Open | Local authority | TBD |\n| D-004 | TBD | Which materials may be openly licensed and shared? | Open | Rights holder | TBD |\n\nUse status: proposed, approved, superseded, or open. Preserve history and record the reason for changes. Public copies must exclude confidential decisions.\n"
+    },
+    {
+      "path": "starter-kit/examples/illinois.md",
+      "content": "# Illinois institutional context — public-source example\nStatus: illustrative, sourced December 6, 2026; not an authorization or official policy interpretation.\n\n**Institution:** University of Illinois Urbana-Champaign; a public land-grant research university. Its mission connects education, discovery and engagement to public benefit. The toolkit's proposed statewide sharing supports that mission. Sources: https://illinois.edu/about/ and https://strategicplan.illinois.edu/purpose/.\n\n**Educational development:** Center for Innovation in Teaching & Learning (CITL). Its public AI teaching guidance and fluency modules provide practical learning resources. See https://citl.illinois.edu/integrate-ai-your-teaching and https://citl.illinois.edu/generative-ai-fluency-modules. Confirm current certificate requirements directly rather than relying on older versions.\n\n**Brand:** See ../context/branding.json for selected primary colors and typefaces with official source links. These are reference tokens, not a claim that an independently hosted prototype is an approved institutional website.\n\n**Technology:** Illinois maintains an enterprise GenAI information hub at https://genai.illinois.edu/ and teaching best practices at https://genai.illinois.edu/best-practices-teaching-and-learning/. Consult https://www.cybersecurity.illinois.edu/general-privacy-guidance/ for privacy considerations. Confirm product, edition, access and permitted data with the institution before use.\n\n**Accessibility:** Consult campus Digital Accessibility Policy HR-86 (https://cam.illinois.edu/policies/hr-86/), campus web accessibility guidance (https://brand.illinois.edu/web/web-accessibility), and minimum digital accessibility standards (https://access.illinois.edu/institutional-equity/ada/minimum-digital-accessibility-standards/). Requirements vary by resource type; do not substitute a generic checklist for an applicable standard.\n\n**Local decisions:** Toolkit launch, public licensing, external outreach, future funding and release readiness are proposed or require review. No student/instructor survey findings are asserted here.\n"
+    }
+  ]
+}

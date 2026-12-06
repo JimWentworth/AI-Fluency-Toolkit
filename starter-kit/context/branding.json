@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "status": "reference-example",
+  "institution": "University of Illinois Urbana-Champaign",
+  "reviewed_sources_date": "2026-12-06",
+  "colors": {
+    "primary": {
+      "orange": "#FF5F05",
+      "blue": "#13294B"
+    },
+    "secondary": {
+      "white": "#FFFFFF",
+      "storm": "#707372"
+    }
+  },
+  "typography": {
+    "headings": "Montserrat",
+    "body": "Source Sans Pro",
+    "serif": "Georgia",
+    "fallbacks": [
+      "system-ui",
+      "sans-serif"
+    ]
+  },
+  "layout": {
+    "prescription": "Use content-appropriate layouts; do not lock every page to a single arrangement.",
+    "accessibility": "Verify contrast for actual text/background combinations; do not convey meaning through color alone.",
+    "marks": "Obtain approved logo assets and review use requirements; no logo files included.",
+    "font_hosting": "Do not redistribute campus-provided font files or self-host them on this repository."
+  },
+  "sources": [
+    "https://brand.illinois.edu/visual-identity/color",
+    "https://brand.illinois.edu/visual-identity/typography",
+    "https://brand.illinois.edu/web/web-color",
+    "https://brand.illinois.edu/visual-identity/logo"
+  ],
+  "localization": "Replace institutional names, colors, typography and sources with verified local standards before use at another institution."
+}
