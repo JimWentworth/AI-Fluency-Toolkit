@@ -15,7 +15,7 @@ function start(data){
  const entries=data.entries.filter(e=>e.status!=="retired"&&(!category||e.category===category)&&(!kind||e.kind===kind)&&q.every(word=>[e.title,e.summary,categories.get(e.category),...e.tags,e.source].join(" ").toLowerCase().includes(word)));
  el("results").replaceChildren();el("count").textContent=entries.length+" of "+data.entries.filter(e=>e.status!=="retired").length+" resources";
  for(const e of entries){const card=node("article",undefined,"card"),h=node("h2"),a=node("a",e.title);
- if(e.locator.path)a.href=base+e.locator.path.split("/").map(encodeURIComponent).join("/");
+ if(e.locator.path)a.href="../"+e.locator.path.replace(/\.md$/,".html").split("/").map(encodeURIComponent).join("/");
  else if(e.locator.url&&e.locator.url.startsWith("https://"))a.href=e.locator.url;
  h.append(a);card.append(node("p",categories.get(e.category)+" · "+(kinds[e.kind]||e.kind),"meta"),h,node("p",statuses[e.status]||e.status,"status"),node("p",e.summary),node("p","Source: "+e.source,"meta"));el("results").append(card);}
  if(!entries.length)el("results").append(node("p","No matching resources. Try another topic or search."));

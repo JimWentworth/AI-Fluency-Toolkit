@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "routes": {
+    "README.md": "README.html",
+    "assets/README.md": "assets/README.html",
+    "canvas-cartridges/README.md": "canvas-cartridges/README.html",
+    "canvas-cartridges/RELEASE-WORKFLOW.md": "canvas-cartridges/RELEASE-WORKFLOW.html",
+    "curriculum/README.md": "curriculum/README.html",
+    "data/README.md": "data/README.html",
+    "dissemination/README.md": "dissemination/README.html",
+    "downloads/README.md": "downloads/README.html",
+    "evidence/README.md": "evidence/README.html",
+    "evidence/case-studies/README.md": "evidence/case-studies/README.html",
+    "evidence/evaluation/README.md": "evidence/evaluation/README.html",
+    "framework/FRAMEWORK.md": "framework/FRAMEWORK.html",
+    "framework/README.md": "framework/README.html",
+    "infrastructure/README.md": "infrastructure/README.html",
+    "knowledge-library/CURATION-QUEUE.md": "knowledge-library/CURATION-QUEUE.html",
+    "knowledge-library/README.md": "knowledge-library/README.html",
+    "knowledge-library/TAXONOMY.md": "knowledge-library/TAXONOMY.html",
+    "knowledge-library/topics/educational-judgment.md": "knowledge-library/topics/educational-judgment.html",
+    "knowledge-library/topics/institutional-technology-choices.md": "knowledge-library/topics/institutional-technology-choices.html",
+    "knowledge-library/topics/instructions-context-prompts.md": "knowledge-library/topics/instructions-context-prompts.html",
+    "knowledge-library/topics/learning-and-intellectual-work.md": "knowledge-library/topics/learning-and-intellectual-work.html",
+    "planning/README.md": "planning/README.html",
+    "planning/ROADMAP.md": "planning/ROADMAP.html",
+    "planning/progress/2026-12-06.md": "planning/progress/2026-12-06.html",
+    "planning/progress/README.md": "planning/progress/README.html",
+    "prompt-library/README.md": "prompt-library/README.html",
+    "starter-kit/PLATFORM-SETUP.md": "starter-kit/PLATFORM-SETUP.html",
+    "starter-kit/QA.md": "starter-kit/QA.html",
+    "starter-kit/README.md": "starter-kit/README.html",
+    "starter-kit/START-HERE.md": "starter-kit/START-HERE.html",
+    "starter-kit/consolidated/README.md": "starter-kit/consolidated/README.html",
+    "starter-kit/context/README.md": "starter-kit/context/README.html",
+    "starter-kit/context/accessibility-standards.md": "starter-kit/context/accessibility-standards.html",
+    "starter-kit/context/ai-fluency-principles.md": "starter-kit/context/ai-fluency-principles.html",
+    "starter-kit/context/content-standards.md": "starter-kit/context/content-standards.html",
+    "starter-kit/context/institutional-decisions.md": "starter-kit/context/institutional-decisions.html",
+    "starter-kit/context/institutional-profile.md": "starter-kit/context/institutional-profile.html",
+    "starter-kit/context/technology-and-governance.md": "starter-kit/context/technology-and-governance.html",
+    "starter-kit/examples/README.md": "starter-kit/examples/README.html",
+    "starter-kit/examples/illinois.md": "starter-kit/examples/illinois.html",
+    "starter-kit/instructions/README.md": "starter-kit/instructions/README.html",
+    "starter-kit/instructions/master-ai-instructions.md": "starter-kit/instructions/master-ai-instructions.html",
+    "starter-kit/prompts/README.md": "starter-kit/prompts/README.html",
+    "starter-kit/prompts/setup-sequence.md": "starter-kit/prompts/setup-sequence.html",
+    "tasks/README.md": "tasks/README.html",
+    "tasks/asynchronous-training/ADOPT-ADAPT.md": "tasks/asynchronous-training/ADOPT-ADAPT.html",
+    "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.md": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html",
+    "tasks/asynchronous-training/CREATE.md": "tasks/asynchronous-training/CREATE.html",
+    "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.md": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+    "tasks/asynchronous-training/PROMPTS.md": "tasks/asynchronous-training/PROMPTS.html",
+    "tasks/asynchronous-training/README.md": "tasks/asynchronous-training/README.html",
+    "tasks/asynchronous-training/TEMPLATES.md": "tasks/asynchronous-training/TEMPLATES.html",
+    "tasks/asynchronous-training/example-project/START-HERE.md": "tasks/asynchronous-training/example-project/START-HERE.html",
+    "tasks/asynchronous-training/example-project/context/curriculum-map.md": "tasks/asynchronous-training/example-project/context/curriculum-map.html",
+    "tasks/asynchronous-training/example-project/context/instructional-quality.md": "tasks/asynchronous-training/example-project/context/instructional-quality.html",
+    "tasks/asynchronous-training/example-project/context/interaction-specification.md": "tasks/asynchronous-training/example-project/context/interaction-specification.html",
+    "tasks/asynchronous-training/example-project/context/media-specification.md": "tasks/asynchronous-training/example-project/context/media-specification.html",
+    "tasks/asynchronous-training/example-project/context/module-specification.md": "tasks/asynchronous-training/example-project/context/module-specification.html",
+    "tasks/asynchronous-training/example-project/context/page-patterns.md": "tasks/asynchronous-training/example-project/context/page-patterns.html",
+    "tasks/asynchronous-training/example-project/context/program-brief.md": "tasks/asynchronous-training/example-project/context/program-brief.html",
+    "tasks/asynchronous-training/example-project/context/source-register.md": "tasks/asynchronous-training/example-project/context/source-register.html",
+    "tasks/asynchronous-training/example-project/instructions/task-instructions.md": "tasks/asynchronous-training/example-project/instructions/task-instructions.html",
+    "tasks/asynchronous-training/example-project/prompts/worked-sequence.md": "tasks/asynchronous-training/example-project/prompts/worked-sequence.html",
+    "tasks/asynchronous-training/example-project/review/QA.md": "tasks/asynchronous-training/example-project/review/QA.html",
+    "tasks/asynchronous-training/example-project/review/decision-log.md": "tasks/asynchronous-training/example-project/review/decision-log.html",
+    "tasks/asynchronous-training/example-project/review/worked-development.md": "tasks/asynchronous-training/example-project/review/worked-development.html",
+    "tasks/asynchronous-training/example-project/sources/assessment.md": "tasks/asynchronous-training/example-project/sources/assessment.html",
+    "tasks/asynchronous-training/example-project/sources/media-script.md": "tasks/asynchronous-training/example-project/sources/media-script.html",
+    "tasks/asynchronous-training/tutorials/LOCALIZE.md": "tasks/asynchronous-training/tutorials/LOCALIZE.html",
+    "tasks/faculty-institute/README.md": "tasks/faculty-institute/README.html",
+    "tasks/faculty-workshop/README.md": "tasks/faculty-workshop/README.html",
+    "tools/README.md": "tools/README.html",
+    "tools/WEB-LAYER.md": "tools/WEB-LAYER.html"
+  },
+  "documents": [
+    {
+      "source": "README.md",
+      "html": "README.html",
+      "title": "Repository overview",
+      "group": "Other resources",
+      "discoverable": false
+    },
+    {
+      "source": "assets/README.md",
+      "html": "assets/README.html",
+      "title": "Assets overview",
+      "group": "Other resources",
+      "discoverable": false
+    },
+    {
+      "source": "canvas-cartridges/README.md",
+      "html": "canvas-cartridges/README.html",
+      "title": "Canvas cartridges overview",
+      "group": "Canvas cartridges",
+      "discoverable": true
+    },
+    {
+      "source": "canvas-cartridges/RELEASE-WORKFLOW.md",
+      "html": "canvas-cartridges/RELEASE-WORKFLOW.html",
+      "title": "Canvas cartridge release workflow",
+      "group": "Canvas cartridges",
+      "discoverable": true
+    },
+    {
+      "source": "curriculum/README.md",
+      "html": "curriculum/README.html",
+      "title": "Curriculum overview",
+      "group": "Other resources",
+      "discoverable": true
+    },
+    {
+      "source": "data/README.md",
+      "html": "data/README.html",
+      "title": "Data overview",
+      "group": "Other resources",
+      "discoverable": false
+    },
+    {
+      "source": "dissemination/README.md",
+      "html": "dissemination/README.html",
+      "title": "Dissemination overview",
+      "group": "Other resources",
+      "discoverable": false
+    },
+    {
+      "source": "downloads/README.md",
+      "html": "downloads/README.html",
+      "title": "Downloads overview",
+      "group": "Other resources",
+      "discoverable": true
+    },
+    {
+      "source": "evidence/README.md",
+      "html": "evidence/README.html",
+      "title": "Evidence and practice overview",
+      "group": "Evidence and practice",
+      "discoverable": true
+    },
+    {
+      "source": "evidence/case-studies/README.md",
+      "html": "evidence/case-studies/README.html",
+      "title": "Case studies overview",
+      "group": "Evidence and practice",
+      "discoverable": true
+    },
+    {
+      "source": "evidence/evaluation/README.md",
+      "html": "evidence/evaluation/README.html",
+      "title": "Evaluation overview",
+      "group": "Evidence and practice",
+      "discoverable": true
+    },
+    {
+      "source": "framework/FRAMEWORK.md",
+      "html": "framework/FRAMEWORK.html",
+      "title": "Faculty Engagement Framework",
+      "group": "Framework",
+      "discoverable": true
+    },
+    {
+      "source": "framework/README.md",
+      "html": "framework/README.html",
+      "title": "Framework overview",
+      "group": "Framework",
+      "discoverable": true
+    },
+    {
+      "source": "infrastructure/README.md",
+      "html": "infrastructure/README.html",
+      "title": "Infrastructure overview",
+      "group": "Other resources",
+      "discoverable": true
+    },
+    {
+      "source": "knowledge-library/CURATION-QUEUE.md",
+      "html": "knowledge-library/CURATION-QUEUE.html",
+      "title": "CURATION QUEUE",
+      "group": "Knowledge library",
+      "discoverable": false
+    },
+    {
+      "source": "knowledge-library/README.md",
+      "html": "knowledge-library/README.html",
+      "title": "Knowledge library overview",
+      "group": "Knowledge library",
+      "discoverable": true
+    },
+    {
+      "source": "knowledge-library/TAXONOMY.md",
+      "html": "knowledge-library/TAXONOMY.html",
+      "title": "TAXONOMY",
+      "group": "Knowledge library",
+      "discoverable": false
+    },
+    {
+      "source": "knowledge-library/topics/educational-judgment.md",
+      "html": "knowledge-library/topics/educational-judgment.html",
+      "title": "Educational judgment",
+      "group": "Knowledge library",
+      "discoverable": true
+    },
+    {
+      "source": "knowledge-library/topics/institutional-technology-choices.md",
+      "html": "knowledge-library/topics/institutional-technology-choices.html",
+      "title": "Institutional technology choices",
+      "group": "Knowledge library",
+      "discoverable": true
+    },
+    {
+      "source": "knowledge-library/topics/instructions-context-prompts.md",
+      "html": "knowledge-library/topics/instructions-context-prompts.html",
+      "title": "Instructions context prompts",
+      "group": "Knowledge library",
+      "discoverable": true
+    },
+    {
+      "source": "knowledge-library/topics/learning-and-intellectual-work.md",
+      "html": "knowledge-library/topics/learning-and-intellectual-work.html",
+      "title": "Learning and intellectual work",
+      "group": "Knowledge library",
+      "discoverable": true
+    },
+    {
+      "source": "planning/README.md",
+      "html": "planning/README.html",
+      "title": "Planning overview",
+      "group": "Development",
+      "discoverable": false
+    },
+    {
+      "source": "planning/ROADMAP.md",
+      "html": "planning/ROADMAP.html",
+      "title": "Strategic roadmap",
+      "group": "Development",
+      "discoverable": false
+    },
+    {
+      "source": "planning/progress/2026-12-06.md",
+      "html": "planning/progress/2026-12-06.html",
+      "title": "2026 12 06",
+      "group": "Development",
+      "discoverable": false
+    },
+    {
+      "source": "planning/progress/README.md",
+      "html": "planning/progress/README.html",
+      "title": "Progress overview",
+      "group": "Development",
+      "discoverable": false
+    },
+    {
+      "source": "prompt-library/README.md",
+      "html": "prompt-library/README.html",
+      "title": "Prompt library overview",
+      "group": "Prompt library",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/PLATFORM-SETUP.md",
+      "html": "starter-kit/PLATFORM-SETUP.html",
+      "title": "Platform setup tutorials",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/QA.md",
+      "html": "starter-kit/QA.html",
+      "title": "Starter kit verification and QA",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/README.md",
+      "html": "starter-kit/README.html",
+      "title": "Starter kit overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/START-HERE.md",
+      "html": "starter-kit/START-HERE.html",
+      "title": "Start your AI project",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/consolidated/README.md",
+      "html": "starter-kit/consolidated/README.html",
+      "title": "Consolidated overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/README.md",
+      "html": "starter-kit/context/README.html",
+      "title": "Context overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/accessibility-standards.md",
+      "html": "starter-kit/context/accessibility-standards.html",
+      "title": "Accessibility standards",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/ai-fluency-principles.md",
+      "html": "starter-kit/context/ai-fluency-principles.html",
+      "title": "Ai fluency principles",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/content-standards.md",
+      "html": "starter-kit/context/content-standards.html",
+      "title": "Content standards",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/institutional-decisions.md",
+      "html": "starter-kit/context/institutional-decisions.html",
+      "title": "Institutional decisions",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/institutional-profile.md",
+      "html": "starter-kit/context/institutional-profile.html",
+      "title": "Institutional profile",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/context/technology-and-governance.md",
+      "html": "starter-kit/context/technology-and-governance.html",
+      "title": "Technology and governance",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/examples/README.md",
+      "html": "starter-kit/examples/README.html",
+      "title": "Examples overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/examples/illinois.md",
+      "html": "starter-kit/examples/illinois.html",
+      "title": "Illinois",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/instructions/README.md",
+      "html": "starter-kit/instructions/README.html",
+      "title": "Instructions overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/instructions/master-ai-instructions.md",
+      "html": "starter-kit/instructions/master-ai-instructions.html",
+      "title": "Master ai instructions",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/prompts/README.md",
+      "html": "starter-kit/prompts/README.html",
+      "title": "Prompts overview",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "starter-kit/prompts/setup-sequence.md",
+      "html": "starter-kit/prompts/setup-sequence.html",
+      "title": "Setup sequence",
+      "group": "Starter kit",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/README.md",
+      "html": "tasks/README.html",
+      "title": "Task library overview",
+      "group": "Task library",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/ADOPT-ADAPT.md",
+      "html": "tasks/asynchronous-training/ADOPT-ADAPT.html",
+      "title": "Adopt and Adapt: Canvas and other LMSs",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.md",
+      "html": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html",
+      "title": "Canonical document crosswalk",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/CREATE.md",
+      "html": "tasks/asynchronous-training/CREATE.html",
+      "title": "Create your own curriculum",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.md",
+      "html": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+      "title": "Illinois module development case study",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/PROMPTS.md",
+      "html": "tasks/asynchronous-training/PROMPTS.html",
+      "title": "Curriculum production prompts",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/README.md",
+      "html": "tasks/asynchronous-training/README.html",
+      "title": "Asynchronous training package overview",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/TEMPLATES.md",
+      "html": "tasks/asynchronous-training/TEMPLATES.html",
+      "title": "Curriculum development worksheets",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/START-HERE.md",
+      "html": "tasks/asynchronous-training/example-project/START-HERE.html",
+      "title": "Worked example AI project",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/curriculum-map.md",
+      "html": "tasks/asynchronous-training/example-project/context/curriculum-map.html",
+      "title": "Curriculum map",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/instructional-quality.md",
+      "html": "tasks/asynchronous-training/example-project/context/instructional-quality.html",
+      "title": "Instructional quality",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/interaction-specification.md",
+      "html": "tasks/asynchronous-training/example-project/context/interaction-specification.html",
+      "title": "Interaction specification",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/media-specification.md",
+      "html": "tasks/asynchronous-training/example-project/context/media-specification.html",
+      "title": "Media specification",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/module-specification.md",
+      "html": "tasks/asynchronous-training/example-project/context/module-specification.html",
+      "title": "Module specification",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/page-patterns.md",
+      "html": "tasks/asynchronous-training/example-project/context/page-patterns.html",
+      "title": "Page patterns",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/program-brief.md",
+      "html": "tasks/asynchronous-training/example-project/context/program-brief.html",
+      "title": "Program brief",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/context/source-register.md",
+      "html": "tasks/asynchronous-training/example-project/context/source-register.html",
+      "title": "Source register",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/instructions/task-instructions.md",
+      "html": "tasks/asynchronous-training/example-project/instructions/task-instructions.html",
+      "title": "Task instructions",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/prompts/worked-sequence.md",
+      "html": "tasks/asynchronous-training/example-project/prompts/worked-sequence.html",
+      "title": "Worked sequence",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/review/QA.md",
+      "html": "tasks/asynchronous-training/example-project/review/QA.html",
+      "title": "QA",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/review/decision-log.md",
+      "html": "tasks/asynchronous-training/example-project/review/decision-log.html",
+      "title": "Decision log",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/review/worked-development.md",
+      "html": "tasks/asynchronous-training/example-project/review/worked-development.html",
+      "title": "Worked development",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/sources/assessment.md",
+      "html": "tasks/asynchronous-training/example-project/sources/assessment.html",
+      "title": "Assessment",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/example-project/sources/media-script.md",
+      "html": "tasks/asynchronous-training/example-project/sources/media-script.html",
+      "title": "Media script",
+      "group": "Worked example",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/asynchronous-training/tutorials/LOCALIZE.md",
+      "html": "tasks/asynchronous-training/tutorials/LOCALIZE.html",
+      "title": "Institutional customization tutorial",
+      "group": "Asynchronous training",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/README.md",
+      "html": "tasks/faculty-institute/README.html",
+      "title": "Create a Faculty AI Institute",
+      "group": "Task library",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/README.md",
+      "html": "tasks/faculty-workshop/README.html",
+      "title": "Design a Faculty Workshop",
+      "group": "Task library",
+      "discoverable": true
+    },
+    {
+      "source": "tools/README.md",
+      "html": "tools/README.html",
+      "title": "Tools overview",
+      "group": "Other resources",
+      "discoverable": false
+    },
+    {
+      "source": "tools/WEB-LAYER.md",
+      "html": "tools/WEB-LAYER.html",
+      "title": "Web architecture and maintenance",
+      "group": "Development",
+      "discoverable": false
+    }
+  ]
+}

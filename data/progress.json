@@ -22,7 +22,7 @@
       "title": "Visual progress dashboard",
       "status": "committed",
       "path": "index.html",
-      "note": "Structured status and milestone display; browser/accessibility validation pending."
+      "note": "Development dashboard preserved; linked audience resource hub and HTML reading pages added. Browser and deployment validation pending."
     },
     {
       "id": "framework",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Framework, knowledge library, example project and supporting tutorials developed",
+      "title": "Toolkit framework, examples, tutorials and audience web layer developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

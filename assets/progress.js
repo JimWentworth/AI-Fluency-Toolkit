@@ -3,7 +3,7 @@ const labels={committed:"Committed",draft:"Draft",scaffold:"Scaffold",planned:"P
 const byId=id=>document.getElementById(id);
 const make=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e;};
 const repo="https://github.com/JimWentworth/AI-Fluency-Toolkit/blob/main/";
-function link(title,path){const a=make("a",title);a.href=repo+path.split("/").map(encodeURIComponent).join("/");return a;}
+function link(title,path){const a=make("a",title);a.href=path.replace(/\.md$/,".html").split("/").map(encodeURIComponent).join("/");return a;}
 function render(data){
  if(!Array.isArray(data.items)||!Array.isArray(data.milestones)||!Array.isArray(data.reports))throw Error("Invalid progress record");
  const counts=Object.fromEntries(Object.keys(labels).map(k=>[k,0]));
