@@ -9,16 +9,16 @@
       "path": "resources/index.html"
     },
     {
-      "label": "Tasks",
-      "path": "tasks/index.html"
-    },
-    {
-      "label": "Framework",
-      "path": "framework/index.html"
+      "label": "Toolkit Overview",
+      "path": "resources/about.html"
     },
     {
       "label": "Institutional Context",
       "path": "starter-kit/index.html"
+    },
+    {
+      "label": "Tasks",
+      "path": "tasks/index.html"
     },
     {
       "label": "Knowledge",

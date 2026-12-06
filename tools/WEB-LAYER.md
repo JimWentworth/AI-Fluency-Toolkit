@@ -13,3 +13,7 @@ All standard audience pages use the common header, global navigation, shared sty
 ## Context builder
 
 The starter-kit landing page is the interactive context builder. Its six-step field definitions are embedded in assets/context-builder.js and mirrored in data/context-builder-spec.json for inspection; update both together when changing fields, and keep the HTML inputs aligned. Exported context is generated entirely in the browser from locally entered information plus the fetched maintained master instructions. Session files and exports are explicit downloads; no persistent browser storage or remote submission is implemented. Verify blank, example and invalid inputs, import/export round trips, ZIP contents, clipboard behavior, mobile and keyboard navigation. Local inputs are not automatically verified.
+
+## Audience navigation
+
+Explore is the primary resource hub. Its six tiles follow the global navigation order: Toolkit Overview, Institutional Context, Tasks, Knowledge, Prompts, Downloads. The overview explains the toolkit and its Adopt / Adapt / Create options; the Faculty Engagement Framework is linked as an educational foundation there and remains searchable. The framework is not a required entry step. The development dashboard retains its separate role. Keep new pages aligned with data/site-shell.json.
