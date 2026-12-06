@@ -21,3 +21,7 @@ The original Studio's four live-day themes can support the broader five-phase pr
 The Illinois integration-plan assignment asked for a short first-person statement of a specific idea, course context, learning goal, insights from at least two lenses, an unresolved concern and a concrete next step. Its criteria addressed specificity, alignment, reflection and actionability.
 
 For adaptation, broaden the decision to include an AI-free, bounded-AI or AI-enabled approach. Use [project development](PROJECT-DEVELOPMENT.md) and [templates](TEMPLATES.md) to capture decisions across phases.
+
+## Activity resources
+
+[Phase-specific activities, 8 Lenses and Course Design Sprint](activities/index.html) include adaptable Canvas HTML fragments and facilitator guides. See the [source inventory](activities/SOURCE-INVENTORY.md) for the original artifacts and adaptations.

@@ -87,7 +87,12 @@
     "tasks/faculty-institute/EVALUATION.md": "tasks/faculty-institute/EVALUATION.html",
     "tasks/faculty-institute/TEMPLATES.md": "tasks/faculty-institute/TEMPLATES.html",
     "tasks/faculty-institute/PROMPTS.md": "tasks/faculty-institute/PROMPTS.html",
-    "tasks/faculty-institute/START-HERE.md": "tasks/faculty-institute/START-HERE.html"
+    "tasks/faculty-institute/START-HERE.md": "tasks/faculty-institute/START-HERE.html",
+    "tasks/faculty-institute/activities/PHASE-ACTIVITIES.md": "tasks/faculty-institute/activities/PHASE-ACTIVITIES.html",
+    "tasks/faculty-institute/activities/EIGHT-LENSES.md": "tasks/faculty-institute/activities/EIGHT-LENSES.html",
+    "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.md": "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.html",
+    "tasks/faculty-institute/activities/INTEGRATION-PLAN.md": "tasks/faculty-institute/activities/INTEGRATION-PLAN.html",
+    "tasks/faculty-institute/activities/SOURCE-INVENTORY.md": "tasks/faculty-institute/activities/SOURCE-INVENTORY.html"
   },
   "documents": [
     {
@@ -696,6 +701,41 @@
       "source": "tasks/faculty-institute/START-HERE.md",
       "html": "tasks/faculty-institute/START-HERE.html",
       "title": "Faculty institute kit setup",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/activities/PHASE-ACTIVITIES.md",
+      "html": "tasks/faculty-institute/activities/PHASE-ACTIVITIES.html",
+      "title": "Phase-specific Studio activities and Canvas resources",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/activities/EIGHT-LENSES.md",
+      "html": "tasks/faculty-institute/activities/EIGHT-LENSES.html",
+      "title": "Eight Lenses facilitator guide",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.md",
+      "html": "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.html",
+      "title": "Course Design Sprint facilitator guide",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/activities/INTEGRATION-PLAN.md",
+      "html": "tasks/faculty-institute/activities/INTEGRATION-PLAN.html",
+      "title": "Draft an integration plan",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/activities/SOURCE-INVENTORY.md",
+      "html": "tasks/faculty-institute/activities/SOURCE-INVENTORY.html",
+      "title": "Original Studio resource inventory",
       "group": "Faculty institute",
       "discoverable": true
     }

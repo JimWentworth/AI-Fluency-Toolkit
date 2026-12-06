@@ -580,6 +580,75 @@
       "source": "December 2026 CITL retrospective, Faculty Fellows orientation and integration-plan assignment; working synthesis",
       "reviewed_on": null,
       "rights": "Working draft; original materials and instruments not distributed"
+    },
+    {
+      "id": "studio-activities",
+      "title": "Phase-specific Studio activities and Canvas resources",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/activities/PHASE-ACTIVITIES.md"
+      },
+      "summary": "Phase-specific activities, outputs and adaptable Canvas HTML.",
+      "tags": [
+        "studio",
+        "activities",
+        "judgment"
+      ],
+      "tasks": [
+        "faculty-institute",
+        "faculty-workshop"
+      ],
+      "source": "Original Studio artifacts and AAC&U proposal; adaptation",
+      "reviewed_on": null,
+      "rights": "Draft; original materials linked, not redistributed"
+    },
+    {
+      "id": "studio-eight-lenses",
+      "title": "Eight Lenses for AI Integration",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/activities/EIGHT-LENSES.md"
+      },
+      "summary": "Original lens titles and adapted questions and prompts.",
+      "tags": [
+        "studio",
+        "activities",
+        "judgment"
+      ],
+      "tasks": [
+        "faculty-institute",
+        "faculty-workshop"
+      ],
+      "source": "Original Studio artifacts and AAC&U proposal; adaptation",
+      "reviewed_on": null,
+      "rights": "Draft; original materials linked, not redistributed"
+    },
+    {
+      "id": "studio-sprint",
+      "title": "Course Design Sprint",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/activities/COURSE-DESIGN-SPRINT.md"
+      },
+      "summary": "A 20-minute conference adaptation with peer critique.",
+      "tags": [
+        "studio",
+        "activities",
+        "judgment"
+      ],
+      "tasks": [
+        "faculty-institute",
+        "faculty-workshop"
+      ],
+      "source": "Original Studio artifacts and AAC&U proposal; adaptation",
+      "reviewed_on": null,
+      "rights": "Draft; original materials linked, not redistributed"
     }
   ]
 }
