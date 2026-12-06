@@ -1,0 +1,15 @@
+{
+  "version": "0.1",
+  "status": "working-demonstration",
+  "files": [
+    "README.md",
+    "DESIGN-GUIDE.md",
+    "WORKED-WORKSHOP.md",
+    "TEMPLATES.md",
+    "PROMPTS.md",
+    "QA.md",
+    "START-HERE.md",
+    "PACKAGE-MANIFEST.json"
+  ],
+  "notes": "Task-specific files; use with your separate institutional context kit."
+}

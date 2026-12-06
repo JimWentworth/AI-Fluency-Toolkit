@@ -62,9 +62,9 @@
     {
       "id": "workshop",
       "title": "Faculty workshop",
-      "status": "scaffold",
-      "path": "tasks/faculty-workshop/README.md",
-      "note": "Priority MVP package 2; outline only."
+      "status": "draft",
+      "path": "tasks/faculty-workshop/index.html",
+      "note": "v0.1 design guide, 60-minute worked workshop, worksheets, six prompts, QA and eight-file ZIP; review and facilitation tests pending."
     },
     {
       "id": "institute",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Toolkit framework, examples, website and institutional context builder developed",
+      "title": "Toolkit foundations, context builder and faculty workshop package developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

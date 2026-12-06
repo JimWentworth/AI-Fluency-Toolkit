@@ -470,6 +470,50 @@
       "source": "Newly authored example informed by the Illinois case study; not an original certificate module",
       "reviewed_on": null,
       "rights": "working demonstration; local review and release permission pending"
+    },
+    {
+      "id": "workshop-design",
+      "title": "Designing experiential faculty development",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-workshop/DESIGN-GUIDE.md"
+      },
+      "summary": "Purpose, active inquiry, application and evidence; Illinois examples.",
+      "tags": [
+        "workshop",
+        "facilitation",
+        "judgment"
+      ],
+      "tasks": [
+        "faculty-workshop"
+      ],
+      "source": "Illinois November 9 assessment opening materials and AAC&U proposal; new working synthesis",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials not distributed"
+    },
+    {
+      "id": "workshop-example",
+      "title": "Worked assessment workshop",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-workshop/WORKED-WORKSHOP.md"
+      },
+      "summary": "A 60-minute newly authored workshop with a fictional case and design sprint.",
+      "tags": [
+        "workshop",
+        "facilitation",
+        "judgment"
+      ],
+      "tasks": [
+        "faculty-workshop"
+      ],
+      "source": "Illinois November 9 assessment opening materials and AAC&U proposal; new working synthesis",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials not distributed"
     }
   ]
 }

@@ -73,7 +73,13 @@
     "tasks/faculty-institute/README.md": "tasks/faculty-institute/README.html",
     "tasks/faculty-workshop/README.md": "tasks/faculty-workshop/README.html",
     "tools/README.md": "tools/README.html",
-    "tools/WEB-LAYER.md": "tools/WEB-LAYER.html"
+    "tools/WEB-LAYER.md": "tools/WEB-LAYER.html",
+    "tasks/faculty-workshop/DESIGN-GUIDE.md": "tasks/faculty-workshop/DESIGN-GUIDE.html",
+    "tasks/faculty-workshop/WORKED-WORKSHOP.md": "tasks/faculty-workshop/WORKED-WORKSHOP.html",
+    "tasks/faculty-workshop/TEMPLATES.md": "tasks/faculty-workshop/TEMPLATES.html",
+    "tasks/faculty-workshop/PROMPTS.md": "tasks/faculty-workshop/PROMPTS.html",
+    "tasks/faculty-workshop/QA.md": "tasks/faculty-workshop/QA.html",
+    "tasks/faculty-workshop/START-HERE.md": "tasks/faculty-workshop/START-HERE.html"
   },
   "documents": [
     {
@@ -569,8 +575,8 @@
     {
       "source": "tasks/faculty-workshop/README.md",
       "html": "tasks/faculty-workshop/README.html",
-      "title": "Design a Faculty Workshop",
-      "group": "Task library",
+      "title": "Faculty workshop overview",
+      "group": "Faculty workshop",
       "discoverable": true
     },
     {
@@ -586,6 +592,48 @@
       "title": "Web architecture and maintenance",
       "group": "Development",
       "discoverable": false
+    },
+    {
+      "source": "tasks/faculty-workshop/DESIGN-GUIDE.md",
+      "html": "tasks/faculty-workshop/DESIGN-GUIDE.html",
+      "title": "Designing experiential faculty development",
+      "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/WORKED-WORKSHOP.md",
+      "html": "tasks/faculty-workshop/WORKED-WORKSHOP.html",
+      "title": "Worked workshop: What does student work demonstrate?",
+      "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/TEMPLATES.md",
+      "html": "tasks/faculty-workshop/TEMPLATES.html",
+      "title": "Workshop planning and participant worksheets",
+      "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/PROMPTS.md",
+      "html": "tasks/faculty-workshop/PROMPTS.html",
+      "title": "Workshop development prompts",
+      "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/QA.md",
+      "html": "tasks/faculty-workshop/QA.html",
+      "title": "Evaluate and revise a faculty workshop",
+      "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-workshop/START-HERE.md",
+      "html": "tasks/faculty-workshop/START-HERE.html",
+      "title": "Workshop development kit setup",
+      "group": "Faculty workshop",
+      "discoverable": true
     }
   ]
 }
