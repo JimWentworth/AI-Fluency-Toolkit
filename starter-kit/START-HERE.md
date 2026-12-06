@@ -6,7 +6,7 @@ A reusable institutional environment for educational development, independent of
 
 ## Interactive context builder
 
-Use [Define your context](index.html) to work through six guided decisions, review unresolved fields, and download a locally supplied draft project kit as a ZIP or individual documents. You can also save and resume a JSON session. Entries are processed in the browser and are not automatically stored or sent to an AI service. Review all facts, permissions and requirements locally before using the exported materials.
+Use [Define your context](index.html) to start with an institution website and optional official source links. Add your audience and educational purpose. Review sources manually or use the research prompt in an approved web-enabled AI tool. Import findings, check their evidence, then download a draft kit. The builder does not browse or verify websites. Save a session to resume. Review all facts and permissions locally.
 
 ## 1. Learn the three layers
 | Layer | Function | Example |

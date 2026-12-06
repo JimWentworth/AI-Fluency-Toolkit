@@ -1,64 +1,128 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "steps": [
     {
-      "id": "profile",
-      "title": "Describe your institution",
-      "purpose": "Identify who you serve and what they need.",
-      "action": "Use public institutional information. Leave unknowns blank.",
+      "id": "sources",
+      "title": "Find institutional sources",
+      "purpose": "Start with your institution's website.",
       "fields": [
         {
-          "id": "institution",
-          "label": "Institution or unit name",
-          "type": "text",
-          "placeholder": "e.g. Center for Teaching and Learning",
+          "id": "website",
+          "label": "University or institution website",
+          "type": "url",
+          "placeholder": "https://...",
           "key": true
         },
         {
-          "id": "audience",
-          "label": "Primary audiences",
+          "id": "institution",
+          "label": "Institution name (if known)",
+          "type": "text",
+          "placeholder": "e.g. Center for Teaching and Learning",
+          "key": false
+        },
+        {
+          "id": "unitUrl",
+          "label": "Teaching and learning center or unit",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "brandUrl",
+          "label": "Branding guidelines",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "policyUrl",
+          "label": "Institutional policies or AI guidance",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "technologyUrl",
+          "label": "Approved AI tools or technology services",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "accessibilityUrl",
+          "label": "Accessibility requirements",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "qualityUrl",
+          "label": "Teaching and course design standards",
+          "type": "url",
+          "placeholder": "https://...",
+          "key": false
+        },
+        {
+          "id": "otherSources",
+          "label": "Other relevant links",
           "type": "textarea",
-          "placeholder": "e.g. instructors new to generative AI",
+          "placeholder": "One URL per line; optional"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "title": "Tell us about your work",
+      "purpose": "Describe your audience and purpose.",
+      "fields": [
+        {
+          "id": "audience",
+          "label": "Who are you developing resources for?",
+          "type": "textarea",
+          "placeholder": "e.g. faculty, students, or both",
           "key": true
         },
         {
           "id": "need",
-          "label": "Educational needs and priorities",
+          "label": "What are you trying to accomplish?",
           "type": "textarea",
-          "placeholder": "e.g. redesign assessment; develop AI literacy",
+          "placeholder": "e.g. build AI fluency or support assessment redesign",
           "key": true
         },
         {
           "id": "capacity",
-          "label": "Resources and constraints",
+          "label": "Anything that affects your work? (optional)",
           "type": "textarea",
-          "placeholder": "Time, staffing, budget, access, delivery"
+          "placeholder": "Time, staff, budget, delivery or access",
+          "key": false
         },
+        {
+          "id": "owner",
+          "label": "Who will review the materials? (optional)",
+          "type": "text",
+          "placeholder": "Role or office",
+          "key": false
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and review",
+      "purpose": "Find and review established information.",
+      "fields": [
         {
           "id": "profileSource",
           "label": "Source or responsible reviewer",
           "type": "textarea",
-          "placeholder": "Public source or responsible role"
-        }
-      ],
-      "example": "Example: Illinois CITL supports faculty through asynchronous modules, workshops and consultation.",
-      "learn_more": {
-        "path": "examples/illinois.html",
-        "label": "Illinois context example"
-      }
-    },
-    {
-      "id": "purpose",
-      "title": "Establish your educational purpose",
-      "purpose": "State what participants should learn or be able to judge.",
-      "action": "Write one or two outcomes and how you would observe them.",
-      "fields": [
+          "placeholder": "Public source or responsible role",
+          "key": false
+        },
         {
           "id": "goals",
           "label": "Intended learning outcomes",
           "type": "textarea",
           "placeholder": "e.g. justify an AI-use decision",
-          "key": true
+          "key": false
         },
         {
           "id": "stance",
@@ -82,172 +146,129 @@
               "Begin with a manual / AI-free development process"
             ]
           ],
-          "key": true
+          "key": false
         },
         {
           "id": "evidence",
           "label": "How will you recognize success?",
           "type": "textarea",
           "placeholder": "e.g. a reasoned decision and supporting evidence",
-          "key": true
+          "key": false
         },
         {
           "id": "principleSource",
           "label": "Relevant principles or sources",
           "type": "textarea",
-          "placeholder": "Local principles or framework link"
-        }
-      ],
-      "example": "Example: An educator can justify when AI supports a learning goal and when independent work is preferable.",
-      "learn_more": {
-        "path": "../framework/index.html",
-        "label": "Faculty Engagement Framework"
-      }
-    },
-    {
-      "id": "governance",
-      "title": "Identify technology and governance",
-      "purpose": "Record which tools and uses are authorized.",
-      "action": "Consult local policy and support offices. Do not assume access means approval.",
-      "fields": [
+          "placeholder": "Local principles or framework link",
+          "key": false
+        },
         {
           "id": "tools",
           "label": "Tools and deployment arrangements",
           "type": "textarea",
           "placeholder": "Tool, deployment type, approval status",
-          "key": true
+          "key": false
         },
         {
           "id": "dataRules",
           "label": "Data handling and authorization boundaries",
           "type": "textarea",
           "placeholder": "Permitted data and restrictions",
-          "key": true
+          "key": false
         },
         {
           "id": "policies",
           "label": "Relevant local policies and requirements",
           "type": "textarea",
-          "placeholder": "Relevant policy titles or links"
+          "placeholder": "Relevant policy titles or links",
+          "key": false
         },
         {
           "id": "support",
           "label": "Support and infrastructure",
           "type": "textarea",
-          "placeholder": "Support, hosting, access, maintenance"
+          "placeholder": "Support, hosting, access, maintenance",
+          "key": false
         },
         {
           "id": "governanceSource",
           "label": "Sources / authority / date",
           "type": "textarea",
           "placeholder": "Policy link, responsible office, date",
-          "key": true
-        }
-      ],
-      "example": "Example: Distinguish a campus-managed vendor service from a campus-hosted tool.",
-      "learn_more": {
-        "path": "../knowledge-library/topics/institutional-technology-choices.html",
-        "label": "Technology choices"
-      }
-    },
-    {
-      "id": "branding",
-      "title": "Define visual and accessibility context",
-      "purpose": "Record local brand and accessibility requirements.",
-      "action": "Use official brand guidance and identify who reviews accessibility.",
-      "fields": [
+          "key": false
+        },
         {
           "id": "primary",
           "label": "Primary color (hex)",
           "type": "text",
           "placeholder": "#13294B",
-          "color": true
+          "color": true,
+          "key": false
         },
         {
           "id": "accent",
           "label": "Accent color (hex)",
           "type": "text",
           "placeholder": "#FF5F05",
-          "color": true
+          "color": true,
+          "key": false
         },
         {
           "id": "headings",
           "label": "Heading font",
           "type": "text",
-          "placeholder": "Approved font or system-ui"
+          "placeholder": "Approved font or system-ui",
+          "key": false
         },
         {
           "id": "bodyFont",
           "label": "Body font",
           "type": "text",
-          "placeholder": "Approved font or system-ui"
+          "placeholder": "Approved font or system-ui",
+          "key": false
         },
         {
           "id": "brandSource",
           "label": "Brand sources and mark/font restrictions",
           "type": "textarea",
-          "placeholder": "Official guidance; logo and font restrictions"
+          "placeholder": "Official guidance; logo and font restrictions",
+          "key": false
         },
         {
           "id": "accessibility",
           "label": "Accessibility requirements and review process",
           "type": "textarea",
           "placeholder": "Requirements, checks and reviewer",
-          "key": true
-        }
-      ],
-      "example": "Example: Illinois-inspired navy and orange define a palette, not a fixed page layout.",
-      "learn_more": {
-        "path": "../tasks/asynchronous-training/tutorials/LOCALIZE.html",
-        "label": "Customization example"
-      }
-    },
-    {
-      "id": "quality",
-      "title": "Define instructional quality standards",
-      "purpose": "Decide what makes an instructional resource acceptable.",
-      "action": "Specify learning alignment, evidence, feedback and review criteria.",
-      "fields": [
+          "key": false
+        },
         {
           "id": "alignment",
           "label": "Instructional design and alignment requirements",
           "type": "textarea",
           "placeholder": "Outcomes, practice, feedback, assessment",
-          "key": true
+          "key": false
         },
         {
           "id": "depth",
           "label": "Instructional depth and evidence standards",
           "type": "textarea",
           "placeholder": "Evidence, accuracy and intellectual work",
-          "key": true
+          "key": false
         },
         {
           "id": "formats",
           "label": "Delivery and format requirements",
           "type": "textarea",
-          "placeholder": "e.g. Canvas, editable HTML, transcripts"
+          "placeholder": "e.g. Canvas, editable HTML, transcripts",
+          "key": false
         },
         {
           "id": "reviewers",
           "label": "Review, ownership and maintenance",
           "type": "textarea",
           "placeholder": "Review roles and revision schedule",
-          "key": true
-        }
-      ],
-      "example": "Example: A source-critique activity requires learners to evaluate evidence, not just read an AI explanation.",
-      "learn_more": {
-        "path": "../tasks/asynchronous-training/example-project/preview/index.html",
-        "label": "Sample learning module"
-      }
-    },
-    {
-      "id": "instructions",
-      "title": "Establish operating instructions",
-      "purpose": "Set expectations for drafting, critique and approval.",
-      "action": "Review the master instructions. Keep local reference facts separate from operating rules.",
-      "fields": [
+          "key": false
+        },
         {
           "id": "workflow",
           "label": "Preferred collaboration process",
@@ -270,39 +291,34 @@
               "Use the same review process manually; no AI required"
             ]
           ],
-          "key": true
+          "key": false
         },
         {
           "id": "approval",
           "label": "Human decision and release boundaries",
           "type": "textarea",
           "placeholder": "Who approves what, and when?",
-          "key": true
+          "key": false
         },
         {
           "id": "open",
           "label": "Unresolved decisions or questions",
           "type": "textarea",
-          "placeholder": "What still needs confirmation?"
-        },
-        {
-          "id": "owner",
-          "label": "Context owner or responsible role",
-          "type": "text",
-          "placeholder": "Responsible role",
-          "key": true
+          "placeholder": "What still needs confirmation?",
+          "key": false
         },
         {
           "id": "reviewDate",
           "label": "Local review date (if known)",
-          "type": "date"
+          "type": "date",
+          "key": false
+        },
+        {
+          "id": "researchEvidence",
+          "type": "hidden",
+          "label": "Research provenance"
         }
-      ],
-      "example": "Example: Critique a draft against agreed criteria before revising it.",
-      "learn_more": {
-        "path": "START-HERE.html",
-        "label": "Instructions, context and prompts"
-      }
+      ]
     }
   ],
   "stanceLabels": {
@@ -316,5 +332,25 @@
     "staged": "Plan → draft → critique → human decision → revise",
     "small": "Work in small reviewed batches; obtain approval before scaling",
     "manual": "Use the same review process manually; no AI required"
-  }
+  },
+  "research_fields": [
+    "institution",
+    "profileSource",
+    "principleSource",
+    "tools",
+    "dataRules",
+    "policies",
+    "support",
+    "governanceSource",
+    "primary",
+    "accent",
+    "headings",
+    "bodyFont",
+    "brandSource",
+    "accessibility",
+    "alignment",
+    "depth",
+    "formats",
+    "reviewers"
+  ]
 }
