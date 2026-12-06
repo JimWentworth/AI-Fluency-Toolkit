@@ -1,0 +1,2 @@
+# Interaction specification
+Compare the two constructed explanations against the supplied fictional source. Classify each claim and explain why. Review provided feedback only after attempting the exercise. No live AI, JavaScript or external account required. Optional LMS-native quiz/discussion may reproduce the same interaction; test access, feedback and behavior. If adding live AI, use authorized tools and synthetic information only. No integration is supplied.

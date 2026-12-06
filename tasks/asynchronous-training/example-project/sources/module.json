@@ -1,0 +1,139 @@
+{
+  "title": "Evaluating AI-generated explanations",
+  "subtitle": "AI fluency · Demonstration module",
+  "duration": "35–45 minutes (estimated)",
+  "version": "0.1",
+  "notice": "Working instructional example. The source and sample explanations are fictional and were created for this exercise. No AI account is required.",
+  "sections": [
+    {
+      "title": "Begin with the learning goal",
+      "paragraphs": [
+        "An explanation can be easy to read and still make claims its evidence does not support. Informed educational judgment means asking what learners need to understand, what the explanation establishes, and what should happen before it is used."
+      ],
+      "list": [
+        "Distinguish fluent presentation from evidentiary support.",
+        "Appraise claims against a supplied source and identify uncertainty.",
+        "Justify whether and how an explanation should be used in a learning context."
+      ]
+    },
+    {
+      "title": "Read: fluency is not evidence",
+      "paragraphs": [
+        "Generative AI can produce plausible explanatory language. Confident wording, statistics or citation-like phrases do not establish that a claim is true. Evaluate claims against appropriate evidence.",
+        "Separate what the source explicitly supports, what may be a reasonable inference, and what remains unknown. A qualified explanation is not necessarily weaker: acknowledging limits helps readers judge how to use information.",
+        "Consider the educational purpose. If the goal is learning to interpret evidence, accepting an AI explanation without examining the source may remove the reasoning students need to practice. AI could instead provide material to critique."
+      ]
+    },
+    {
+      "title": "Compare: two explanations of the same evidence",
+      "paragraphs": [
+        "Read the fictional source first, then compare two constructed explanations. Neither is a real model transcript."
+      ],
+      "blocks": [
+        {
+          "label": "Fictional source: library workshop",
+          "text": "A library offered an optional study-planning workshop to 30 students. Eighteen completed a feedback form; 12 of those respondents said the workshop was useful. No comparison group, grades or pre/post learning measures were collected."
+        },
+        {
+          "label": "Explanation A",
+          "text": "The workshop improved academic performance for most participants. Since two thirds of students found it useful, the intervention should be required for all students."
+        },
+        {
+          "label": "Explanation B",
+          "text": "Twelve of 18 feedback respondents reported that the workshop was useful. This is evidence of perceived usefulness among those respondents, not evidence of improved grades or learning. The study does not establish whether requiring the workshop would help other students."
+        }
+      ],
+      "list": [
+        "Which claims are directly supported?",
+        "Where does an explanation change the denominator or infer a learning outcome?",
+        "Which explanation better preserves uncertainty, and why?"
+      ]
+    },
+    {
+      "title": "Practice: audit a claim",
+      "paragraphs": [
+        "Classify the following claims as supported, unsupported or uncertain. Explain your evidence in your own notes; then review the feedback."
+      ],
+      "list": [
+        "Twelve of 18 respondents reported usefulness.",
+        "Two thirds of all 30 participants reported usefulness.",
+        "The workshop caused academic performance to improve.",
+        "The remaining 12 participants would have rated the workshop negatively."
+      ],
+      "feedback": [
+        "Supported: 12 of 18 respondents is the stated count.",
+        "Unsupported as written: two thirds refers to respondents, not all participants. The source does not establish the other participants’ views.",
+        "Unsupported: grades, comparison and learning measures were not collected.",
+        "Uncertain: the views of nonrespondents are unknown. Missing responses are not negative responses."
+      ]
+    },
+    {
+      "title": "Decide: what should the learner do?",
+      "paragraphs": [
+        "Scenario: you teach an introductory course in which students must learn to interpret research findings. An AI tool can generate explanations of assigned articles. Consider independent student explanation, AI feedback after independent work, or AI-assisted comparison and critique throughout the activity.",
+        "Choose an approach for the stated goal. Explain the reasoning students must retain, a benefit or drawback, how source checking will occur, and what evidence would lead you to change the design. Any approach may be defensible with suitable constraints."
+      ]
+    },
+    {
+      "title": "Check your knowledge",
+      "paragraphs": [
+        "Answer before opening the feedback. These checks are formative; no score is stored."
+      ],
+      "questions": [
+        {
+          "stem": "Which feature is sufficient by itself to establish a claim?",
+          "options": [
+            "Confident wording",
+            "A number in the explanation",
+            "Neither; check appropriate evidence"
+          ],
+          "answer": 2,
+          "feedback": "Presentation quality and numerical specificity are not evidence by themselves."
+        },
+        {
+          "stem": "What is the defensible conclusion from the fictional pilot?",
+          "options": [
+            "Most participants improved their grades",
+            "12 of 18 respondents reported usefulness",
+            "All nonrespondents disliked the workshop"
+          ],
+          "answer": 1,
+          "feedback": "Only the reported respondent count is supported."
+        },
+        {
+          "stem": "Which decision best demonstrates informed judgment?",
+          "options": [
+            "Require AI because it is available",
+            "Prohibit AI regardless of the learning goal",
+            "Choose and justify an approach based on learning goals, evidence and constraints"
+          ],
+          "answer": 2,
+          "feedback": "No use, limited use and broader use can be defensible. The justification and alignment matter."
+        }
+      ]
+    },
+    {
+      "title": "Reflect and carry forward",
+      "paragraphs": [
+        "Write a 100–150 word decision rationale or equivalent oral reflection. Identify the learning goal, compare at least two alternatives, explain evidence and uncertainty, justify your choice and name a condition that would prompt reconsideration.",
+        "Evaluate alignment, evidence, alternatives, preservation of learner thinking and actionable reconsideration. These are formative criteria, not a validated rubric. A reasoned decision not to use AI is equally legitimate."
+      ]
+    },
+    {
+      "title": "Sources and status",
+      "paragraphs": [
+        "All workshop data and explanations in this exercise are fictional. This demonstration is newly authored, not an original Illinois certificate module. No evaluation results or accessibility certification are claimed."
+      ],
+      "links": [
+        {
+          "label": "Faculty Engagement Framework",
+          "url": "https://github.com/JimWentworth/AI-Fluency-Toolkit/blob/main/framework/FRAMEWORK.md"
+        },
+        {
+          "label": "Knowledge note: informed educational judgment",
+          "url": "https://github.com/JimWentworth/AI-Fluency-Toolkit/blob/main/knowledge-library/topics/educational-judgment.md"
+        }
+      ]
+    }
+  ]
+}
