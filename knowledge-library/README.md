@@ -1,5 +1,15 @@
-# Knowledge library
+# Shared knowledge library
 
-A maintained collection of expertise for human learning and AI reference use. Planned topics include AI fundamentals, iterative collaboration, context engineering, project setup and RAG, instructional design, cognition and learning, faculty engagement, content development, responsible AI, infrastructure, and evaluation.
+**[Browse the library](https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/)** · [Structured catalog](../data/knowledge.json) · [Taxonomy and curation rules](TAXONOMY.md) · [Source curation queue](CURATION-QUEUE.md)
 
-Use modular source documents with author, source references, type (research / professional expertise / illustrative example / evaluation finding), revision date, relevant tasks and permissions. Generate web, PDF and structured outputs from these sources where feasible. Status: architecture established; curation pending.
+Version 0.1 · December 6, 2026 · Working draft
+
+A maintained collection of instructional knowledge for educators, educational developers and AI reference use. The organizing purpose is informed educational judgment, not AI adoption.
+
+## Initial instructional notes
+- [Informed educational judgment](topics/educational-judgment.md)
+- [Instructions, reference context and task prompts](topics/instructions-context-prompts.md)
+- [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)
+- [Choosing institutional AI support arrangements](topics/institutional-technology-choices.md)
+
+The catalog also links existing toolkit resources and public Illinois institutional sources. Source-linked records are not imported learning modules or permission to redistribute. All new instructional notes require review before release. The human-facing catalog and AI reference collections share the same maintained sources; PDF and AI reference exports are future work.

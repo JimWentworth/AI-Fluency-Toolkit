@@ -41,9 +41,9 @@
     {
       "id": "knowledge",
       "title": "Knowledge library",
-      "status": "scaffold",
+      "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "Curation and review pending."
+      "note": "v0.1 taxonomy, 16 indexed resources, four new instructional notes, curation queue and searchable preview; review/import pending."
     },
     {
       "id": "prompts",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Foundation, starter kit and faculty engagement framework drafted",
+      "title": "Foundation, starter kit, faculty framework and initial knowledge library",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

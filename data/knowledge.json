@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-06",
+  "categories": [
+    {
+      "id": "fundamentals",
+      "title": "AI fundamentals",
+      "description": "Capabilities, limitations, model behavior and uncertainty."
+    },
+    {
+      "id": "collaboration",
+      "title": "AI collaboration",
+      "description": "Iterative prompting, feedback, multimodal work and purposeful use."
+    },
+    {
+      "id": "context",
+      "title": "Context and customization",
+      "description": "Instructions, reference knowledge, retrieval and AI project design."
+    },
+    {
+      "id": "learning",
+      "title": "Cognition and learning",
+      "description": "Attention, memory, metacognition, motivation and cognitive offloading."
+    },
+    {
+      "id": "judgment",
+      "title": "Educational judgment",
+      "description": "Decisions about when, how and whether AI serves learning."
+    },
+    {
+      "id": "assessment",
+      "title": "Curriculum and assessment",
+      "description": "Learning outcomes, assignment design and evidence of learning."
+    },
+    {
+      "id": "faculty",
+      "title": "Faculty development",
+      "description": "Flexible engagement, facilitation, consultation and cohort programs."
+    },
+    {
+      "id": "content",
+      "title": "Instructional content development",
+      "description": "Accessible learning materials, templates, authoring and packaging."
+    },
+    {
+      "id": "responsibility",
+      "title": "Responsible AI",
+      "description": "Equity, authorship, privacy, societal implications and responsible choices."
+    },
+    {
+      "id": "infrastructure",
+      "title": "Institutional support and infrastructure",
+      "description": "Access, governance, procurement, integration and maintenance."
+    },
+    {
+      "id": "evaluation",
+      "title": "Evaluation and evidence",
+      "description": "Evidence quality, program evaluation, reflection and improvement."
+    }
+  ],
+  "entries": [
+    {
+      "id": "judgment",
+      "title": "Informed educational judgment",
+      "category": "judgment",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/educational-judgment.md"
+      },
+      "summary": "A decision-centered model and proposed review criteria.",
+      "tags": [
+        "agency",
+        "non-use",
+        "decision-making"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Framework v0.2; Illinois critical engagement guidance",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "context-layers",
+      "title": "Instructions, reference context and task prompts",
+      "category": "context",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/instructions-context-prompts.md"
+      },
+      "summary": "Learn to separate operating rules, knowledge and current tasks.",
+      "tags": [
+        "context",
+        "RAG",
+        "project setup"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Starter kit v0.2",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "intellectual-work",
+      "title": "Protecting the intellectual work of learning",
+      "category": "learning",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/learning-and-intellectual-work.md"
+      },
+      "summary": "Align AI use with the thinking learners need to practice.",
+      "tags": [
+        "cognitive offloading",
+        "metacognition",
+        "alignment"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Framework v0.2; constructive alignment reference",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "technology-choices",
+      "title": "Choosing institutional AI support arrangements",
+      "category": "infrastructure",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/institutional-technology-choices.md"
+      },
+      "summary": "Compare vendor and campus-supported deployment arrangements.",
+      "tags": [
+        "governance",
+        "access",
+        "sustainability"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Framework v0.2; starter kit",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "framework",
+      "title": "Faculty Engagement Framework",
+      "category": "faculty",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "framework/FRAMEWORK.md"
+      },
+      "summary": "Flexible pathways and enabling conditions centered on judgment.",
+      "tags": [
+        "faculty agency",
+        "curricular change"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit framework v0.2",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "starter-kit",
+      "title": "Shared AI Project Starter Kit",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "starter-kit/START-HERE.md"
+      },
+      "summary": "Portable institutional context, instructions, prompts and QA.",
+      "tags": [
+        "AI projects",
+        "adaptation"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit starter kit v0.2",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "setup-prompts",
+      "title": "Institutional setup prompt sequence",
+      "category": "collaboration",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "starter-kit/prompts/setup-sequence.md"
+      },
+      "summary": "Six reusable prompt sequences for establishing and testing context.",
+      "tags": [
+        "prompting",
+        "iteration"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit starter kit",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "content-standards",
+      "title": "Content development standards template",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "starter-kit/context/content-standards.md"
+      },
+      "summary": "Localizable learning resource and packaging requirements.",
+      "tags": [
+        "instructional design",
+        "accessibility"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit starter kit",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "qa",
+      "title": "Starter kit quality assurance",
+      "category": "evaluation",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "starter-kit/QA.md"
+      },
+      "summary": "Test grounding, instruction adherence and portability.",
+      "tags": [
+        "evaluation",
+        "validation"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit starter kit",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-modules",
+      "title": "Illinois Generative AI Fluency Modules",
+      "category": "fundamentals",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://citl.illinois.edu/generative-ai-fluency-modules"
+      },
+      "summary": "Public module catalog; candidate source for foundational learning content.",
+      "tags": [
+        "modules",
+        "AI literacy"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop"
+      ],
+      "source": "CITL public module catalog; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-certificate",
+      "title": "Illinois AI Fluency Certificate",
+      "category": "faculty",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://citl.illinois.edu/ai-fluency-certificate"
+      },
+      "summary": "Public certificate information and credentialing example.",
+      "tags": [
+        "credentialing",
+        "curriculum"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "CITL public certificate page; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-studio",
+      "title": "Summer AI Studio",
+      "category": "faculty",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://citl.illinois.edu/summer-ai-studio"
+      },
+      "summary": "Public program description for sustained faculty development.",
+      "tags": [
+        "cohort",
+        "faculty institute"
+      ],
+      "tasks": [
+        "faculty-institute"
+      ],
+      "source": "CITL public Studio page; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-assessment",
+      "title": "Assessment in the age of AI workshop",
+      "category": "assessment",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://calendars.illinois.edu/detail/5064?eventId=33565465&listType=list"
+      },
+      "summary": "Public workshop description drawing on faculty practice.",
+      "tags": [
+        "assessment",
+        "workshop"
+      ],
+      "tasks": [
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Illinois calendar listing; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-teaching",
+      "title": "Illinois GenAI teaching and learning best practices",
+      "category": "responsibility",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://genai.illinois.edu/best-practices-teaching-and-learning/"
+      },
+      "summary": "Campus working-group guidance; verify local applicability.",
+      "tags": [
+        "responsibility",
+        "policy"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Enterprise GenAI public guidance; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-critical",
+      "title": "Foster critical engagement and evaluation",
+      "category": "judgment",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://genai.illinois.edu/best-practice-foster-critical-engagement-and-evaluation/"
+      },
+      "summary": "Complementary campus guidance about critical AI engagement.",
+      "tags": [
+        "evaluation",
+        "judgment"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Enterprise GenAI public guidance; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-x3",
+      "title": "X3 Studio",
+      "category": "infrastructure",
+      "kind": "institutional-resource",
+      "status": "source-linked",
+      "locator": {
+        "url": "https://citl.illinois.edu/explore-our-spaces/x3-studio"
+      },
+      "summary": "Public example of applied experimentation and technical support.",
+      "tags": [
+        "prototyping",
+        "consultation"
+      ],
+      "tasks": [
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "CITL public X3 page; link located 2026-12-06",
+      "reviewed_on": null,
+      "rights": "link or review only; redistribution permission not established"
+    }
+  ]
+}
