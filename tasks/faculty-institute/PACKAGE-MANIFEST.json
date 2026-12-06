@@ -1,0 +1,17 @@
+{
+  "version": "0.1",
+  "status": "working-draft",
+  "files": [
+    "README.md",
+    "STUDIO-CASE-STUDY.md",
+    "PHASES.md",
+    "SUPPORT-MODEL.md",
+    "PROJECT-DEVELOPMENT.md",
+    "EVALUATION.md",
+    "TEMPLATES.md",
+    "PROMPTS.md",
+    "START-HERE.md",
+    "PACKAGE-MANIFEST.json"
+  ],
+  "notes": "Historical synthesis and proposed adaptations; no original evaluation instruments or participant data."
+}

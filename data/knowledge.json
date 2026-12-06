@@ -514,6 +514,72 @@
       "source": "Illinois November 9 assessment opening materials and AAC&U proposal; new working synthesis",
       "reviewed_on": null,
       "rights": "Working draft; original materials not distributed"
+    },
+    {
+      "id": "studio-case",
+      "title": "2026 Summer AI Studio case study",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/STUDIO-CASE-STUDY.md"
+      },
+      "summary": "Five-week program, mentoring, project artifacts and evidence boundaries.",
+      "tags": [
+        "faculty institute",
+        "studio",
+        "evaluation"
+      ],
+      "tasks": [
+        "faculty-institute"
+      ],
+      "source": "December 2026 CITL retrospective, Faculty Fellows orientation and integration-plan assignment; working synthesis",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials and instruments not distributed"
+    },
+    {
+      "id": "studio-phases",
+      "title": "Five phases of faculty project development",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/PHASES.md"
+      },
+      "summary": "Documented phases and proposed activities, milestones and outputs.",
+      "tags": [
+        "faculty institute",
+        "studio",
+        "evaluation"
+      ],
+      "tasks": [
+        "faculty-institute"
+      ],
+      "source": "December 2026 CITL retrospective, Faculty Fellows orientation and integration-plan assignment; working synthesis",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials and instruments not distributed"
+    },
+    {
+      "id": "studio-evaluation",
+      "title": "Institute and project evaluation",
+      "category": "faculty",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/faculty-institute/EVALUATION.md"
+      },
+      "summary": "Separate participation, reasoning, implementation, student experience and learning.",
+      "tags": [
+        "faculty institute",
+        "studio",
+        "evaluation"
+      ],
+      "tasks": [
+        "faculty-institute"
+      ],
+      "source": "December 2026 CITL retrospective, Faculty Fellows orientation and integration-plan assignment; working synthesis",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials and instruments not distributed"
     }
   ]
 }

@@ -1,7 +1,14 @@
 # Create a Faculty AI Institute
 
-**Status:** priority MVP package; outline.
+Version 0.1 · December 6, 2026 · Working draft
 
-Start with the [shared AI Project Starter Kit](../../starter-kit/README.md). Adapt the Summer AI Studio approach: define goals and institutional capacity, recruit participants, plan cohort learning and mentoring, support exploration/prototyping/design/development/implementation, and evaluate outcomes. Preserve faculty agency, including intentional non-adoption.
+Learn from the 2026 Summer AI Studio, then adapt the program to your own institutional context.
 
-Planned resources: program design guide, context and prompt sequence, call for participation, milestones, roles, deliverables, facilitation guides and evaluation instruments. Include approved Illinois examples when available.
+- [Illinois case study and program structure](STUDIO-CASE-STUDY.md)
+- [Five-phase development process](PHASES.md)
+- [Staffing, mentoring and program operations](SUPPORT-MODEL.md)
+- [Project development and milestones](PROJECT-DEVELOPMENT.md)
+- [Evaluation design and evidence status](EVALUATION.md)
+- [Planning templates](TEMPLATES.md) and [development prompts](PROMPTS.md)
+
+Start with [Define your context](../../starter-kit/index.html). The phase-level deliverables, role assignments and evaluation worksheets offered here are proposed adaptations, not verbatim historical records or validated instruments. No original internal records or identifiable participant data are distributed.

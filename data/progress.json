@@ -69,9 +69,9 @@
     {
       "id": "institute",
       "title": "Faculty AI institute",
-      "status": "scaffold",
-      "path": "tasks/faculty-institute/README.md",
-      "note": "Priority MVP package 3; outline only."
+      "status": "draft",
+      "path": "tasks/faculty-institute/index.html",
+      "note": "v0.1 Studio case study, five-phase crosswalk, staffing, project development, evaluation, templates and prompts; 10-file ZIP. Original schedules/instruments and review pending."
     },
     {
       "id": "canvas",
@@ -92,7 +92,7 @@
       "title": "Studio evaluation and evidence",
       "status": "awaiting",
       "path": "evidence/evaluation/README.md",
-      "note": "Instructor and student feedback pending; no outcome claims."
+      "note": "Documented evaluation architecture and illustrative local instruments; original instruments, instructor/student outcome evidence and analysis pending."
     },
     {
       "id": "spring",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Toolkit foundations, context builder and faculty workshop package developed",
+      "title": "Toolkit foundations and three priority task packages developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

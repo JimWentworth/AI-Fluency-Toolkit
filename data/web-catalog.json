@@ -79,7 +79,15 @@
     "tasks/faculty-workshop/TEMPLATES.md": "tasks/faculty-workshop/TEMPLATES.html",
     "tasks/faculty-workshop/PROMPTS.md": "tasks/faculty-workshop/PROMPTS.html",
     "tasks/faculty-workshop/QA.md": "tasks/faculty-workshop/QA.html",
-    "tasks/faculty-workshop/START-HERE.md": "tasks/faculty-workshop/START-HERE.html"
+    "tasks/faculty-workshop/START-HERE.md": "tasks/faculty-workshop/START-HERE.html",
+    "tasks/faculty-institute/STUDIO-CASE-STUDY.md": "tasks/faculty-institute/STUDIO-CASE-STUDY.html",
+    "tasks/faculty-institute/PHASES.md": "tasks/faculty-institute/PHASES.html",
+    "tasks/faculty-institute/SUPPORT-MODEL.md": "tasks/faculty-institute/SUPPORT-MODEL.html",
+    "tasks/faculty-institute/PROJECT-DEVELOPMENT.md": "tasks/faculty-institute/PROJECT-DEVELOPMENT.html",
+    "tasks/faculty-institute/EVALUATION.md": "tasks/faculty-institute/EVALUATION.html",
+    "tasks/faculty-institute/TEMPLATES.md": "tasks/faculty-institute/TEMPLATES.html",
+    "tasks/faculty-institute/PROMPTS.md": "tasks/faculty-institute/PROMPTS.html",
+    "tasks/faculty-institute/START-HERE.md": "tasks/faculty-institute/START-HERE.html"
   },
   "documents": [
     {
@@ -568,8 +576,8 @@
     {
       "source": "tasks/faculty-institute/README.md",
       "html": "tasks/faculty-institute/README.html",
-      "title": "Create a Faculty AI Institute",
-      "group": "Task library",
+      "title": "Faculty institute overview",
+      "group": "Faculty institute",
       "discoverable": true
     },
     {
@@ -633,6 +641,62 @@
       "html": "tasks/faculty-workshop/START-HERE.html",
       "title": "Workshop development kit setup",
       "group": "Faculty workshop",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/STUDIO-CASE-STUDY.md",
+      "html": "tasks/faculty-institute/STUDIO-CASE-STUDY.html",
+      "title": "2026 Summer AI Studio case study",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/PHASES.md",
+      "html": "tasks/faculty-institute/PHASES.html",
+      "title": "Five phases of faculty project development",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/SUPPORT-MODEL.md",
+      "html": "tasks/faculty-institute/SUPPORT-MODEL.html",
+      "title": "Program structure, staffing and mentoring",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/PROJECT-DEVELOPMENT.md",
+      "html": "tasks/faculty-institute/PROJECT-DEVELOPMENT.html",
+      "title": "From teaching challenge to course-ready component",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/EVALUATION.md",
+      "html": "tasks/faculty-institute/EVALUATION.html",
+      "title": "Institute and project evaluation",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/TEMPLATES.md",
+      "html": "tasks/faculty-institute/TEMPLATES.html",
+      "title": "Institute planning worksheets",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/PROMPTS.md",
+      "html": "tasks/faculty-institute/PROMPTS.html",
+      "title": "Faculty institute development prompts",
+      "group": "Faculty institute",
+      "discoverable": true
+    },
+    {
+      "source": "tasks/faculty-institute/START-HERE.md",
+      "html": "tasks/faculty-institute/START-HERE.html",
+      "title": "Faculty institute kit setup",
+      "group": "Faculty institute",
       "discoverable": true
     }
   ]
