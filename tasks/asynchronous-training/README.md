@@ -1,6 +1,6 @@
 # Develop Online, Asynchronous AI Fluency Training
 
-Version 0.3 · December 6, 2026 · Working package
+Version 0.4 · December 6, 2026 · Working package
 
 **Purpose:** Help institutions develop their own judgment-centered AI fluency curriculum, learn from the Illinois experience, and adopt or adapt cleared learning materials.
 
@@ -19,6 +19,11 @@ Version 0.3 · December 6, 2026 · Working package
 ## Worked example
 - [Start here](example-project/START-HERE.md) — populated example with instructions, context, prompts, source, preview and review record.
 - [Open the module preview](https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/asynchronous-training/example-project/preview/) · [Download the example ZIP](https://raw.githubusercontent.com/JimWentworth/AI-Fluency-Toolkit/main/downloads/ai-fluency-example-project-v0.1.zip) (demonstration draft).
+
+## Supporting tutorials
+- [Set up the project in ChatGPT, Claude, Gemini or other environments](../../starter-kit/PLATFORM-SETUP.md) — documentation-grounded steps and shared verification exercise.
+- [Localize instructional materials](tutorials/LOCALIZE.md) — worked fictional institutional context, color-token transformation and semantic adaptation example.
+- [Cartridge intake and release workflow](../../canvas-cartridges/RELEASE-WORKFLOW.md) — source inventory, rights and sandbox acceptance procedure.
 
 ## Evaluate
 Use the acceptance record in the worksheets and the migration release gate. Evaluate learning goals, quality of reasoning, accessibility, source integrity, permissions and implementation—not adoption alone.

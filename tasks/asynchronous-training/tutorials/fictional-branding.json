@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "status": "fictional-example",
+  "institution": "Example Community College",
+  "colors": {
+    "primary": {
+      "color_1": "#174A43",
+      "color_2": "#9A4F17"
+    }
+  },
+  "typography": {
+    "headings": "system-ui",
+    "body": "system-ui"
+  },
+  "layout": {
+    "prescription": "Use semantic, accessible layouts appropriate to content"
+  },
+  "notes": "Fictional institution and colors; no official logo or policy. Map color_1 to heading/ink and color_2 to accents. This demonstration applies only to the static preview."
+}

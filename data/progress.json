@@ -57,7 +57,7 @@
       "title": "Online, asynchronous AI fluency training",
       "status": "draft",
       "path": "tasks/asynchronous-training/README.md",
-      "note": "v0.3 working package: case study, Adopt/Adapt/Create guides, prompts, populated example project and downloadable 40-file ZIP; original module exports, expert review and LMS tests pending."
+      "note": "v0.4 draft: platform setup tutorials, institutional localization example, case study, guides and 40-file example ZIP. Original exports and live tests pending."
     },
     {
       "id": "workshop",
@@ -78,7 +78,7 @@
       "title": "Tested Canvas cartridge",
       "status": "planned",
       "path": "canvas-cartridges/README.md",
-      "note": "Four initial modules identified; versioned exports, rights clearance and sandbox import tests pending."
+      "note": "Four modules identified; historical Understanding Generative AI extract located, no original IMSCC found. Intake/release workflow drafted; permissions and import tests pending."
     },
     {
       "id": "conference",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Foundation, framework, knowledge library and worked asynchronous project developed",
+      "title": "Framework, knowledge library, example project and supporting tutorials developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

@@ -10,3 +10,5 @@ Planned distribution: four initial Illinois AI Fluency modules, each as a separa
 | Engaging with Multimodal AI | Source export and approval pending |
 
 Follow the [Adopt and Adapt guide](../tasks/asynchronous-training/ADOPT-ADAPT.md). Store release-ready packages with content inventory, source version, rights, dependency notes, import instructions, and actual test results. A Canvas import is not evidence of compatibility with other LMSs. No binary cartridges have been added yet.
+
+See the [release workflow and intake status](RELEASE-WORKFLOW.md) for the historical content extract, export acquisition and acceptance checks.
