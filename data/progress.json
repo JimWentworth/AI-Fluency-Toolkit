@@ -57,7 +57,7 @@
       "title": "Online, asynchronous AI fluency training",
       "status": "draft",
       "path": "tasks/asynchronous-training/README.md",
-      "note": "v0.2 historical case study and canonical-document crosswalk; Adopt/Adapt guide, Create workflow, nine prompts and worksheets. Original project inventory, exports, review and tests pending."
+      "note": "v0.3 working package: case study, Adopt/Adapt/Create guides, prompts, populated example project and downloadable 40-file ZIP; original module exports, expert review and LMS tests pending."
     },
     {
       "id": "workshop",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Foundation, framework, knowledge library and asynchronous training package drafted",
+      "title": "Foundation, framework, knowledge library and worked asynchronous project developed",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

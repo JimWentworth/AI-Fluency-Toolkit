@@ -447,6 +447,29 @@
       "source": "May 19 development reflection; May 15 Canvas review inventory; author review pending",
       "reviewed_on": null,
       "rights": "working draft; underlying sources not distributed"
+    },
+    {
+      "id": "worked-async-project",
+      "title": "Worked example: asynchronous AI fluency development",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/asynchronous-training/example-project/START-HERE.md"
+      },
+      "summary": "Populated canonical documents, prompt sequence, demonstration module, deterministic rendering and review record.",
+      "tags": [
+        "project setup",
+        "curriculum",
+        "Canvas",
+        "judgment"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Newly authored example informed by the Illinois case study; not an original certificate module",
+      "reviewed_on": null,
+      "rights": "working demonstration; local review and release permission pending"
     }
   ]
 }

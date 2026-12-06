@@ -1,6 +1,6 @@
 # Develop Online, Asynchronous AI Fluency Training
 
-Version 0.2 · December 6, 2026 · Working package
+Version 0.3 · December 6, 2026 · Working package
 
 **Purpose:** Help institutions develop their own judgment-centered AI fluency curriculum, learn from the Illinois experience, and adopt or adapt cleared learning materials.
 
@@ -14,7 +14,11 @@ Version 0.2 · December 6, 2026 · Working package
 |---|---|---|
 | Adopt | [Four proposed Canvas cartridges and import guidance](ADOPT-ADAPT.md) | Guide drafted; exports, permissions and tests pending |
 | Adapt | [Local branding and cross-LMS migration guide](ADOPT-ADAPT.md#adapt-localize-or-migrate-to-a-different-lms) | Guide drafted; actual conversions not tested |
-| Create | [DIY process](CREATE.md), [production prompts](PROMPTS.md), [worksheets](TEMPLATES.md), [starter kit](../../starter-kit/START-HERE.md) | Editable first drafts; example project ZIP and validation pending |
+| Create | [DIY process](CREATE.md), [production prompts](PROMPTS.md), [worksheets](TEMPLATES.md), [starter kit](../../starter-kit/START-HERE.md) | Editable first drafts; example project ZIP available, validation pending |
+
+## Worked example
+- [Start here](example-project/START-HERE.md) — populated example with instructions, context, prompts, source, preview and review record.
+- [Open the module preview](https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/asynchronous-training/example-project/preview/) · [Download the example ZIP](https://raw.githubusercontent.com/JimWentworth/AI-Fluency-Toolkit/main/downloads/ai-fluency-example-project-v0.1.zip) (demonstration draft).
 
 ## Evaluate
 Use the acceptance record in the worksheets and the migration release gate. Evaluate learning goals, quality of reasoning, accessibility, source integrity, permissions and implementation—not adoption alone.

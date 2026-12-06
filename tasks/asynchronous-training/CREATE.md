@@ -47,4 +47,4 @@ Use small batches, one source of truth and versioned decisions. If outputs are r
 - [Knowledge library](../../knowledge-library/README.md): reference content.
 - [Adopt and Adapt](ADOPT-ADAPT.md): packaging and migration.
 
-Use the files as a starting point for a local AI project. A downloadable project ZIP, complete populated example, and platform-specific import tests are planned; they are not yet supplied.
+Use the files as a starting point for a local AI project. A [populated example project](example-project/START-HERE.md) and [downloadable ZIP](https://raw.githubusercontent.com/JimWentworth/AI-Fluency-Toolkit/main/downloads/ai-fluency-example-project-v0.1.zip) are now available as demonstration drafts. Platform-specific import and human acceptance tests remain pending.
