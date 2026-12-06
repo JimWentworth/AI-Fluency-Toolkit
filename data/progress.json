@@ -55,9 +55,9 @@
     {
       "id": "async",
       "title": "Online, asynchronous AI fluency training",
-      "status": "scaffold",
+      "status": "draft",
       "path": "tasks/asynchronous-training/README.md",
-      "note": "Priority MVP package 1; outline only."
+      "note": "v0.1 case study, Adopt/Adapt guide, Create workflow, nine production prompts and worksheets; source exports, release review and tests pending."
     },
     {
       "id": "workshop",
@@ -78,7 +78,7 @@
       "title": "Tested Canvas cartridge",
       "status": "planned",
       "path": "canvas-cartridges/README.md",
-      "note": "Import and content review not yet performed."
+      "note": "Four initial modules identified; versioned exports, rights clearance and sandbox import tests pending."
     },
     {
       "id": "conference",
@@ -156,7 +156,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Foundation, starter kit, faculty framework and initial knowledge library",
+      "title": "Foundation, framework, knowledge library and asynchronous training package drafted",
       "path": "planning/progress/2026-12-06.md"
     }
   ]

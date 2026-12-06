@@ -423,6 +423,30 @@
       "source": "CITL public X3 page; link located 2026-12-06",
       "reviewed_on": null,
       "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "illinois-module-development",
+      "title": "Developing the Illinois Generative AI Fluency Modules",
+      "category": "content",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.md"
+      },
+      "summary": "Retrospective case study of canonical project documents, AI-assisted production, pilot feedback and iterative revision.",
+      "tags": [
+        "curriculum",
+        "case study",
+        "Canvas",
+        "media",
+        "canonical context"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "May 19 development reflection; May 15 Canvas review inventory; author review pending",
+      "reviewed_on": null,
+      "rights": "working draft; underlying sources not distributed"
     }
   ]
 }
