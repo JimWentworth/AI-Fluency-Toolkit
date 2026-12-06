@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "updated": "2026-12-06",
   "categories": [
     {
@@ -122,21 +122,43 @@
       "id": "knowledge-checks",
       "title": "Develop formative knowledge checks",
       "category": "Instructional Design",
-      "inputs": "Learning objectives, source content, audience, desired item count.",
-      "prompt": "Generate [number] formative knowledge checks from the supplied content and objectives. Use a mix of application questions and concept discrimination where appropriate. For each item provide the objective, question, answer or scoring criteria, plausible distractors if relevant, and feedback explaining why responses are or are not defensible. Avoid trick questions and accidental clues. Clearly flag ambiguities rather than forcing one answer.",
-      "output": "Question bank with answers, feedback and alignment.",
-      "review": "Verify answers and distractors, accessibility, difficulty and coverage.",
-      "status": "Working prompt"
+      "inputs": "Reviewed instructional content, objectives and expected learner level.",
+      "prompt": "Develop [number] formative knowledge checks based on the attached instructional page and learning objectives. Assess understanding of the central concepts and their implications for practice, not simply vocabulary recall.\n\nFor each question, provide plausible response options, identify the correct or defensible response, and write feedback explaining the reasoning behind each option. Flag ambiguities and identify the objective addressed. Keep the checks separate from the page HTML.",
+      "output": "Reviewable question bank with answers and feedback.",
+      "review": "Verify answer keys, distractors, conceptual alignment and appropriate assessment settings before adding to the LMS.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "During certificate development, AI assisted with drafting knowledge checks, distractors and feedback. The development team retained responsibility for instructional alignment and answer-key accuracy.",
+          "Keep question development separate from the presentation layer so the assessment can be reviewed before it is implemented in Canvas."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+          "label": "Certificate development case study"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
     },
     {
       "id": "reflection-activity",
       "title": "Generate a reflection activity",
       "category": "Instructional Design",
-      "inputs": "Learning experience, objective, audience, time.",
-      "prompt": "Develop a brief reflection activity following [learning experience]. Ask learners to identify a decision they made, explain the reasoning and evidence, examine what they may have offloaded to AI, and identify one change they would test next. Avoid requiring personal disclosures. Offer written or equivalent oral response options and specify what makes a reflection substantive without grading personal beliefs.",
-      "output": "Reflection instructions and formative criteria.",
-      "review": "Check psychological safety, relevance and the distinction between reflection and self-report of learning.",
-      "status": "Working prompt"
+      "inputs": "Hands-on activity, learning objective and learning journal expectations.",
+      "prompt": "Draft a learning-journal prompt for the attached hands-on AI activity. Ask learners to document their process, identify one meaningful decision they made, evaluate a limitation or risk they encountered, and explain what they would do differently next time.\n\nFocus on the learner's reasoning, not the polish of the AI output. Offer an equivalent accessible response format and avoid requiring sensitive disclosures. Keep the instructions brief.",
+      "output": "Learner-facing journal prompt.",
+      "review": "Check that the reflection makes thinking visible without treating self-reported experience as proof of fluency.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "The certificate used a learning journal to make participants' experimentation and reflections visible. The point was to capture decisions and reasoning, not simply collect finished AI-generated products.",
+          "Use a journal when the process itself matters to the learning goal. A reflection is useful evidence of a learner's account of that process, but is not on its own a validated measure of competence."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+          "label": "Certificate development case study"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
     },
     {
       "id": "facilitator-guide",
@@ -209,14 +231,46 @@
       "status": "Working prompt"
     },
     {
+      "id": "canvas-designplus-page",
+      "title": "Generate a Canvas page using a DesignPLUS template",
+      "category": "Media and Content Production",
+      "inputs": "Reviewed instructional content, approved DesignPLUS HTML examples and local production standards.",
+      "prompt": "Convert the attached reviewed instructional content into the approved Canvas page structure. Select a suitable pattern from the supplied DesignPLUS HTML examples based on the instructional purpose, rather than forcing every page into the same layout.\n\nPreserve semantic heading order: the Canvas page title is the H1, so begin body sections with H2 and use H3 for subordinate headings. Preserve approved component classes and accessibility conventions. Put prompt examples in blockquotes where appropriate, and include a short critical note for generated media when needed.\n\nDo not add JavaScript, quiz logic, unsupported interactions or new styling conventions to the Canvas page. Return complete HTML and separately flag decisions or content that need review.",
+      "output": "Canvas-ready HTML draft and review notes.",
+      "review": "Preview in Canvas with DesignPLUS enabled; check headings, components, accessibility and instructional fit.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "During certificate development, the team provided canonical DesignPLUS HTML examples to AI projects. Multiple page patterns helped preserve a consistent design while allowing different content to use different structures.",
+          "The goal was to reduce repetitive formatting work without making every page look or read the same. Keep content and design specifications distinct, and test the generated page in the actual Canvas environment."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html",
+          "label": "Canonical document roles and page patterns"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
+    },
+    {
       "id": "narration-script",
       "title": "Generate a video narration script",
       "category": "Media and Content Production",
-      "inputs": "Topic, objective, audience, duration, source content.",
-      "prompt": "Write a narration script for a [duration] educational video about [topic]. Structure it around one clear learning objective. Use conversational spoken language, define essential terms, and connect each segment to a visual cue. Estimate timing at a reasonable speaking pace. Include on-screen text only when it supports understanding, and flag claims that need source verification. Provide a clean narration transcript separately.",
-      "output": "Timed narration script with visual cues and standalone transcript.",
-      "review": "Read aloud to test pace, verify claims, and plan captions and audio descriptions if needed.",
-      "status": "Working prompt"
+      "inputs": "Approved instructional page or source, intended audience, learning objective and video duration.",
+      "prompt": "Using the attached reviewed instructional content, draft a [duration] narration script for an educational video. Preserve the central explanation, important qualifications and intended learning objective. Use conversational spoken language without oversimplifying the topic.\n\nDivide the script into short scenes with optional visual directions. Do not add unsupported facts or examples. Flag anything that needs my review. Provide a clean narration-only version for video production after the scene outline.",
+      "output": "Scene outline and narration script.",
+      "review": "Compare the script with the source, read it aloud, and approve it before producing the video. Review the finished media and captions.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "Early certificate videos were generated from source materials using NotebookLM. The development reflection identified instances of oversimplification and drift from the intended page content.",
+          "The team moved toward more deliberate scripting with HeyGen when instructional precision mattered. The transferable practice is to approve the explanation before generating the video, rather than assume a source-grounded media tool will preserve the intended depth."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+          "label": "Certificate development case study"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
     },
     {
       "id": "infographic-outline",
@@ -302,11 +356,22 @@
       "id": "qualitative-feedback",
       "title": "Analyze qualitative participant feedback",
       "category": "Evaluation and Feedback",
-      "inputs": "De-identified comments, evaluation questions, relevant program context.",
-      "prompt": "Analyze the supplied de-identified participant comments using a transparent thematic approach. Propose a codebook, group comments into themes, note counterexamples and distinguish frequent themes from isolated but important concerns. Provide counts only when the unit and denominator are clear; avoid treating frequency as importance or representativeness. Use short anonymized quotations only if authorized, and flag ambiguous comments. Separate findings from recommendations.",
-      "output": "Theme table, codebook, limitations and actionable recommendations.",
-      "review": "Check coding against original comments, protect privacy and verify interpretations.",
-      "status": "Working prompt"
+      "inputs": "Authorized, de-identified feedback and the evaluation purpose.",
+      "prompt": "Analyze the supplied de-identified learner feedback for recurring themes. Separate comments about instructional clarity, workload, tool access, media availability, assessment settings, artifact submission and interest in future topics. Add new themes when the evidence warrants them.\n\nFor each theme summarize the evidence, identify differing views, and suggest a possible training improvement. Report counts only with a clear unit and denominator. Do not infer intent beyond the comments or treat participant satisfaction as demonstrated learning. Flag uncertainty and distinguish observations from recommendations.",
+      "output": "Theme table and prioritized improvement suggestions.",
+      "review": "Check themes against the original comments, protect confidentiality, and decide which changes warrant action.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "The certificate pilot used participant feedback to identify usability and perceived-value concerns. AI-assisted dashboards helped the team examine recurring issues and prioritize revisions.",
+          "The purpose was formative program improvement, not a claim that participation or satisfaction demonstrated AI fluency. Use this distinction when interpreting feedback."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
+          "label": "Certificate development case study"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
     },
     {
       "id": "transfer-survey",
@@ -327,6 +392,27 @@
       "output": "Evidence-grounded evaluation brief and findings table.",
       "review": "Verify calculations, denominators, confidentiality and strength of conclusions.",
       "status": "Working prompt"
+    },
+    {
+      "id": "critique-before-rewriting",
+      "title": "Critique instructional content before rewriting",
+      "category": "Quality Assurance and Revision",
+      "inputs": "Draft instructional page, canonical curriculum map and instructional quality criteria.",
+      "prompt": "Act as a critical reader of the attached instructional draft. Evaluate it against the supplied curriculum map and quality standards. Does the page belong in this module? What intellectual work should it help learners accomplish, and does it accomplish that work?\n\nIdentify the most consequential weakness first. Explain why it matters, using specific evidence from the draft. Consider conceptual depth, accuracy, scope, repetition and the connection to future decisions. Recommend targeted revisions, but do not rewrite the page yet.\n\nWait for my decision about which recommendations to accept before revising the content.",
+      "output": "Focused critique and revision recommendations.",
+      "review": "Decide whether the critique is warranted; approve substantive changes before requesting a revised draft.",
+      "status": "Working prompt",
+      "experience": {
+        "paragraphs": [
+          "The certificate's canonical standards specified the intellectual work a page should accomplish. The team used AI as a critical reader against those standards before rewriting, preserving human control over revisions.",
+          "A lesson from the development process was that a useful quality criterion can become a repetitive rhetorical formula if applied too rigidly. Review the educational purpose rather than requiring identical page structures."
+        ],
+        "source": {
+          "path": "tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html",
+          "label": "Depth, sufficiency and curriculum boundaries"
+        },
+        "provenance": "Adapted from documented Illinois practice; not a verbatim historical prompt."
+      }
     },
     {
       "id": "factual-audit",

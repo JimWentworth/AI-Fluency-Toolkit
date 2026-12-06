@@ -13,3 +13,12 @@
 .prompt-group{display:grid;gap:.65rem;margin:0 0 1.25rem}
 .prompt-group h2{font-size:1.3rem;margin:0 0 .15rem}
 .prompt-content .actions+ p{margin-top:1rem}
+
+/* Optional practice narrative: collapsed by default, independent of prompt text. */
+.illinois-experience{margin-top:1rem;padding:.75rem 1rem;border-left:4px solid var(--orange);background:var(--wash);border-radius:0 5px 5px 0}
+.illinois-experience>summary{font-weight:700;color:var(--navy);cursor:pointer}
+.illinois-experience>summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.illinois-experience-body{padding-top:.75rem}
+.illinois-experience-body p{margin:0 0 .65rem}
+.illinois-experience-body p:last-child{margin-bottom:0}
+.illinois-experience-source,.illinois-experience-provenance{font-size:.86rem}
