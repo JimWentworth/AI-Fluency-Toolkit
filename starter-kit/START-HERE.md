@@ -18,7 +18,7 @@ Use [Define your context](index.html) to start with an institution website and o
 A context file is not a reliable substitute for the instruction field of a project, custom assistant or API. Retrieval-augmented generation (RAG) retrieves selected passages; it may omit relevant content or return irrelevant content. File upload is not necessarily RAG. Reassert critical constraints in the instruction layer and verify outputs. The application’s actual capabilities and higher-priority constraints still apply.
 
 ## 2. Explore the Illinois example
-Read [the example](examples/illinois.md) and [branding JSON](context/branding.json). These model source-grounded institutional context, not rules for your campus.
+Read the [canonical Illinois context example](examples/illinois.md) and [branding JSON](context/branding.json). The worked reference separates official source information from toolkit-specific conventions and open decisions; replace institutional facts and sources for your campus.
 
 ## 3. Create your own
 1. Copy the context files and replace example or blank fields with local, verified facts. Keep a private copy outside this public repository if any information is nonpublic.
