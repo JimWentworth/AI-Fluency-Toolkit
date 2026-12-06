@@ -1,17 +1,27 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "status": "working-draft",
   "files": [
-    "README.md",
-    "STUDIO-CASE-STUDY.md",
-    "PHASES.md",
-    "SUPPORT-MODEL.md",
-    "PROJECT-DEVELOPMENT.md",
     "EVALUATION.md",
-    "TEMPLATES.md",
+    "PACKAGE-MANIFEST.json",
+    "PHASES.md",
+    "PROJECT-DEVELOPMENT.md",
     "PROMPTS.md",
+    "README.md",
     "START-HERE.md",
-    "PACKAGE-MANIFEST.json"
+    "STUDIO-CASE-STUDY.md",
+    "SUPPORT-MODEL.md",
+    "TEMPLATES.md",
+    "activities/COURSE-DESIGN-SPRINT.md",
+    "activities/EIGHT-LENSES.md",
+    "activities/INTEGRATION-PLAN.md",
+    "activities/PHASE-ACTIVITIES.md",
+    "activities/SOURCE-INVENTORY.md",
+    "activities/canvas/design.html.txt",
+    "activities/canvas/develop.html.txt",
+    "activities/canvas/explore.html.txt",
+    "activities/canvas/implement.html.txt",
+    "activities/canvas/prototype.html.txt"
   ],
-  "notes": "Historical synthesis and proposed adaptations; no original evaluation instruments or participant data."
+  "notes": "Editable source kit. No original instruments, private participant data, IMSCC export or offline interactive website."
 }

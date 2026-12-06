@@ -71,7 +71,7 @@
       "title": "Faculty AI institute",
       "status": "draft",
       "path": "tasks/faculty-institute/index.html",
-      "note": "v0.2 draft: five phase activities, Canvas HTML source, original Eight Lenses titles and adapted interactive activity, 20-minute sprint, source inventory. Full cartridge and live tests pending; v0.1 ZIP unchanged."
+      "note": "v0.2 draft: phase resources, Canvas HTML, Eight Lenses and sprint with local JSON transfer; updated 20-file source ZIP. Original cartridge and browser/LMS tests pending."
     },
     {
       "id": "canvas",
