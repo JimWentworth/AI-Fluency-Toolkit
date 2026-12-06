@@ -1,0 +1,1 @@
+<div><h2>Implement</h2><h3>Activity</h3><p>Confirm delivery, approval, fallback, evaluation measures and reviewer. Document actual delivery separately.</p><h3>Output</h3><p>Implementation and evaluation plan.</p><p>Use authorized non-sensitive information. An AI-free route is acceptable. Confirm submission and feedback requirements locally.</p></div>

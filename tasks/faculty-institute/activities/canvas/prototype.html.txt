@@ -1,0 +1,1 @@
+<div><h2>Prototype</h2><h3>Activity</h3><p>Choose a discipline test, run the task as a student, or build and test a prompt twice. Use synthetic or cleared data.</p><h3>Output</h3><p>Test artifact, critique and revision.</p><p>Use authorized non-sensitive information. An AI-free route is acceptable. Confirm submission and feedback requirements locally.</p></div>
