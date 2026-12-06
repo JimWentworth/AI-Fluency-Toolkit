@@ -4,9 +4,9 @@ Version 0.2 · December 6, 2026 · Working draft, not a policy or tested release
 ## What you are building
 A reusable institutional environment for educational development, independent of any particular AI vendor. Complete it once, maintain it centrally, and extend it with task-specific resources. Use it without AI as a design handbook or with AI as a project setup.
 
-## Interactive context builder
+## Start with an example
 
-Use [Define your context](index.html) to start with an institution website and optional official source links. Add your audience and educational purpose. Review sources manually or use the research prompt in an approved web-enabled AI tool. Import findings, check their evidence, then download a draft kit. The builder does not browse or verify websites. Save a session to resume. Review all facts and permissions locally.
+Use [Define your context](index.html) to examine the Illinois example, download it with the adaptation prompt, and develop your own reference document. Review it against official sources before using it. The [interactive context builder](builder.html) is an optional alternative for structured research, local review and ZIP export. It does not browse or verify websites.
 
 ## 1. Learn the three layers
 | Layer | Function | Example |

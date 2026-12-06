@@ -12,7 +12,7 @@ All standard audience pages use the common header, global navigation, shared sty
 
 ## Context builder
 
-The starter-kit landing page is the interactive context builder. Its source-first field definitions are embedded in assets/context-builder.js and mirrored in data/context-builder-spec.json for inspection; update both together when changing fields, and keep the HTML inputs aligned. Exported context is generated entirely in the browser from locally entered information plus the fetched maintained master instructions. Session files and exports are explicit downloads; no persistent browser storage or remote submission is implemented. Verify blank, example and invalid inputs, import/export round trips, ZIP contents, clipboard behavior, mobile and keyboard navigation. Local inputs are not automatically verified.
+The starter-kit landing page introduces the example-led workflow. The optional interactive context builder is starter-kit/builder.html; retain its same-directory source paths and all control IDs. Its source-first field definitions are embedded in assets/context-builder.js and mirrored in data/context-builder-spec.json for inspection; update both together when changing fields, and keep the HTML inputs aligned. Exported context is generated entirely in the browser from locally entered information plus the fetched maintained master instructions. Session files and exports are explicit downloads; no persistent browser storage or remote submission is implemented. Verify blank, example and invalid inputs, import/export round trips, ZIP contents, clipboard behavior, mobile and keyboard navigation. Local inputs are not automatically verified.
 
 ## Audience navigation
 

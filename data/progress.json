@@ -36,7 +36,7 @@
       "title": "Institutional starter kit",
       "status": "draft",
       "path": "starter-kit/index.html",
-      "note": "Source-first context builder: institutional website and optional links, two local questions, optional external research prompt and JSON import with source evidence, review and editable ZIP. Browser tests pending."
+      "note": "Example-first landing page: examine Illinois canonical context, download and adapt in preferred AI environment, then use reviewed context in tasks. Optional guided builder preserved at starter-kit/builder.html; browser tests pending."
     },
     {
       "id": "knowledge",
