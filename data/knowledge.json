@@ -210,6 +210,79 @@
       "rights": "Working draft; original resource linked, not redistributed"
     },
     {
+      "id": "curriculum-mapping",
+      "title": "Using AI to develop a curriculum map",
+      "category": "assessment",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/curriculum-mapping.html"
+      },
+      "summary": "Establish a coherent learning sequence and topic boundaries before developing individual pages.",
+      "tags": [
+        "curriculum",
+        "canonical documents",
+        "instructional table of contents",
+        "scope",
+        "learning objectives"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "critical-reader",
+      "title": "Using AI as a critical reader",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/critical-reader.html"
+      },
+      "summary": "Evaluate instructional drafts against explicit quality criteria before requesting revisions.",
+      "tags": [
+        "critique",
+        "iterative collaboration",
+        "instructional depth",
+        "quality assurance",
+        "human judgment"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "canvas-content-review",
+      "title": "Reviewing Canvas course content outside the LMS",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/canvas-content-review.html"
+      },
+      "summary": "Extract instructional content from a Canvas export into reviewable documents for curriculum-wide analysis.",
+      "tags": [
+        "Canvas",
+        "Common Cartridge",
+        "IMSCC",
+        "course review",
+        "content extraction",
+        "quality assurance"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
       "id": "judgment",
       "title": "Informed educational judgment",
       "category": "judgment",
@@ -350,6 +423,32 @@
       "source": "Toolkit starter kit v0.2",
       "reviewed_on": null,
       "rights": "link or review only; redistribution permission not established"
+    },
+    {
+      "id": "platform-setup",
+      "title": "Platform setup for educational development",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "starter-kit/PLATFORM-SETUP.html"
+      },
+      "summary": "Set up and check a reusable project environment in ChatGPT, Claude or Microsoft Copilot Notebooks where supported.",
+      "tags": [
+        "ChatGPT Projects",
+        "Claude Projects",
+        "Copilot Notebooks",
+        "platform setup",
+        "context"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Existing institutional starter kit platform setup guide",
+      "reviewed_on": null,
+      "rights": "Working draft; platform features vary by account"
     },
     {
       "id": "setup-prompts",

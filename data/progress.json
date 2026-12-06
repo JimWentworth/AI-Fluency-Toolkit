@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "10 knowledge topics, including six concise pages on RAG, AI projects, NotebookLM, HeyGen, DesignPLUS and standalone HTML development with Claude; 15 supporting internal resources preserved. Browser and contributor review pending."
+      "note": "13 knowledge topics, including three new guides on curriculum mapping, critique-first development and Canvas content review; 16 supporting internal resources including Platform Setup. Browser and contributor review pending."
     },
     {
       "id": "prompts",

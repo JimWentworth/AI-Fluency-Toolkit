@@ -13,10 +13,15 @@ The library introduces key AI concepts and practical educational development wor
 - [Scripted video production with HeyGen](topics/heygen-video.html)
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
 - [Creating standalone HTML resources with Claude](topics/standalone-html-claude.html)
+- [Using AI to develop a curriculum map](topics/curriculum-mapping.html)
+- [Using AI as a critical reader](topics/critical-reader.html)
+- [Reviewing Canvas course content outside the LMS](topics/canvas-content-review.html)
 - [Informed educational judgment](topics/educational-judgment.md)
 - [Instructions, reference context and task prompts](topics/instructions-context-prompts.md)
 - [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)
 - [Choosing institutional AI support arrangements](topics/institutional-technology-choices.md)
 
 ## Supporting resources
+- [Platform setup for educational development](../starter-kit/PLATFORM-SETUP.html) — companion to AI projects and canonical documents.
+
 The internal development guides and case studies remain available in the catalog under Additional development resources and at their existing URLs. External-link-only entries have been removed from the public catalog; existing source references and curation records are preserved. Add topics incrementally when supported by actual practice. Review original sources, accuracy, accessibility and permissions before release.

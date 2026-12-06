@@ -220,6 +220,24 @@
       "type": "Knowledge topic"
     },
     {
+      "path": "knowledge-library/topics/curriculum-mapping.html",
+      "title": "Using AI to develop a curriculum map",
+      "purpose": "Guide the development and use of a curriculum map as a canonical project reference.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/critical-reader.html",
+      "title": "Using AI as a critical reader",
+      "purpose": "Explain critique-first collaboration and how to evaluate instructional sufficiency without formulaic writing.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/canvas-content-review.html",
+      "title": "Reviewing Canvas course content outside the LMS",
+      "purpose": "Introduce a safe workflow for extracting and reviewing course content from a Canvas Common Cartridge.",
+      "type": "Knowledge topic"
+    },
+    {
       "path": "planning/progress/2026-12-06.html",
       "title": "December 6, 2026 progress report",
       "purpose": "Record the day's development decisions, completed changes and remaining work.",
