@@ -43,14 +43,14 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "v0.1 taxonomy, 16 indexed resources, four new instructional notes, curation queue and searchable preview; review/import pending."
+      "note": "9 knowledge topics, including five concise pages on RAG, AI projects, NotebookLM, HeyGen and DesignPLUS; 15 supporting internal resources preserved. External-link-only entries removed. Browser and contributor review pending."
     },
     {
       "id": "prompts",
       "title": "Prompt library",
       "status": "draft",
       "path": "prompt-library/index.html",
-      "note": "28 searchable individual prompts with inputs, outputs, human review and copy controls; full sequences retained. Browser tests pending."
+      "note": "Six curated prompts grounded in the certificate development account, with optional Illinois Experience notes. Browser and contributor review pending."
     },
     {
       "id": "async",

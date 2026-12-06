@@ -1,15 +1,21 @@
-# Shared knowledge library
+# Knowledge Library
 
-**[Browse the library](https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/)** · [Structured catalog](../data/knowledge.json) · [Taxonomy and curation rules](TAXONOMY.md) · [Source curation queue](CURATION-QUEUE.md)
+[Browse the library](index.html) · [Structured catalog](../data/knowledge.json) · [Taxonomy](TAXONOMY.md) · [Curation queue](CURATION-QUEUE.md)
 
-Version 0.1 · December 6, 2026 · Working draft
+Working draft · December 6, 2026
 
-A maintained collection of instructional knowledge for educators, educational developers and AI reference use. The organizing purpose is informed educational judgment, not AI adoption.
+The library introduces key AI concepts and practical educational development workflows, drawing first on the Illinois AI Fluency Certificate. Each new topic is a concise, self-contained HTML page. Optional, collapsed Illinois Experience sections explain the purpose and lessons behind a practice and link to the maintained case study or crosswalk. Tool-specific guidance describes transferable workflows, not current feature guarantees.
 
-## Initial instructional notes
+## Knowledge topics
+- [Retrieval-Augmented Generation (RAG)](topics/rag.html)
+- [AI projects and canonical documents](topics/ai-projects.html)
+- [Creating media resources with NotebookLM](topics/notebooklm-media.html)
+- [Scripted video production with HeyGen](topics/heygen-video.html)
+- [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
 - [Informed educational judgment](topics/educational-judgment.md)
 - [Instructions, reference context and task prompts](topics/instructions-context-prompts.md)
 - [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)
 - [Choosing institutional AI support arrangements](topics/institutional-technology-choices.md)
 
-The catalog also links existing toolkit resources and public Illinois institutional sources. Source-linked records are not imported learning modules or permission to redistribute. All new instructional notes require review before release. The human-facing catalog and AI reference collections share the same maintained sources; PDF and AI reference exports are future work.
+## Supporting resources
+The internal development guides and case studies remain available in the catalog under Additional development resources and at their existing URLs. External-link-only entries have been removed from the public catalog; existing source references and curation records are preserved. Add topics incrementally when supported by actual practice. Review original sources, accuracy, accessibility and permissions before release.

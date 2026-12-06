@@ -60,6 +60,128 @@
   ],
   "entries": [
     {
+      "id": "rag",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "category": "context",
+      "kind": "professional-synthesis",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/rag.html"
+      },
+      "summary": "Ground AI responses in relevant reference materials and understand the limits of retrieval.",
+      "tags": [
+        "RAG",
+        "retrieval",
+        "grounding",
+        "reference documents",
+        "AI projects"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "ai-projects",
+      "title": "AI projects and canonical documents",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/ai-projects.html"
+      },
+      "summary": "Create a reusable working environment with instructions, authoritative sources and flexible examples.",
+      "tags": [
+        "ChatGPT Projects",
+        "Claude Projects",
+        "canonical documents",
+        "context",
+        "templates"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "notebooklm-media",
+      "title": "Creating media resources with NotebookLM",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/notebooklm-media.html"
+      },
+      "summary": "Use curated instructional sources to produce and review generated media.",
+      "tags": [
+        "NotebookLM",
+        "Google",
+        "Gemini",
+        "video overview",
+        "audio",
+        "media"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "heygen-video",
+      "title": "Scripted video production with HeyGen",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/heygen-video.html"
+      },
+      "summary": "Develop an approved script before producing a presenter-style instructional video.",
+      "tags": [
+        "HeyGen",
+        "video",
+        "narration",
+        "script",
+        "captions"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
+      "id": "canvas-designplus",
+      "title": "AI-assisted Canvas development with DesignPLUS",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/canvas-designplus.html"
+      },
+      "summary": "Use approved HTML patterns to transform reviewed content into consistent Canvas pages.",
+      "tags": [
+        "Canvas",
+        "DesignPLUS",
+        "Design Plus",
+        "HTML",
+        "templates",
+        "accessibility"
+      ],
+      "tasks": [
+        "asynchronous-training"
+      ],
+      "source": "Illinois certificate development case study and canonical-document crosswalk; adapted working guidance",
+      "reviewed_on": null,
+      "rights": "Working draft; original source artifacts not redistributed"
+    },
+    {
       "id": "judgment",
       "title": "Informed educational judgment",
       "category": "judgment",
@@ -267,160 +389,6 @@
         "faculty-institute"
       ],
       "source": "Toolkit starter kit",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-modules",
-      "title": "Illinois Generative AI Fluency Modules",
-      "category": "fundamentals",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://citl.illinois.edu/generative-ai-fluency-modules"
-      },
-      "summary": "Public module catalog; candidate source for foundational learning content.",
-      "tags": [
-        "modules",
-        "AI literacy"
-      ],
-      "tasks": [
-        "asynchronous-training",
-        "faculty-workshop"
-      ],
-      "source": "CITL public module catalog; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-certificate",
-      "title": "Illinois AI Fluency Certificate",
-      "category": "faculty",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://citl.illinois.edu/ai-fluency-certificate"
-      },
-      "summary": "Public certificate information and credentialing example.",
-      "tags": [
-        "credentialing",
-        "curriculum"
-      ],
-      "tasks": [
-        "asynchronous-training"
-      ],
-      "source": "CITL public certificate page; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-studio",
-      "title": "Summer AI Studio",
-      "category": "faculty",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://citl.illinois.edu/summer-ai-studio"
-      },
-      "summary": "Public program description for sustained faculty development.",
-      "tags": [
-        "cohort",
-        "faculty institute"
-      ],
-      "tasks": [
-        "faculty-institute"
-      ],
-      "source": "CITL public Studio page; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-assessment",
-      "title": "Assessment in the age of AI workshop",
-      "category": "assessment",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://calendars.illinois.edu/detail/5064?eventId=33565465&listType=list"
-      },
-      "summary": "Public workshop description drawing on faculty practice.",
-      "tags": [
-        "assessment",
-        "workshop"
-      ],
-      "tasks": [
-        "faculty-workshop",
-        "faculty-institute"
-      ],
-      "source": "Illinois calendar listing; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-teaching",
-      "title": "Illinois GenAI teaching and learning best practices",
-      "category": "responsibility",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://genai.illinois.edu/best-practices-teaching-and-learning/"
-      },
-      "summary": "Campus working-group guidance; verify local applicability.",
-      "tags": [
-        "responsibility",
-        "policy"
-      ],
-      "tasks": [
-        "asynchronous-training",
-        "faculty-workshop",
-        "faculty-institute"
-      ],
-      "source": "Enterprise GenAI public guidance; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-critical",
-      "title": "Foster critical engagement and evaluation",
-      "category": "judgment",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://genai.illinois.edu/best-practice-foster-critical-engagement-and-evaluation/"
-      },
-      "summary": "Complementary campus guidance about critical AI engagement.",
-      "tags": [
-        "evaluation",
-        "judgment"
-      ],
-      "tasks": [
-        "asynchronous-training",
-        "faculty-workshop",
-        "faculty-institute"
-      ],
-      "source": "Enterprise GenAI public guidance; link located 2026-12-06",
-      "reviewed_on": null,
-      "rights": "link or review only; redistribution permission not established"
-    },
-    {
-      "id": "illinois-x3",
-      "title": "X3 Studio",
-      "category": "infrastructure",
-      "kind": "institutional-resource",
-      "status": "source-linked",
-      "locator": {
-        "url": "https://citl.illinois.edu/explore-our-spaces/x3-studio"
-      },
-      "summary": "Public example of applied experimentation and technical support.",
-      "tags": [
-        "prototyping",
-        "consultation"
-      ],
-      "tasks": [
-        "faculty-workshop",
-        "faculty-institute"
-      ],
-      "source": "CITL public X3 page; link located 2026-12-06",
       "reviewed_on": null,
       "rights": "link or review only; redistribution permission not established"
     },

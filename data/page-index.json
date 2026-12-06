@@ -30,7 +30,7 @@
     {
       "path": "knowledge-library/index.html",
       "title": "Knowledge library",
-      "purpose": "Search and filter instructional knowledge, references and examples by topic and type.",
+      "purpose": "Explore concise AI knowledge topics and practical workflows; search and access related internal development resources.",
       "type": "Landing page"
     },
     {
@@ -182,6 +182,36 @@
       "title": "Learning and intellectual work",
       "purpose": "Connect AI integration decisions to the thinking learners need to practice.",
       "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/rag.html",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "purpose": "Explain retrieval-augmented generation and its practical application to educational development.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/ai-projects.html",
+      "title": "AI projects and canonical documents",
+      "purpose": "Show how to organize reusable context, instructions and task materials for AI-assisted development.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/notebooklm-media.html",
+      "title": "Creating media resources with NotebookLM",
+      "purpose": "Introduce a practical source-to-media workflow and its instructional review requirements.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/heygen-video.html",
+      "title": "Scripted video production with HeyGen",
+      "purpose": "Explain how to move from reviewed instructional content to a scripted video.",
+      "type": "Knowledge topic"
+    },
+    {
+      "path": "knowledge-library/topics/canvas-designplus.html",
+      "title": "AI-assisted Canvas development with DesignPLUS",
+      "purpose": "Explain how approved Canvas and DesignPLUS examples support AI-assisted page production.",
+      "type": "Knowledge topic"
     },
     {
       "path": "planning/progress/2026-12-06.html",
