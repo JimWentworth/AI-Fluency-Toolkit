@@ -32,3 +32,7 @@ Run the [QA protocol](QA.md). Review evidence, accessibility, licensing and perm
 
 ## Formats
 The Markdown/JSON files are the editable source; [institutional-context.json](consolidated/institutional-context.json) is a generated reference snapshot (not instructions). A combined accessible PDF and downloadable ZIP are planned after review and testing.
+
+## Alternative: adapt the canonical example in your own AI tool
+
+Open the [Illinois canonical example](examples/illinois.html), download it as Markdown or plain text, and use the supplied adaptation prompt with an approved AI assistant. Provide your institution's website and educational purpose. Review the resulting draft against official sources and resolve local decisions before using it as project context. A tool without browsing needs supplied source excerpts. No toolkit account or builder import is required.

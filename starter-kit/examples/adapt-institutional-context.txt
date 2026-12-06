@@ -1,0 +1,11 @@
+Use the attached Illinois institutional context document as an example of structure, not as a source of facts about my institution.
+
+My institution's website: [insert URL]
+My audience and purpose: [briefly describe]
+Other official links (optional): [branding, AI guidance, policies, accessibility, teaching and learning]
+
+Research my institution using its current official sources. Locate the relevant pages if I have not supplied them. Replace Illinois-specific facts, colors, fonts, tools, policies and references with information supported by my institution's sources. Preserve the distinction between established institutional requirements, project-specific conventions and open decisions.
+
+Include source URLs, brief supporting evidence and the date of review. If you cannot access or verify a source, identify the gap instead of guessing. Ask me only about decisions or information that cannot be established from those sources. Do not infer approval for data use or invent institutional policies.
+
+Return a self-contained, editable Markdown institutional context document using the example's organization. End with a short list of items I need to confirm. This is reference context, not an AI instruction set or an approved policy.
