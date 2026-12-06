@@ -23,10 +23,29 @@ def href(page, dest):
 def link(page, item):
     return f'<a href="{href(page, item["path"])}">{html.escape(item["label"])}</a>'
 
+def active_destination(page):
+    if page.startswith("starter-kit/"):
+        return "starter-kit/index.html"
+    if page.startswith(("tasks/", "canvas-cartridges/")):
+        return "tasks/index.html"
+    if page.startswith(("knowledge-library/", "evidence/")):
+        return "knowledge-library/index.html"
+    if page.startswith("prompt-library/"):
+        return "prompt-library/index.html"
+    if page.startswith("downloads/"):
+        return "downloads/index.html"
+    return "index.html"
+
+def nav_link(page, item):
+    current = ""
+    if item["path"] == active_destination(page):
+        current = ' aria-current="page"' if item["path"] == page else ' aria-current="location"'
+    return f'<a href="{href(page, item["path"])}"{current}>{html.escape(item["label"])}</a>'
+
 def render_header(page):
     home = href(page, SPEC["home"])
     brand = html.escape(SPEC["site_title"])
-    nav = "".join(link(page, item) for item in SPEC["navigation"])
+    nav = "".join(nav_link(page, item) for item in SPEC["navigation"])
     return f'<header class="site-head"><div class="shell mast"><a class="brand" href="{home}">{brand}</a><nav aria-label="Main navigation">{nav}</nav></div></header>'
 
 def render_footer(page):
