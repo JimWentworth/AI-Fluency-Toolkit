@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Fluency Toolkit</title>
+  <style>
+    :root{
+      --illini-blue:#13294B;
+      --illini-orange:#FF5F05;
+      --ink:#1c2733;
+      --muted:#566579;
+      --line:#d8dfe7;
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --success:#1f7a4d;
+      --warn:#9a6700;
+      --info:#2f6feb;
+      --planned:#6b7280;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+    a{color:#0f4c9c;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+    header{background:linear-gradient(135deg,var(--illini-blue),#1e3d6c);color:#fff;padding:56px 0 40px;border-bottom:6px solid var(--illini-orange)}
+    .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.9;margin-bottom:12px}
+    h1{margin:0;font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}
+    .subtitle{max-width:860px;font-size:1.08rem;opacity:.95;margin-top:16px}
+    .hero-grid{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start;margin-top:28px}
+    .hero-card,.card{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px}
+    .hero-card h3{margin:0 0 8px;font-size:1rem}
+    .hero-card p,.hero-card li{margin:0;color:#eef4ff}
+    .hero-card ul{margin:8px 0 0 18px;padding:0}
+    main{padding:34px 0 56px}
+    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .section{margin-top:28px}
+    .card{background:var(--card);border:1px solid var(--line);backdrop-filter:none}
+    .metric{font-size:2rem;font-weight:800;line-height:1;color:var(--illini-blue);margin-top:8px}
+    .small{font-size:.92rem;color:var(--muted)}
+    .section h2{margin:0 0 14px;font-size:1.55rem;color:var(--illini-blue)}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+    .done{background:#e8f5ed;color:var(--success)}
+    .progress{background:#fff5d6;color:var(--warn)}
+    .planned{background:#eef1f5;color:var(--planned)}
+    .info{background:#e8f0ff;color:var(--info)}
+    .list{margin:10px 0 0;padding-left:18px}
+    .list li{margin:8px 0}
+    .timeline{position:relative;padding-left:26px}
+    .timeline:before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:2px;background:var(--line)}
+    .event{position:relative;padding:0 0 18px 18px}
+    .event:before{content:"";position:absolute;left:-1px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--illini-orange);box-shadow:0 0 0 4px #fff}
+    .event h3{margin:0 0 4px;font-size:1rem;color:var(--ink)}
+    .event p{margin:0;color:var(--muted)}
+    .workstream{border-left:4px solid var(--illini-orange);padding-left:14px}
+    .table{width:100%;border-collapse:collapse;font-size:.96rem}
+    .table th,.table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+    .table th{color:var(--illini-blue);font-size:.86rem;text-transform:uppercase;letter-spacing:.04em;background:#fafbfd}
+    .footer{margin-top:32px;font-size:.9rem;color:var(--muted)}
+    .checklist li{list-style:none;position:relative;padding-left:28px;margin:10px 0}
+    .checklist li:before{content:"";position:absolute;left:0;top:.35rem;width:14px;height:14px;border-radius:4px;border:2px solid var(--line);background:white}
+    .checklist li.done:before{border-color:var(--success);background:linear-gradient(180deg,#2aa865,#1f7a4d)}
+    .checklist li.progress:before{border-color:var(--warn);background:#fff0c2}
+    .checklist li.planned:before{border-color:#b6bec9;background:#f4f6f9}
+    @media (max-width:980px){.grid-4,.grid-3,.hero-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:720px){.grid-4,.grid-3,.hero-grid{grid-template-columns:1fr}header{padding-top:40px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">CITL · University of Illinois Urbana-Champaign</div>
+      <h1>AI Fluency Toolkit</h1>
+      <p class="subtitle">A two-part initiative to build a public-facing, task-based toolkit that helps educators and institutions cultivate AI fluency, critically evaluate AI in teaching and learning, and adapt practical resources for their own contexts.</p>
+      <div class="hero-grid">
+        <div class="hero-card">
+          <h3>Current framing</h3>
+          <ul>
+            <li><strong>Phase I:</strong> Build a minimum viable product by mid-January 2027 for the AAC&amp;U conference.</li>
+            <li><strong>Phase II:</strong> Expand through spring 2027 with dissemination, evaluation, and a case for continued Provost investment.</li>
+            <li><strong>Design principle:</strong> Share not just products, but the knowledge, processes, prompts, and project structures behind them.</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="planning/ROADMAP.md" style="color:#fff"><strong>Planning roadmap</strong></a></li>
+            <li><a href="#progress" style="color:#fff"><strong>MVP progress</strong></a></li>
+            <li><a href="#timeline" style="color:#fff"><strong>Development timeline</strong></a></li>
+            <li><a href="#workstreams" style="color:#fff"><strong>Workstreams</strong></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="section" id="progress">
+        <h2>Current progress snapshot</h2>
+        <div class="grid-4">
+          <div class="card">
+            <span class="pill done">Completed</span>
+            <div class="metric">1</div>
+            <div class="small">Strategic planning document committed to the repository</div>
+          </div>
+          <div class="card">
+            <span class="pill progress">In progress</span>
+            <div class="metric">3</div>
+            <div class="small">Priority MVP resource areas identified for January: async training, faculty workshop, faculty institute</div>
+          </div>
+          <div class="card">
+            <span class="pill progress">In progress</span>
+            <div class="metric">1</div>
+            <div class="small">Shared institutional AI Project Starter Kit concept and prototype package developed</div>
+          </div>
+          <div class="card">
+            <span class="pill planned">Planned</span>
+            <div class="metric">15 Jan</div>
+            <div class="small">Target release date for the initial MVP aligned with AAC&amp;U</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="grid-3">
+          <div class="card">
+            <h2 style="font-size:1.25rem">What is already established</h2>
+            <ul class="list">
+              <li>Two-phase initiative structure</li>
+              <li>Land-grant and flagship rationale</li>
+              <li>AI fluency as the central outcome, not AI adoption</li>
+              <li>Task-based toolkit approach</li>
+              <li>Shared AI Project Starter Kit across task tiles</li>
+              <li>Distinction between instructions, context and task prompts</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2 style="font-size:1.25rem">What is in active development</h2>
+            <ul class="list">
+              <li>Visual website / index structure</li>
+              <li>Progress and planning dashboard</li>
+              <li>Starter Kit content architecture</li>
+              <li>Task package structure for Adopt / Adapt / Create</li>
+              <li>Knowledge library model</li>
+              <li>Conference launch framing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2 style="font-size:1.25rem">What comes next</h2>
+            <ul class="list">
+              <li>Commit the website and starter kit assets</li>
+              <li>Build the first three task packages</li>
+              <li>Test at least one Canvas cartridge workflow</li>
+              <li>Expand spring 2027 dissemination resources</li>
+              <li>Incorporate survey and evaluation findings when approved</li>
+              <li>Develop the Provost-facing sustainability case</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>MVP checklist</h2>
+        <div class="card">
+          <ul class="checklist">
+            <li class="done">Repository roadmap committed and serving as the working development plan</li>
+            <li class="progress">Visual homepage / dashboard for the toolkit</li>
+            <li class="progress">Shared AI Project Starter Kit architecture and content model</li>
+            <li class="planned">Task-oriented website with searchable tiles and downloadable resources</li>
+            <li class="planned">Knowledge library for human learning and AI reference use</li>
+            <li class="planned">Asynchronous AI fluency training task package</li>
+            <li class="planned">Faculty workshop task package</li>
+            <li class="planned">Faculty AI institute task package</li>
+            <li class="planned">AAC&amp;U seminar materials and demonstration workflow</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="timeline">
+        <h2>Development timeline</h2>
+        <div class="card">
+          <div class="timeline">
+            <div class="event">
+              <h3>Dec 7–13 · Website architecture and institutional starter kit</h3>
+              <p>Establish the public-facing structure, create the index/dashboard, and organize the shared institutional AI Project Starter Kit.</p>
+            </div>
+            <div class="event">
+              <h3>Dec 14–20 · Knowledge library and asynchronous training package</h3>
+              <p>Develop foundational instructional content and the first full task package focused on online asynchronous AI fluency training.</p>
+            </div>
+            <div class="event">
+              <h3>Dec 21–27 · Faculty workshop package</h3>
+              <p>Build a reusable workshop design package with agendas, activities, prompts, facilitation guidance, and adaptation pathways.</p>
+            </div>
+            <div class="event">
+              <h3>Dec 28–Jan 3 · Faculty institute package</h3>
+              <p>Translate the Summer AI Studio approach into a broader, transferable institute model and implementation package.</p>
+            </div>
+            <div class="event">
+              <h3>Jan 4–10 · Integration, testing and presentation preparation</h3>
+              <p>Connect the pieces, review usability, test workflows and prepare the conference demonstration.</p>
+            </div>
+            <div class="event">
+              <h3>Jan 11–15 · MVP release</h3>
+              <p>Quality assurance, final cleanup and public release of the initial MVP for AAC&amp;U.</p>
+            </div>
+            <div class="event">
+              <h3>Spring 2027 · Expansion and dissemination</h3>
+              <p>Grow the toolkit through spring workshops, evaluation findings, statewide outreach, and a case for continued institutional investment.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="workstreams">
+        <h2>Core workstreams</h2>
+        <div class="grid-3">
+          <div class="card workstream">
+            <h3>Framework and knowledge</h3>
+            <p class="small">Define the AI fluency framing, faculty engagement framework, and reusable knowledge assets that support both people and AI-assisted development.</p>
+          </div>
+          <div class="card workstream">
+            <h3>Website and repository</h3>
+            <p class="small">Build a task-based, public-facing interface with downloads, status indicators, and linked planning documentation.</p>
+          </div>
+          <div class="card workstream">
+            <h3>Starter kit and project structure</h3>
+            <p class="small">Create a portable institutional setup kit that distinguishes instructions, reusable context and task-specific prompts.</p>
+          </div>
+          <div class="card workstream">
+            <h3>Priority task packages</h3>
+            <p class="small">Develop the first three fully usable task tiles for the MVP: asynchronous training, faculty workshops and faculty institutes.</p>
+          </div>
+          <div class="card workstream">
+            <h3>Evaluation and evidence</h3>
+            <p class="small">Bring in survey findings and Studio evidence as they become available and approved, while keeping claims appropriately bounded.</p>
+          </div>
+          <div class="card workstream">
+            <h3>Spring dissemination and sustainability</h3>
+            <p class="small">Use the toolkit beyond AAC&amp;U to support broader sharing, land-grant outreach, and a renewed case for Provost funding.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Progress report table</h2>
+        <div class="card">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Area</th>
+                <th>Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Strategic roadmap</td>
+                <td><span class="pill done">Completed</span></td>
+                <td>Committed to the repository as the current planning document.</td>
+              </tr>
+              <tr>
+                <td>Index/dashboard page</td>
+                <td><span class="pill progress">In progress</span></td>
+                <td>This page is the initial visual summary of the initiative.</td>
+              </tr>
+              <tr>
+                <td>AI Project Starter Kit</td>
+                <td><span class="pill progress">In progress</span></td>
+                <td>Concept, architecture and prototype package developed; needs repo integration.</td>
+              </tr>
+              <tr>
+                <td>Knowledge library</td>
+                <td><span class="pill planned">Planned</span></td>
+                <td>Will support both human learning and AI reference use.</td>
+              </tr>
+              <tr>
+                <td>Asynchronous training package</td>
+                <td><span class="pill planned">Planned</span></td>
+                <td>First fully developed task package for the MVP.</td>
+              </tr>
+              <tr>
+                <td>Faculty workshop package</td>
+                <td><span class="pill planned">Planned</span></td>
+                <td>Will include DIY guidance, prompts and facilitation materials.</td>
+              </tr>
+              <tr>
+                <td>Faculty institute package</td>
+                <td><span class="pill planned">Planned</span></td>
+                <td>Will adapt the Summer AI Studio approach for transferability.</td>
+              </tr>
+              <tr>
+                <td>Conference launch</td>
+                <td><span class="pill info">Target</span></td>
+                <td>MVP targeted for mid-January 2027 at AAC&amp;U.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Important framing decisions</h2>
+        <div class="card">
+          <ul class="list">
+            <li><strong>Primary outcome:</strong> AI fluency, not AI adoption.</li>
+            <li><strong>Institutional role:</strong> Support an AI-fluent campus and extend public benefit through land-grant outreach.</li>
+            <li><strong>Design approach:</strong> Provide Adopt / Adapt / Create pathways for each resource area.</li>
+            <li><strong>AI development approach:</strong> Teach and model the difference between instructions, context and task prompts.</li>
+            <li><strong>Evidence standard:</strong> Share only approved and appropriately bounded findings; distinguish planning, examples and validated results.</li>
+          </ul>
+        </div>
+      </section>
+
+      <p class="footer">Status note: this dashboard summarizes current planning and development. Some statuses are judgment calls based on our working conversations and have not yet been formalized into a full reporting system. Future survey findings, partnerships and funding decisions remain pending.</p>
+    </div>
+  </main>
+</body>
+</html>
