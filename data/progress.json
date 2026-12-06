@@ -48,9 +48,9 @@
     {
       "id": "prompts",
       "title": "Prompt library",
-      "status": "scaffold",
-      "path": "prompt-library/README.md",
-      "note": "Setup sequence drafted; cross-task catalog pending."
+      "status": "draft",
+      "path": "prompt-library/index.html",
+      "note": "28 searchable individual prompts with inputs, outputs, human review and copy controls; full sequences retained. Browser tests pending."
     },
     {
       "id": "async",
