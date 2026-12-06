@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "version": "0.1",
+  "version": "0.2",
   "generated_on": "2026-12-06",
   "purpose": "Reference context only, not operating instructions; includes local templates and a labeled Illinois example.",
   "sources": [
@@ -51,7 +51,7 @@
     },
     {
       "path": "starter-kit/context/ai-fluency-principles.md",
-      "content": "# AI fluency principles\nStatus: proposed toolkit design principles; adapt and approve locally.\n\nAI fluency means being able to understand, use, critique and make informed choices about AI, including deciding not to use it. Proposed dimensions: conceptual understanding, applied collaboration, critical evaluation, metacognitive awareness, ethical/societal responsibility and intentional agency. These are design lenses, not a validated measurement instrument.\n\nPrioritize disciplinary goals, productive intellectual work, human judgment and equitable access. Provide flexible entry and exit points; do not equate tool use or confidence with learning. Explore potential benefits and harms through experience, comparison, reflection and revision. Seek appropriate evidence before claiming educational impact.\n"
+      "content": "# AI fluency principles\nStatus: proposed toolkit design principles; adapt and approve locally.\n\nAI fluency centers on informed judgment: understanding, evaluating and making reasoned decisions about when, how and whether to use AI. Intentional agency is the capacity and opportunity to act on those decisions. Five interrelated capacities support judgment: conceptual understanding, applied collaboration, critical evaluation, metacognitive awareness, and ethical and societal responsibility. They are design lenses, not a validated measurement instrument or a progression toward adoption.\n\nPrioritize disciplinary goals, productive intellectual work, human judgment and equitable access. Provide flexible entry and exit points; do not equate tool use or confidence with learning. Explore potential benefits and harms through experience, comparison, reflection and revision. Consider AI-enabled, limited-AI and AI-free alternatives. Evaluate the quality of the rationale, evidence and alignment with learning goals, not whether a person chooses to use AI. Seek appropriate evidence before claiming educational impact.\n\nSee the [Faculty Engagement Framework](../../framework/FRAMEWORK.md) for the full model.\n"
     },
     {
       "path": "starter-kit/context/technology-and-governance.md",

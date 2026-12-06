@@ -1,6 +1,6 @@
 # A Faculty Engagement Framework for Curricular Change in the Age of AI
 
-Version 0.1 · December 6, 2026 · Working draft for review
+Version 0.2 · December 6, 2026 · Working draft for review
 
 ## Purpose
 
@@ -14,11 +14,11 @@ The ultimate goal is to cultivate an AI-fluent campus community in which educato
 
 ## 1. Framework at a glance
 
-The model brings together four distinct elements: AI fluency as the intended capability; flexible faculty engagement pathways as the means of participation; a recurring inquiry and design process; and institutional enabling conditions. Faculty are central participants in curricular decisions, not recipients of a technology adoption mandate.
+The model brings together four distinct elements: AI fluency with informed educational judgment at its center; flexible faculty engagement pathways; a recurring inquiry and design process; and institutional enabling conditions. Faculty are central participants in curricular decisions, not recipients of a technology adoption mandate. Judgment is the ability to evaluate the educational merits, limitations and consequences of available choices. Agency is the capacity and opportunity to act on that judgment. Both matter; neither implies adoption.
 
 | Element | Function |
 | --- | --- |
-| Intended capability | AI fluency, critical judgment and intentional agency among educators and students |
+| Intended capability | Informed educational judgment and the agency to act on it, supported by AI fluency among educators and students |
 | Engagement pathways | Foundational learning, applied exploration and curricular development |
 | Shared practices | Inquire, experience, examine, design and reflect |
 | Enabling conditions | Educational development expertise, peer collaboration, time and recognition, equitable access, governance, and sustainable technology |
@@ -27,6 +27,8 @@ The model brings together four distinct elements: AI fluency as the intended cap
 ```mermaid
 flowchart TB
     G["An AI-fluent campus: educators and students"]
+    J["Informed educational judgment and intentional agency"]
+    K["Five supporting capacities: conceptual · applied · critical · metacognitive · ethical/societal"]
     subgraph P["Flexible engagement pathways — enter, exit and re-enter"]
         A["Foundational learning"] <--> B["Applied exploration"]
         B <--> C["Curricular development"]
@@ -37,7 +39,9 @@ flowchart TB
     F["Evidence · Reflection · Continuous improvement"]
     E --> P
     P <--> D
-    P --> G
+    P --> K
+    K --> J
+    J --> G
     P --> F
     F --> E
     F --> P
@@ -45,9 +49,9 @@ flowchart TB
 
 The arrows represent possible movement and feedback, not mandatory prerequisites. The three pathways are not a proficiency ladder or a requirement to progress toward AI integration.
 
-## 2. What faculty develop: six dimensions of AI fluency
+## 2. What faculty develop: informed educational judgment
 
-These are proposed design lenses, not a validated scale or universal competency standard. They apply across the pathways; the appropriate depth varies with the educational context.
+**The central capability is informed educational judgment: the ability to decide when, how and whether AI should be used in pursuit of meaningful learning, and to explain, evaluate and revise those decisions.** Intentional agency is the ability and opportunity to act on that judgment. Five interrelated capacities support it. They are neither a sequence nor independent scores; their relevance depends on the educational question. This is a proposed design model, not a validated scale or universal competency standard.
 
 | Dimension | Guiding question | Illustrative evidence of fluency |
 | --- | --- | --- |
@@ -56,9 +60,13 @@ These are proposed design lenses, not a validated scale or universal competency 
 | Critical evaluation | How do we judge outputs, assumptions and evidence? | Verifies claims, identifies bias or missing context and explains corrective action. |
 | Metacognitive awareness | What thinking should learners retain, practice or offload? | Explains how a choice affects reasoning, memory, skill development or self-monitoring. |
 | Ethical and societal responsibility | What are the implications for people, institutions and society? | Identifies relevant privacy, equity, authorship, environmental or disciplinary concerns and weighs responses. |
-| Intentional agency | When, how or whether should AI be used? | Justifies an AI-enabled, limited-AI or AI-free approach in relation to the learning goal and constraints. |
+### Demonstrating judgment and agency
 
-The evidence examples are starting points for assessment design. A faculty member can demonstrate fluency through a defensible decision not to use AI in a particular learning activity. Conversely, frequent AI use is not evidence of fluency by itself.
+The five capacities inform a decision, rather than functioning as five separate ends in themselves. Critical evaluation is specifically concerned with the quality of claims, evidence and outputs; informed educational judgment integrates that appraisal with learning goals, cognitive consequences, ethical considerations and practical constraints.
+
+A faculty member or student demonstrates judgment by identifying the learning goal, weighing credible alternatives (including non-use), evaluating relevant evidence and tradeoffs, articulating a defensible decision, and identifying what would prompt reconsideration. Agency involves being able to enact that decision within the relevant institutional and course constraints. A defensible AI-free, limited-AI or AI-enabled approach can each demonstrate fluency. Frequent use, confident opinions and technically sophisticated outputs alone do not establish judgment. Reasoned disagreement is possible; the quality of the rationale matters more than conformity to a preferred decision.
+
+These evidence examples are starting points for assessment design, not validated scoring criteria.
 
 ## 3. How faculty engage: flexible pathways
 
@@ -131,7 +139,7 @@ None is inherently approved, secure, accessible or economical for every use. Som
 
 The framework proposes a contribution pathway, not a proven causal chain:
 
-Faculty development opportunities → faculty fluency and judgment → intentional curricular decisions → learning experiences and assessment → evidence of student learning → refinement of faculty and institutional support.
+Faculty development opportunities → faculty fluency supporting informed judgment and agency → intentional curricular decisions → learning experiences and assessment → evidence of student learning → refinement of faculty and institutional support.
 
 A decision not to incorporate AI may be an appropriate curricular result. Student AI fluency also requires direct attention to students' own learning opportunities, agency and disciplinary expectations; it cannot be inferred from faculty participation.
 
@@ -142,7 +150,7 @@ Evaluate the pathways using complementary evidence, rather than a single adoptio
 | Level | Questions | Potential evidence |
 | --- | --- | --- |
 | Reach and access | Who participates? Who is missing? | Participation, disciplinary and modality coverage, barriers and feedback |
-| Faculty fluency | What changes in knowledge, judgment and agency? | Scenario-based explanations, critiques, reflections and comparable pre/post tasks where appropriate |
+| Faculty fluency and judgment | Can participants justify, evaluate and revise an educational decision about AI, including non-use? | Comparable decision scenarios, explicit rationales, critiques, reflections and observed revisions; evaluate alignment with goals, quality of evidence, consideration of alternatives and uncertainty, not direction of choice |
 | Curricular decisions | What changes, and why? | Design rationales, artifacts, assessment alignment, intentional non-adoption decisions |
 | Student experience and learning | What do students experience and demonstrate? | Student feedback and aligned learning evidence, interpreted within disciplinary and implementation context |
 | Institutional capacity | What enables or constrains continuation? | Resource reuse, consultation needs, access, technical sustainability, cost and support gaps |
@@ -169,11 +177,11 @@ This is a CITL working synthesis of professional experience and relevant educati
 - Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*, 347–364. https://doi.org/10.1007/BF00138871 — informs alignment of learning outcomes, activities and assessment.
 - Steinert, Y., et al. (2016). A systematic review of faculty development initiatives designed to enhance teaching effectiveness: A 10-year update: BEME Guide No. 40. *Medical Teacher, 38*(8), 769–786. https://pubmed.ncbi.nlm.nih.gov/27420193/ — identifies experiential learning, feedback, reflection, educational projects, community and institutional support as salient features in health professions faculty development. Transfer to other disciplines and to AI fluency should be examined, not presumed.
 - Desimone, L. M. (2009). Improving impact studies of teachers' professional development: Toward better conceptualizations and measures. *Educational Researcher, 38*(3), 181–199. https://doi.org/10.3102/0013189X08331140 — informs evaluation of development processes and outcomes; primarily a teacher professional development research context, not direct evidence for this higher-education AI model.
-- UNESCO. (2024). *AI competency framework for teachers*. https://www.unesco.org/en/articles/ai-competency-framework-teachers — provides a complementary human-centered international reference for AI competency development. The six proposed fluency dimensions and flexible participation pathways here are a separate local synthesis, not UNESCO's taxonomy or progression model.
+- UNESCO. (2024). *AI competency framework for teachers*. https://www.unesco.org/en/articles/ai-competency-framework-teachers — provides a complementary human-centered international reference for AI competency development. The five supporting capacities, central focus on judgment and agency, and flexible participation pathways here are a separate local synthesis, not UNESCO's taxonomy or progression model.
 
 ## 10. Open questions for review
 
-- Are the six fluency dimensions useful and distinct enough for resource design, or should some be combined?
+- Are the five supporting capacities useful and sufficiently distinct for resource design? How can we observe judgment without rewarding a predetermined position on AI?
 - Does the framework make the relationship between educator and student agency explicit enough?
 - How should institutions ensure meaningful support for faculty who choose limited use or non-adoption?
 - What are reasonable baseline enabling conditions for institutions with fewer resources?

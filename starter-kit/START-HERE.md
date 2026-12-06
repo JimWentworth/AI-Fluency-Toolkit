@@ -1,5 +1,5 @@
 # Start here — institutional AI Project Starter Kit
-Version 0.1 · December 6, 2026 · Working draft, not a policy or tested release.
+Version 0.2 · December 6, 2026 · Working draft, not a policy or tested release.
 
 ## What you are building
 A reusable institutional environment for educational development, independent of any particular AI vendor. Complete it once, maintain it centrally, and extend it with task-specific resources. Use it without AI as a design handbook or with AI as a project setup.

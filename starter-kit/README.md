@@ -1,5 +1,5 @@
 # Shared AI Project Starter Kit
-Version 0.1 · December 6, 2026 · Editable draft
+Version 0.2 · December 6, 2026 · Editable draft
 
 [Start here](START-HERE.md) for the Learn / Explore / Create / Evaluate workflow. Configure institutional context once, then extend with task-specific materials.
 
