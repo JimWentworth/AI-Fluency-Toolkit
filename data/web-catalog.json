@@ -12,7 +12,7 @@
     "evidence/README.md": "evidence/README.html",
     "evidence/case-studies/README.md": "evidence/case-studies/README.html",
     "evidence/evaluation/README.md": "evidence/evaluation/README.html",
-    "framework/FRAMEWORK.md": "framework/FRAMEWORK.html",
+    "framework/FRAMEWORK.md": "framework/index.html",
     "framework/README.md": "framework/README.html",
     "infrastructure/README.md": "infrastructure/README.html",
     "knowledge-library/CURATION-QUEUE.md": "knowledge-library/CURATION-QUEUE.html",
@@ -169,7 +169,7 @@
     },
     {
       "source": "framework/FRAMEWORK.md",
-      "html": "framework/FRAMEWORK.html",
+      "html": "framework/index.html",
       "title": "Faculty Engagement Framework",
       "group": "Framework",
       "discoverable": true
