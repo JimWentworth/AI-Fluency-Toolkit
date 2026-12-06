@@ -49,7 +49,7 @@ def render_header(page):
     return f'<header class="site-head"><div class="shell mast"><a class="brand" href="{home}">{brand}</a><nav aria-label="Main navigation">{nav}</nav></div></header>'
 
 def render_footer(page):
-    notice = html.escape(SPEC["footer"].get("home_notice", SPEC["footer"]["notice"]) if page == SPEC["home"] else SPEC["footer"]["notice"])
+    notice = html.escape(SPEC["footer"]["notice"])
     links = "".join(link(page, item) for item in SPEC["footer"]["links"])
     return f'<footer><div class="shell"><p>{notice}</p>{links}</div></footer>'
 
