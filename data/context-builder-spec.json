@@ -4,8 +4,8 @@
     {
       "id": "profile",
       "title": "Describe your institution",
-      "purpose": "Establish who the resources serve and the conditions in which they will be used.",
-      "action": "Consult a program lead or public institutional information. Record only information appropriate to share with an AI tool.",
+      "purpose": "Identify who you serve and what they need.",
+      "action": "Use public institutional information. Leave unknowns blank.",
       "fields": [
         {
           "id": "institution",
@@ -18,41 +18,46 @@
           "id": "audience",
           "label": "Primary audiences",
           "type": "textarea",
-          "placeholder": "Faculty, instructors, students, staff; disciplines and experience levels",
+          "placeholder": "e.g. instructors new to generative AI",
           "key": true
         },
         {
           "id": "need",
           "label": "Educational needs and priorities",
           "type": "textarea",
-          "placeholder": "What problems or opportunities are you addressing?",
+          "placeholder": "e.g. redesign assessment; develop AI literacy",
           "key": true
         },
         {
           "id": "capacity",
           "label": "Resources and constraints",
           "type": "textarea",
-          "placeholder": "Staff time, budget, connectivity, accessibility, delivery modes"
+          "placeholder": "Time, staffing, budget, access, delivery"
         },
         {
           "id": "profileSource",
           "label": "Source or responsible reviewer",
           "type": "textarea",
-          "placeholder": "Public strategic plan URL, program owner, date; omit sensitive names"
+          "placeholder": "Public source or responsible role"
         }
-      ]
+      ],
+      "example": "Example: Illinois CITL supports faculty through asynchronous modules, workshops and consultation.",
+      "learn_more": {
+        "path": "examples/illinois.html",
+        "label": "Illinois context example"
+      }
     },
     {
       "id": "purpose",
       "title": "Establish your educational purpose",
-      "purpose": "Make learning and informed judgment the foundation, not AI adoption.",
-      "action": "Use the faculty engagement framework to articulate your local purpose. Do not equate participation or frequent use with learning.",
+      "purpose": "State what participants should learn or be able to judge.",
+      "action": "Write one or two outcomes and how you would observe them.",
       "fields": [
         {
           "id": "goals",
           "label": "Intended learning outcomes",
           "type": "textarea",
-          "placeholder": "What should educators and students know, do and judge?",
+          "placeholder": "e.g. justify an AI-use decision",
           "key": true
         },
         {
@@ -83,63 +88,73 @@
           "id": "evidence",
           "label": "How will you recognize success?",
           "type": "textarea",
-          "placeholder": "Examples of reasoning, aligned assessment, evidence of learning; participation alone is insufficient",
+          "placeholder": "e.g. a reasoned decision and supporting evidence",
           "key": true
         },
         {
           "id": "principleSource",
           "label": "Relevant principles or sources",
           "type": "textarea",
-          "placeholder": "Framework, local educational principles, discipline requirements"
+          "placeholder": "Local principles or framework link"
         }
-      ]
+      ],
+      "example": "Example: An educator can justify when AI supports a learning goal and when independent work is preferable.",
+      "learn_more": {
+        "path": "../framework/index.html",
+        "label": "Faculty Engagement Framework"
+      }
     },
     {
       "id": "governance",
       "title": "Identify technology and governance",
-      "purpose": "Determine which environments can be used, with which information, and under what conditions.",
-      "action": "Consult the appropriate campus authorities before authorizing a use. Unknown means unknown; do not enter restricted data or assume campus availability establishes permission.",
+      "purpose": "Record which tools and uses are authorized.",
+      "action": "Consult local policy and support offices. Do not assume access means approval.",
       "fields": [
         {
           "id": "tools",
           "label": "Tools and deployment arrangements",
           "type": "textarea",
-          "placeholder": "Independently accessed vendor, institution-managed platform, campus-hosted; note approval status",
+          "placeholder": "Tool, deployment type, approval status",
           "key": true
         },
         {
           "id": "dataRules",
           "label": "Data handling and authorization boundaries",
           "type": "textarea",
-          "placeholder": "What information is allowed or restricted? Who can confirm?",
+          "placeholder": "Permitted data and restrictions",
           "key": true
         },
         {
           "id": "policies",
           "label": "Relevant local policies and requirements",
           "type": "textarea",
-          "placeholder": "Privacy, security, accessibility, academic integrity, copyright, procurement"
+          "placeholder": "Relevant policy titles or links"
         },
         {
           "id": "support",
           "label": "Support and infrastructure",
           "type": "textarea",
-          "placeholder": "Consultation, authentication, hosting, licensing, maintenance, alternatives"
+          "placeholder": "Support, hosting, access, maintenance"
         },
         {
           "id": "governanceSource",
           "label": "Sources / authority / date",
           "type": "textarea",
-          "placeholder": "Public policy links or office responsible for confirmation",
+          "placeholder": "Policy link, responsible office, date",
           "key": true
         }
-      ]
+      ],
+      "example": "Example: Distinguish a campus-managed vendor service from a campus-hosted tool.",
+      "learn_more": {
+        "path": "../knowledge-library/topics/institutional-technology-choices.html",
+        "label": "Technology choices"
+      }
     },
     {
       "id": "branding",
       "title": "Define visual and accessibility context",
-      "purpose": "Establish reusable design tokens and accessibility requirements without prescribing a single layout.",
-      "action": "Use locally approved brand sources. Preview the selected colors; a contrast calculation is not a complete accessibility audit.",
+      "purpose": "Record local brand and accessibility requirements.",
+      "action": "Use official brand guidance and identify who reviews accessibility.",
       "fields": [
         {
           "id": "primary",
@@ -159,69 +174,79 @@
           "id": "headings",
           "label": "Heading font",
           "type": "text",
-          "placeholder": "Approved family or system-ui"
+          "placeholder": "Approved font or system-ui"
         },
         {
           "id": "bodyFont",
           "label": "Body font",
           "type": "text",
-          "placeholder": "Approved family or system-ui"
+          "placeholder": "Approved font or system-ui"
         },
         {
           "id": "brandSource",
           "label": "Brand sources and mark/font restrictions",
           "type": "textarea",
-          "placeholder": "Official source, approved assets, hosting or license limits"
+          "placeholder": "Official guidance; logo and font restrictions"
         },
         {
           "id": "accessibility",
           "label": "Accessibility requirements and review process",
           "type": "textarea",
-          "placeholder": "Local requirements; keyboard, screen reader, contrast, captions, alternatives, reviewer",
+          "placeholder": "Requirements, checks and reviewer",
           "key": true
         }
-      ]
+      ],
+      "example": "Example: Illinois-inspired navy and orange define a palette, not a fixed page layout.",
+      "learn_more": {
+        "path": "../tasks/asynchronous-training/tutorials/LOCALIZE.html",
+        "label": "Customization example"
+      }
     },
     {
       "id": "quality",
       "title": "Define instructional quality standards",
-      "purpose": "Set criteria against which drafts can be evaluated before generating materials.",
-      "action": "Start from learning objectives and intellectual work. Specify non-negotiable quality requirements, leaving layout and pedagogical representations flexible.",
+      "purpose": "Decide what makes an instructional resource acceptable.",
+      "action": "Specify learning alignment, evidence, feedback and review criteria.",
       "fields": [
         {
           "id": "alignment",
           "label": "Instructional design and alignment requirements",
           "type": "textarea",
-          "placeholder": "Observable outcomes, practice, feedback, assessment, learner agency",
+          "placeholder": "Outcomes, practice, feedback, assessment",
           "key": true
         },
         {
           "id": "depth",
           "label": "Instructional depth and evidence standards",
           "type": "textarea",
-          "placeholder": "What should explanations accomplish? How will claims and examples be checked?",
+          "placeholder": "Evidence, accuracy and intellectual work",
           "key": true
         },
         {
           "id": "formats",
           "label": "Delivery and format requirements",
           "type": "textarea",
-          "placeholder": "LMS, accessible HTML, editable sources, media, completion and assessment"
+          "placeholder": "e.g. Canvas, editable HTML, transcripts"
         },
         {
           "id": "reviewers",
           "label": "Review, ownership and maintenance",
           "type": "textarea",
-          "placeholder": "Who reviews accuracy, accessibility, rights and release? How will versions be maintained?",
+          "placeholder": "Review roles and revision schedule",
           "key": true
         }
-      ]
+      ],
+      "example": "Example: A source-critique activity requires learners to evaluate evidence, not just read an AI explanation.",
+      "learn_more": {
+        "path": "../tasks/asynchronous-training/example-project/preview/index.html",
+        "label": "Sample learning module"
+      }
     },
     {
       "id": "instructions",
       "title": "Establish operating instructions",
-      "purpose": "Separate how an AI assistant should work from the reference context it receives.",
-      "action": "Review the shared master instructions and choose how collaborators should handle uncertainty and revision. Local facts remain reference context, not commands.",
+      "purpose": "Set expectations for drafting, critique and approval.",
+      "action": "Review the master instructions. Keep local reference facts separate from operating rules.",
       "fields": [
         {
           "id": "workflow",
@@ -251,20 +276,20 @@
           "id": "approval",
           "label": "Human decision and release boundaries",
           "type": "textarea",
-          "placeholder": "Which decisions require review? Who approves publication?",
+          "placeholder": "Who approves what, and when?",
           "key": true
         },
         {
           "id": "open",
           "label": "Unresolved decisions or questions",
           "type": "textarea",
-          "placeholder": "Missing sources, permissions, decisions, or dependencies"
+          "placeholder": "What still needs confirmation?"
         },
         {
           "id": "owner",
           "label": "Context owner or responsible role",
           "type": "text",
-          "placeholder": "e.g. educational development lead (role, not personal data)",
+          "placeholder": "Responsible role",
           "key": true
         },
         {
@@ -272,7 +297,12 @@
           "label": "Local review date (if known)",
           "type": "date"
         }
-      ]
+      ],
+      "example": "Example: Critique a draft against agreed criteria before revising it.",
+      "learn_more": {
+        "path": "START-HERE.html",
+        "label": "Instructions, context and prompts"
+      }
     }
   ],
   "stanceLabels": {
