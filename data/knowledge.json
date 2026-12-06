@@ -182,6 +182,34 @@
       "rights": "Working draft; original source artifacts not redistributed"
     },
     {
+      "id": "standalone-html-claude",
+      "title": "Creating standalone HTML resources with Claude",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/standalone-html-claude.html"
+      },
+      "summary": "Turn reviewed instructional content into a portable, interactive HTML page through iterative AI-assisted development.",
+      "tags": [
+        "Claude",
+        "artifacts",
+        "HTML",
+        "JavaScript",
+        "interactive learning",
+        "Eight Lenses",
+        "Summer AI Studio"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Original Illinois Eight Lenses HTML source; certificate development account; Claude file and artifact documentation checked December 6, 2026. Original generation tool unconfirmed.",
+      "reviewed_on": null,
+      "rights": "Working draft; original resource linked, not redistributed"
+    },
+    {
       "id": "judgment",
       "title": "Informed educational judgment",
       "category": "judgment",

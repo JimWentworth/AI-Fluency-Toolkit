@@ -214,6 +214,12 @@
       "type": "Knowledge topic"
     },
     {
+      "path": "knowledge-library/topics/standalone-html-claude.html",
+      "title": "Creating standalone HTML resources with Claude",
+      "purpose": "Guide developers through creating, refining and testing portable HTML activities with Claude, using the original Eight Lenses as an example.",
+      "type": "Knowledge topic"
+    },
+    {
       "path": "planning/progress/2026-12-06.html",
       "title": "December 6, 2026 progress report",
       "purpose": "Record the day's development decisions, completed changes and remaining work.",

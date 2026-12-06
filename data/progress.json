@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "9 knowledge topics, including five concise pages on RAG, AI projects, NotebookLM, HeyGen and DesignPLUS; 15 supporting internal resources preserved. External-link-only entries removed. Browser and contributor review pending."
+      "note": "10 knowledge topics, including six concise pages on RAG, AI projects, NotebookLM, HeyGen, DesignPLUS and standalone HTML development with Claude; 15 supporting internal resources preserved. Browser and contributor review pending."
     },
     {
       "id": "prompts",

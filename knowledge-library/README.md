@@ -12,6 +12,7 @@ The library introduces key AI concepts and practical educational development wor
 - [Creating media resources with NotebookLM](topics/notebooklm-media.html)
 - [Scripted video production with HeyGen](topics/heygen-video.html)
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
+- [Creating standalone HTML resources with Claude](topics/standalone-html-claude.html)
 - [Informed educational judgment](topics/educational-judgment.md)
 - [Instructions, reference context and task prompts](topics/instructions-context-prompts.md)
 - [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)
