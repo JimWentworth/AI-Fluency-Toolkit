@@ -36,6 +36,33 @@ Throughout spring 2027, connect the toolkit to campus faculty development, stude
 
 Each practical task will connect an Illinois example, an account of its development and use, downloadable editable source material, and instructions for developing a local version. Portable prompts support human-led development in a preferred AI environment or manual workflow. Review the educational purpose, local context and evidence; approve plans before production; critique drafts and test actual materials before release. Clearly distinguish documented practice from reconstructed or newly authored demonstrations. Adopt / Adapt / Create describe reuse choices within this common workflow. Prioritize authentic examples and documented decisions over additional generic explanatory content.
 
+## Development-led integration (design decision: December 6, 2026)
+
+**Building institutional capacity to support faculty in critically examining, exploring and making informed decisions about AI in teaching and learning.**
+
+The toolkit strengthens the educational development capacity that enables faculty engagement. The AAC&U seminar retains its original emphasis on pedagogical inquiry, the Summer AI Studio engagement model, the Eight Lenses Activity and Course Design Sprint, and a transferable Facilitator's Workshop Kit. The wider toolkit supports institutions in developing, adapting and sustaining these and other engagement opportunities; it is not a substitute for the seminar's pedagogical focus or for evaluation of outcomes.
+
+Maintain the current public architecture. Move from expanding the libraries in isolation to integrating resources into real development processes. The development pathways guide users through meaningful tasks; the Knowledge Library explains relevant concepts, tools and practices when needed; the Prompt Library supplies actionable examples drawn from documented Illinois work. Both libraries remain independently searchable.
+
+### Editorial principles
+
+- **Knowledge on demand:** Introduce relevant knowledge at the point in a development process where it helps a user make a decision or complete a step.
+- **Authentic prompts:** Recover prompts and prompting practices from actual development work. Adapt them for reuse when necessary; identify adaptations and do not present reconstructed prompts as verbatim historical examples.
+- **Purposeful connections:** Embed links within the instructional steps or explanations that establish their purpose. Avoid contextless link collections and unnecessary duplication.
+- **Single maintained source:** Reuse existing knowledge pages, prompt entries, examples and editable sources through stable links. One artifact may serve more than one instructional or development purpose.
+- **Illinois Experience:** Use optional, collapsed narratives where the rationale, lessons, revisions or provenance add value. Keep practical instructions lean. Preserve fuller case studies and source records.
+- **Educational purpose and review:** Each new resource should have a clear development use, practical guidance, grounded provenance, and appropriate human review, accessibility, accuracy and permissions checks. Distinguish demonstrated practice, proposed adaptation and unverified effectiveness.
+
+### Next integration pass
+
+1. Start with asynchronous training, the most extensively documented development experience.
+2. Review the existing development steps individually, connecting relevant knowledge and prompts at the point of use.
+3. Identify genuine gaps encountered during those tasks; recover suitable Illinois examples before adding library entries. Do not expand the library simply to fill a taxonomy.
+4. Apply the same approach to faculty workshops and institutes, retaining their distinct purposes and examples.
+5. Test whether another educational developer can complete or adapt the task, including access, usability, accuracy and output review. Record what remains unverified.
+
+Prioritize integration and usability over resource counts. Preserve the conference-specific facilitation package and evaluation work as separate release priorities. No public-facing redesign is required by this decision.
+
 ## Preserve the Illinois development story
 
 Treat the [certificate development case study](../tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html) and [canonical-document crosswalk](../tasks/asynchronous-training/CANONICAL-DOCUMENT-CROSSWALK.html) as maintained narrative and evidence resources. Preserve their editable source files, stable page URLs, historical context, lessons learned and evidence registers as the public toolkit is simplified. Use these and other documented development records to inform concise, optional Illinois Experience sections on relevant pages; link to a fuller account when useful. Do not replace or discard the underlying accounts merely because the main pages become shorter. The certificate is the primary case, with workshops and the Summer AI Studio as complementary experiences. Distinguish documented practice from adapted examples and unverified recollections; review permissions before adding original materials.

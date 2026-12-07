@@ -6,6 +6,14 @@ Working draft · December 6, 2026
 
 The library introduces key AI concepts and practical educational development workflows, drawing first on the Illinois AI Fluency Certificate. Each new topic is a concise, self-contained HTML page. Optional, collapsed Illinois Experience sections explain the purpose and lessons behind a practice and link to the maintained case study or crosswalk. Tool-specific guidance describes transferable workflows, not current feature guarantees.
 
+## Editorial and integration standard
+
+The library is a practical reference for educational developers building and sustaining faculty engagement programs. Development processes drive its growth: introduce concepts, tools and practices where a developer encounters a need for them. The library remains independently searchable, but its entries should also be linked from relevant development steps as those pages are reviewed.
+
+Add a topic when it fills a genuine need and is grounded in documented Illinois work or expertise. State the educational or development purpose, provide concise practical guidance, and make human review and limitations explicit. Link to a maintained example or source where relevant. Distinguish actual practice from recommended adaptations and unverified claims. Use Illinois Experience selectively to explain why a practice emerged, what was learned, or how it changed; preserve the fuller account. Avoid duplicating existing resources and contextless links. Do not add generic tool tutorials simply to complete the taxonomy.
+
+See the [development-led integration decision](../planning/ROADMAP.md#development-led-integration-design-decision-december-6-2026).
+
 ## Knowledge topics
 - [Retrieval-Augmented Generation (RAG)](topics/rag.html)
 - [AI projects and canonical documents](topics/ai-projects.html)

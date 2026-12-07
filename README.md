@@ -19,4 +19,6 @@ Our goal is an AI-fluent campus community in which educators and students critic
 
 Organize resources around tasks, with **Adopt / Adapt / Create** options. Teach **Learn / Explore / Create / Evaluate**. Maintain institutional instructions separately from reference context and task prompts. Keep one editable source for each resource; generate exports and indexes from these sources where practical.
 
+Build institutional capacity to support faculty in critically examining, exploring and making informed decisions about AI in teaching and learning. Follow the [development-led integration decision](planning/ROADMAP.md#development-led-integration-design-decision-december-6-2026): let development tasks drive the growth of the Knowledge and Prompt libraries; link authentic examples and practical guidance at the point of need, preserve source history, and add optional Illinois Experience narratives where they provide useful context. Maintain the existing public architecture and review development pathways incrementally.
+
 This repository is a public working draft, not an approved institutional commitment. Folder README files are scaffolding, not completed resource packages. Do not publish restricted data, unapproved faculty work, or unverified claims. Licensing and publication permissions must be resolved before distributing materials for reuse.
