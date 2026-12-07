@@ -22,3 +22,32 @@
 .illinois-experience-body p{margin:0 0 .65rem}
 .illinois-experience-body p:last-child{margin-bottom:0}
 .illinois-experience-source,.illinois-experience-provenance{font-size:.86rem}
+
+
+/* Prompt library: expanded prompt reader; collapsed browsing and category filters remain unchanged. */
+.prompt-item>.prompt-open-category,.prompt-item .prompt-open-category{display:none}
+.prompt-heading{display:inline}
+.prompt-item[open]{padding:0;border-color:#aebdcd}
+.prompt-item[open]>summary{padding:16px 20px;background:var(--navy);color:#fff;border-radius:5px 5px 0 0;list-style-position:outside;margin-left:0;display:flex;align-items:flex-start;gap:12px}
+.prompt-item[open]>summary::-webkit-details-marker{display:none}
+.prompt-item[open]>summary::before{content:"";border-right:2px solid currentColor;border-bottom:2px solid currentColor;width:8px;height:8px;transform:rotate(45deg);flex:0 0 8px;margin-top:10px}
+.prompt-item[open] .prompt-heading{display:flex;flex-direction:column;gap:3px;min-width:0}
+.prompt-item[open] .prompt-open-category{display:block;color:#e1e9f3;font-size:.73rem;font-weight:700;text-transform:uppercase;letter-spacing:.055em}
+.prompt-item[open] .prompt-title{margin:0;font-size:1.22rem;line-height:1.35;overflow-wrap:anywhere}
+.prompt-item[open]>.prompt-content{margin:0;padding:20px;display:grid;gap:18px}
+.prompt-guidance{display:grid;grid-template-columns:26px minmax(0,1fr);gap:13px;align-items:start}
+.prompt-guidance-icon{display:block;color:var(--navy);padding-top:2px}
+.prompt-guidance-icon svg{width:24px;height:24px;display:block}
+.prompt-guidance-body h3,.prompt-toolbar h3{color:var(--navy);font-size:1rem;margin:0 0 4px;line-height:1.4}
+.prompt-guidance-body p{margin:0;max-width:80ch;font-size:.95rem;overflow-wrap:anywhere}
+.prompt-panel{background:var(--wash);border:1px solid var(--line);border-radius:6px;padding:16px 18px;min-width:0}
+.prompt-toolbar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.prompt-toolbar h3{margin:0;font-size:1.05rem}
+.prompt-copy{display:inline-flex;gap:7px;align-items:center;font-size:.85rem;padding:.4rem .75rem;line-height:1.4}
+.prompt-copy svg{width:16px;height:16px}
+.prompt-panel .prompt-text{font:inherit;font-size:.96rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 0;margin:0;max-width:84ch}
+.prompt-copy-status{display:block;margin-top:8px}
+.prompt-copy-status:empty{margin:0}
+.prompt-item[open]>.prompt-content>.illinois-experience{margin:0;background:white;padding:.65rem 1rem}
+@media(max-width:550px){.prompt-item[open]>summary{padding:14px}.prompt-item[open] .prompt-title{font-size:1.1rem}.prompt-item[open]>.prompt-content{padding:14px;gap:16px}.prompt-panel{padding:12px}.prompt-guidance{grid-template-columns:22px minmax(0,1fr);gap:10px}.prompt-guidance-icon svg{width:20px;height:20px}.prompt-copy{font-size:.82rem}}
+@media print{.prompt-item[open]>summary{background:white;color:var(--navy);border-bottom:1px solid var(--line)}.prompt-item[open] .prompt-open-category{color:var(--muted)}.prompt-copy,.prompt-copy-status{display:none}}

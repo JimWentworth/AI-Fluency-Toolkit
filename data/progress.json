@@ -50,7 +50,7 @@
       "title": "Prompt library",
       "status": "draft",
       "path": "prompt-library/index.html",
-      "note": "Six curated prompts grounded in the certificate development account, with optional Illinois Experience notes. Browser and contributor review pending."
+      "note": "Six curated prompts grounded in the certificate development account. Expanded prompt reader redesigned with navy title, separate Provide, copyable Prompt, Expected output and Review sections, and optional Illinois Experience. Search and category filters unchanged; browser and contributor review pending."
     },
     {
       "id": "async",
