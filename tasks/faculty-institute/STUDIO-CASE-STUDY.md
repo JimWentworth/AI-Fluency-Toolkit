@@ -17,6 +17,14 @@ The program emphasized one authentic teaching challenge and a usable course comp
 
 The Faculty Fellows orientation identified four live Studio-day themes: exploration, ideation, prototyping and sharing. These are not the same as the five overall program phases. The exact daily agenda and sequencing should be checked against the original schedule before historical reproduction.
 
+## From initial planning to the delivered model
+
+The April 22, 2026 Google Doc titled *Summer AI Studio* describes a planned five-week program for 40–60 faculty, with foundational learning, Communities of Practice, disciplinary modeling, course mapping, prototyping, peer review, testing and finalization. It groups the work into three phases (Explore, Design and Implement), with a tentative weekly schedule that varies from its high-level phase descriptions. The planned output was one or two AI-enabled course components; the tentative schedule envisaged a project prospectus, implementation draft, functional prototype, testing and teaching package. These are proposed arrangements, not evidence of actual enrollment, schedule or completion. The final approved proposal version has not been independently identified.
+
+The April 22 *Summer AI Studio: Roles, Responsibilities, and Goals* document specifies program oversight and delivery, project management, Faculty AI Fellows, educational technology specialists, Graduate Affiliates and participating faculty. The June 1 *Summer AI Studio Graduate Affiliate Roles* document describes project partners, prototype testers, documentation partners, teaching resource curators, graduate student panel participants and hybrid participation liaisons. It explicitly preserves faculty instructional decision-making and limits affiliates' authority on evaluation, policy, compliance and technical support.
+
+The June 18 *Summer AI Studio — Support Alignment* snapshot lists 35 projects, 14 affiliates and eight fellows; the later retrospective reports 34 completed projects, 16 affiliates and seven fellows. These records describe different stages and potentially different counting conventions. Do not treat the alignment snapshot as a final roster or reconcile the figures without original rosters. The landing page uses only the later documented completed-project count and duration.
+
 ## Project examples and lessons
 
 The retrospective identifies assessment, critique, AI-supported creation and instructor-generated resources as project themes. Assessment appeared in roughly 60% of working classifications. Categories can overlap; do not treat them as mutually exclusive counts or evidence of effectiveness.
@@ -31,6 +39,10 @@ The completed project count describes production, not verified implementation or
 
 ## Source register
 
+- *Summer AI Studio*, April 22, 2026: early planning document, program structure, draft schedule and roles; directly reviewed, approval status unverified.
+- *Summer AI Studio: Roles, Responsibilities, and Goals*, April 22, 2026: proposed support roles; directly reviewed.
+- *Summer AI Studio Graduate Affiliate Roles*, June 1, 2026: role options and boundaries; directly reviewed.
+- *Summer AI Studio — Support Alignment*, June 18, 2026: planning snapshot, not final roster; directly reviewed.
 - CITL AI Initiatives Retrospective, updated December 2026, sections on Studio and evidence: working institutional retrospective; counts and scope.
 - Summer AI Studio Faculty Fellows Orientation: contemporary preparation slides; mentoring and four live-day themes.
 - summer-ai-studio-integration-plan-assignment.html: original formative assignment; planning and evaluation criteria.

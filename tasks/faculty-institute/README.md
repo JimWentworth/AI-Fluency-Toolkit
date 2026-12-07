@@ -1,8 +1,12 @@
 # Create a Faculty AI Institute
 
-Version 0.2 · December 6, 2026 · Working draft
+Version 0.3 · December 6, 2026 · Working draft
 
 Learn from the 2026 Summer AI Studio, then adapt the program to your own institutional context.
+
+## Visual institute pathway
+
+The [institute landing page](index.html) distinguishes program design and support structure from the five-phase participant development model. It draws on the April 22 Summer AI Studio planning and roles documents, the June 1 Graduate Affiliate Roles document and the existing Studio case study. The three early planning phases and later five-phase model are distinguished; phase outputs remain proposed adaptations. The original approved proposal has not been independently identified.
 
 - [Illinois case study and program structure](STUDIO-CASE-STUDY.md)
 - [Five-phase development process](PHASES.md)
