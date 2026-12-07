@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "19 knowledge topics, including text-directed image editing using JSON context files; 16 supporting internal resources preserved. Browser and contributor review pending."
+      "note": "20 knowledge topics, including structured project knowledge reuse for presentations and other resources; 16 supporting internal resources preserved. Browser and contributor review pending."
     },
     {
       "id": "prompts",

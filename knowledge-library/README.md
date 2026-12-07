@@ -17,6 +17,7 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 ## Knowledge topics
 - [Retrieval-Augmented Generation (RAG)](topics/rag.html)
 - [AI projects and canonical documents](topics/ai-projects.html)
+- [Developing New Resources from Existing Project Knowledge](topics/project-knowledge-reuse.html)
 - [Organizing educational development with ChatGPT Projects](topics/chatgpt-projects.html)
 - [Creating media resources with NotebookLM](topics/notebooklm-media.html)
 - [Scripted video production with HeyGen](topics/heygen-video.html)

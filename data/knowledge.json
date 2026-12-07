@@ -905,6 +905,34 @@
       "source": "Original Studio artifacts and AAC&U proposal; adaptation",
       "reviewed_on": null,
       "rights": "Draft; original materials linked, not redistributed"
+    },
+    {
+      "id": "project-knowledge-reuse",
+      "title": "Developing New Resources from Existing Project Knowledge",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/project-knowledge-reuse.html"
+      },
+      "summary": "Retrieve and recontextualize documented project knowledge to develop presentations, workshops, reports and toolkits without starting from scratch.",
+      "tags": [
+        "project knowledge",
+        "canonical documents",
+        "retrieval",
+        "reuse",
+        "presentation development",
+        "source fidelity",
+        "knowledge extraction"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Illinois certificate canonical-document crosswalk, Summer AI Studio case study, workshop design guide and December 6 toolkit development discussion; adapted workflow and illustrative prompt",
+      "reviewed_on": null,
+      "rights": "Working draft; original materials not redistributed"
     }
   ]
 }

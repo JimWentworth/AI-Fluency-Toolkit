@@ -782,6 +782,12 @@
       "title": "Web architecture and maintenance",
       "purpose": "Document navigation, source rendering, catalog maintenance and site standards.",
       "type": "Development page"
+    },
+    {
+      "path": "knowledge-library/topics/project-knowledge-reuse.html",
+      "title": "Developing New Resources from Existing Project Knowledge",
+      "purpose": "Explain how structured project knowledge can be retrieved and adapted into presentations, workshops, reports and toolkits.",
+      "type": "Reference document"
     }
   ]
 }
