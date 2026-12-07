@@ -1,8 +1,12 @@
 # Develop Online, Asynchronous AI Fluency Training
 
-Version 0.4 · December 6, 2026 · Working package
+Version 0.5 · December 6, 2026 · Working package
 
 **Purpose:** Help institutions develop their own judgment-centered AI fluency curriculum, learn from the Illinois experience, and adopt or adapt cleared learning materials.
+
+## Visual development pathway
+
+The [asynchronous training landing page](index.html) introduces seven connected stages: plan the learning experience; establish the development environment; develop instructional content; create the visual identity (banners and thumbnails); produce learning materials; develop evidence of learning; review and implement. The pathway is an adapted overview grounded in the certificate development case study and later visual-production work, not a reconstruction of a fixed historical sequence. Each stage points to existing examples or guidance; dedicated stage-level instruction and a gallery of verified original visual assets will be developed incrementally. Existing guides, downloads and source narratives are preserved. Live browser and accessibility testing remain pending.
 
 ## Learn and explore
 - [Development case study: Illinois Generative AI Fluency Modules](DEVELOPMENT-CASE-STUDY.md) — the evolution of the program, canonical context, AI-assisted production, media, pilot feedback and refinements.
