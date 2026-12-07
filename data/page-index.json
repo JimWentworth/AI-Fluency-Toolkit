@@ -830,6 +830,12 @@
       "title": "Connecting GitHub and ChatGPT for Iterative Editing",
       "purpose": "Connect authorized GitHub repositories, request scoped changes, review diffs and use a supported write-enabled environment or manual editing workflow.",
       "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/gemini-notebook-video-transcripts.html",
+      "title": "Generating Video Transcripts and Overviews with Gemini Notebook",
+      "purpose": "Explain direct media upload, automatic speech transcription and source summaries, and review for educational reuse.",
+      "type": "Reference document"
     }
   ]
 }

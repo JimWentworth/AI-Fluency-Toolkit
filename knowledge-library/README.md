@@ -21,6 +21,7 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 - [Creating a Project Dashboard for Tracking and Reporting](topics/project-dashboards.html)
 - [Organizing educational development with ChatGPT Projects](topics/chatgpt-projects.html)
 - [Creating media resources with NotebookLM](topics/notebooklm-media.html)
+- [Generating Video Transcripts and Overviews with Gemini Notebook](topics/gemini-notebook-video-transcripts.html)
 - [Scripted video production with HeyGen](topics/heygen-video.html)
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
 - [Creating standalone HTML resources with Claude](topics/standalone-html-claude.html)

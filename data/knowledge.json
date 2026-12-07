@@ -1136,6 +1136,36 @@
       "source": "OpenAI Connecting GitHub to ChatGPT and connection/permissions guidance reviewed December 7, 2026; GitHub Hello World and publishing source documentation; actual toolkit iterative repository editing workflow.",
       "reviewed_on": null,
       "rights": "Working draft; linked original public examples, not redistributed"
+    },
+    {
+      "id": "gemini-notebook-video-transcripts",
+      "title": "Generating Video Transcripts and Overviews with Gemini Notebook",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/gemini-notebook-video-transcripts.html"
+      },
+      "summary": "Upload a supported video such as MP4 to Gemini Notebook to recover a speech transcript and automatic source overview, then review and reuse the text.",
+      "tags": [
+        "Gemini Notebook",
+        "NotebookLM",
+        "video",
+        "MP4",
+        "transcription",
+        "source guide",
+        "summary",
+        "accessibility",
+        "project knowledge"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "User-described direct video upload workflow, December 7, 2026; Google Gemini Notebook Help source import and summary documentation reviewed December 7, 2026. Illustrative example, not an inspected historical transcript.",
+      "reviewed_on": null,
+      "rights": "Working draft; illustrative example, no original recordings or transcripts redistributed"
     }
   ]
 }
