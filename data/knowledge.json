@@ -363,6 +363,33 @@
       "rights": "Working draft; original examples linked, not redistributed"
     },
     {
+      "id": "editing-images-with-json",
+      "title": "Editing images using a JSON context file",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/editing-images-with-json.html"
+      },
+      "summary": "Edit an image by revising its structured textual description, then use the original image and revised context to guide regeneration.",
+      "tags": [
+        "JSON",
+        "image editing",
+        "image context",
+        "text-directed editing",
+        "multimodal",
+        "visual reference"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "CITL Quick Tips: Image to JSON Context File and Edit Images with Google Pics; adapted combined workflow, original end-to-end example pending",
+      "reviewed_on": null,
+      "rights": "Working draft; source examples linked, not redistributed"
+    },
+    {
       "id": "image-reference-generation",
       "title": "Generating images from visual references",
       "category": "content",

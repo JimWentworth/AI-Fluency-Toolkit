@@ -19,6 +19,7 @@ The library introduces key AI concepts and practical educational development wor
 - [Reviewing Canvas course content outside the LMS](topics/canvas-content-review.html)
 - [Iterative collaboration with AI](topics/iterative-collaboration.html)
 - [Using JSON to communicate context](topics/json-context.html)
+- [Editing images using a JSON context file](topics/editing-images-with-json.html)
 - [Generating images from visual references](topics/image-reference-generation.html)
 - [Generating and reviewing alternative text](topics/alt-text.html)
 - [Informed educational judgment](topics/educational-judgment.md)

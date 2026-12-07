@@ -256,6 +256,12 @@
       "type": "Knowledge topic"
     },
     {
+      "path": "knowledge-library/topics/editing-images-with-json.html",
+      "title": "Editing images using a JSON context file",
+      "purpose": "Explain text-directed image editing using original visual references and revised JSON context files.",
+      "type": "Knowledge topic"
+    },
+    {
       "path": "knowledge-library/topics/image-reference-generation.html",
       "title": "Generating images from visual references",
       "purpose": "Teach reference-driven image generation grounded in Illinois module-cover development.",

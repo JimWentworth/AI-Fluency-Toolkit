@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "18 knowledge topics; new guides on organizing ChatGPT Projects, iterative collaboration, JSON context, reference-image generation and alternative text. 16 supporting internal resources preserved. Browser and contributor review pending."
+      "note": "19 knowledge topics, including text-directed image editing using JSON context files; 16 supporting internal resources preserved. Browser and contributor review pending."
     },
     {
       "id": "prompts",
