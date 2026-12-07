@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "22 knowledge topics, including structured project dashboards, tracking and reporting and question bank generation/QTI import; 16 supporting internal resources preserved. Canvas import, browser and contributor review pending."
+      "note": "27 knowledge topics, including H5P and H5P-style activities and four beginner infrastructure guides (GitHub, apps/plugins, Pages and iterative editing); 16 supporting resources preserved. Browser, native H5P/LMS import and contributor review pending."
     },
     {
       "id": "prompts",

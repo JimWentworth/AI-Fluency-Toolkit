@@ -38,6 +38,12 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 - [Protecting the intellectual work of learning](topics/learning-and-intellectual-work.md)
 - [Choosing institutional AI support arrangements](topics/institutional-technology-choices.md)
 
+- [Generating H5P and H5P-Style Interactive Learning Activities](topics/generating-h5p-interactions.html)
+- [Getting Started with GitHub: Accounts, Repositories and Version History](topics/getting-started-github.html)
+- [Using Apps and Plugins in Generative AI Tools](topics/ai-apps-plugins.html)
+- [Using GitHub Pages to Publish Educational Resources](topics/github-pages.html)
+- [Connecting GitHub and ChatGPT for Iterative Editing](topics/chatgpt-github-editing.html)
+
 ## Supporting resources
 - [Platform setup for educational development](../starter-kit/PLATFORM-SETUP.html) — companion to AI projects and canonical documents.
 

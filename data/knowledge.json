@@ -993,6 +993,149 @@
       "source": "Toolkit development dashboard and data/progress.json and assets/progress.js inspected December 7, 2026; CITL work journal structured project/activity/artifact/metric records inspected; proposed transferable workflow and illustrative prompt",
       "reviewed_on": null,
       "rights": "Working draft; linked public examples; no underlying personal or confidential records redistributed"
+    },
+    {
+      "id": "generating-h5p-interactions",
+      "title": "Generating H5P and H5P-Style Interactive Learning Activities",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/generating-h5p-interactions.html"
+      },
+      "summary": "Design and review interactive activities, distinguish native H5P packages from H5P-style HTML, and test the delivery route.",
+      "tags": [
+        "H5P",
+        "interactive learning",
+        "HTML",
+        "branching scenarios",
+        "Canvas",
+        "accessibility"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Original GenAI Fluency Interaction Library index and inspected HTML examples; certificate canonical-document crosswalk; H5P author guide and package specification reviewed December 7, 2026; native packaging proposed, not historically verified.",
+      "reviewed_on": null,
+      "rights": "Working draft; linked original public examples, not redistributed"
+    },
+    {
+      "id": "getting-started-github",
+      "title": "Getting Started with GitHub: Accounts, Repositories and Version History",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/getting-started-github.html"
+      },
+      "summary": "Learn the difference between Git and GitHub, set up an account, create a repository and understand version history.",
+      "tags": [
+        "Git",
+        "GitHub",
+        "repository",
+        "version control",
+        "account",
+        "commit",
+        "branch"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "GitHub account onboarding, repository quickstart and Hello World documentation reviewed December 7, 2026; toolkit repository as Illinois example.",
+      "reviewed_on": null,
+      "rights": "Working draft; linked original public examples, not redistributed"
+    },
+    {
+      "id": "ai-apps-plugins",
+      "title": "Using Apps and Plugins in Generative AI Tools",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/ai-apps-plugins.html"
+      },
+      "summary": "Understand apps, connectors and plugins, connect an approved service, test read and write capabilities and manage permissions.",
+      "tags": [
+        "apps",
+        "plugins",
+        "connectors",
+        "LLM",
+        "permissions",
+        "account authorization",
+        "external tools",
+        "workflow"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "OpenAI connected apps, plugins, account connection and app permissions documentation reviewed December 7, 2026; toolkit GitHub and document retrieval workflows as examples.",
+      "reviewed_on": null,
+      "rights": "Working draft; linked original public examples, not redistributed"
+    },
+    {
+      "id": "github-pages",
+      "title": "Using GitHub Pages to Publish Educational Resources",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/github-pages.html"
+      },
+      "summary": "Understand static website hosting, publish a small project with GitHub Pages and verify deployment and public access.",
+      "tags": [
+        "GitHub Pages",
+        "static website",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "hosting",
+        "deployment",
+        "publication"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "GitHub Pages overview, quickstart and publishing-source documentation reviewed December 7, 2026; AI Fluency Toolkit and original Interaction Library as published examples.",
+      "reviewed_on": null,
+      "rights": "Working draft; linked original public examples, not redistributed"
+    },
+    {
+      "id": "chatgpt-github-editing",
+      "title": "Connecting GitHub and ChatGPT for Iterative Editing",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/chatgpt-github-editing.html"
+      },
+      "summary": "Connect authorized GitHub repositories, request scoped changes, review diffs and use a supported write-enabled environment or manual editing workflow.",
+      "tags": [
+        "GitHub",
+        "ChatGPT",
+        "Codex",
+        "editing",
+        "repository",
+        "commit",
+        "branch",
+        "pull request",
+        "permissions"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "OpenAI Connecting GitHub to ChatGPT and connection/permissions guidance reviewed December 7, 2026; GitHub Hello World and publishing source documentation; actual toolkit iterative repository editing workflow.",
+      "reviewed_on": null,
+      "rights": "Working draft; linked original public examples, not redistributed"
     }
   ]
 }

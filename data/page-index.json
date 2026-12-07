@@ -800,6 +800,36 @@
       "title": "Creating a Project Dashboard for Tracking and Reporting",
       "purpose": "Explain structured project records, dashboard design, progress tracking and evidence-linked contextual reporting.",
       "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/generating-h5p-interactions.html",
+      "title": "Generating H5P and H5P-Style Interactive Learning Activities",
+      "purpose": "Design and review interactive activities, distinguish native H5P packages from H5P-style HTML, and test the delivery route.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/getting-started-github.html",
+      "title": "Getting Started with GitHub: Accounts, Repositories and Version History",
+      "purpose": "Learn the difference between Git and GitHub, set up an account, create a repository and understand version history.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/ai-apps-plugins.html",
+      "title": "Using Apps and Plugins in Generative AI Tools",
+      "purpose": "Understand apps, connectors and plugins, connect an approved service, test read and write capabilities and manage permissions.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/github-pages.html",
+      "title": "Using GitHub Pages to Publish Educational Resources",
+      "purpose": "Understand static website hosting, publish a small project with GitHub Pages and verify deployment and public access.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/chatgpt-github-editing.html",
+      "title": "Connecting GitHub and ChatGPT for Iterative Editing",
+      "purpose": "Connect authorized GitHub repositories, request scoped changes, review diffs and use a supported write-enabled environment or manual editing workflow.",
+      "type": "Reference document"
     }
   ]
 }
