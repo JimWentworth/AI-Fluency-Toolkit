@@ -964,6 +964,35 @@
       "source": "Certificate development case study, existing formative knowledge-check prompt and worked module source; official Canvas QTI import documentation reviewed December 7, 2026; proposed packaging workflow, not historical verified export",
       "reviewed_on": null,
       "rights": "Working draft; illustrative example uses existing fictional module; original secure items not distributed"
+    },
+    {
+      "id": "project-dashboards",
+      "title": "Creating a Project Dashboard for Tracking and Reporting",
+      "category": "context",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/project-dashboards.html"
+      },
+      "summary": "Use maintained project records to create a dashboard for tracking work, linking artifacts, monitoring milestones and generating contextual progress reports.",
+      "tags": [
+        "project management",
+        "dashboard",
+        "progress tracking",
+        "reporting",
+        "JSON",
+        "metrics",
+        "artifact inventory",
+        "source provenance"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Toolkit development dashboard and data/progress.json and assets/progress.js inspected December 7, 2026; CITL work journal structured project/activity/artifact/metric records inspected; proposed transferable workflow and illustrative prompt",
+      "reviewed_on": null,
+      "rights": "Working draft; linked public examples; no underlying personal or confidential records redistributed"
     }
   ]
 }

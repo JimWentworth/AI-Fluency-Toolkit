@@ -794,6 +794,12 @@
       "title": "Generating a Question Bank for Import into the LMS",
       "purpose": "Explain AI-assisted assessment item development, structured question banks, QTI packaging and LMS import verification.",
       "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/project-dashboards.html",
+      "title": "Creating a Project Dashboard for Tracking and Reporting",
+      "purpose": "Explain structured project records, dashboard design, progress tracking and evidence-linked contextual reporting.",
+      "type": "Reference document"
     }
   ]
 }
