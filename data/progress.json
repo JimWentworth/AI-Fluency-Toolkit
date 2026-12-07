@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "target": "2027-01-15",
   "items": [
     {
@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "20 knowledge topics, including structured project knowledge reuse for presentations and other resources; 16 supporting internal resources preserved. Browser and contributor review pending."
+      "note": "21 knowledge topics, including question bank generation and QTI/LMS import guidance; 16 supporting internal resources preserved. Canvas import, browser and contributor review pending."
     },
     {
       "id": "prompts",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "categories": [
     {
       "id": "fundamentals",
@@ -933,6 +933,37 @@
       "source": "Illinois certificate canonical-document crosswalk, Summer AI Studio case study, workshop design guide and December 6 toolkit development discussion; adapted workflow and illustrative prompt",
       "reviewed_on": null,
       "rights": "Working draft; original materials not redistributed"
+    },
+    {
+      "id": "question-bank-lms-import",
+      "title": "Generating a Question Bank for Import into the LMS",
+      "category": "assessment",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/question-bank-lms-import.html"
+      },
+      "summary": "Generate a reviewable question bank, convert approved items to a compatible QTI package and verify scoring, feedback and accessibility after LMS import.",
+      "tags": [
+        "question bank",
+        "assessment",
+        "QTI",
+        "Canvas",
+        "New Quizzes",
+        "item bank",
+        "LMS",
+        "knowledge checks",
+        "import",
+        "feedback"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Certificate development case study, existing formative knowledge-check prompt and worked module source; official Canvas QTI import documentation reviewed December 7, 2026; proposed packaging workflow, not historical verified export",
+      "reviewed_on": null,
+      "rights": "Working draft; illustrative example uses existing fictional module; original secure items not distributed"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [Browse the library](index.html) · [Structured catalog](../data/knowledge.json) · [Taxonomy](TAXONOMY.md) · [Curation queue](CURATION-QUEUE.md)
 
-Working draft · December 6, 2026
+Working draft · December 7, 2026
 
 The library introduces key AI concepts and practical educational development workflows, drawing first on the Illinois AI Fluency Certificate. Each new topic is a concise, self-contained HTML page. Optional, collapsed Illinois Experience sections explain the purpose and lessons behind a practice and link to the maintained case study or crosswalk. Tool-specific guidance describes transferable workflows, not current feature guarantees.
 
@@ -24,6 +24,7 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)
 - [Creating standalone HTML resources with Claude](topics/standalone-html-claude.html)
 - [Using AI to develop a curriculum map](topics/curriculum-mapping.html)
+- [Generating a Question Bank for Import into the LMS](topics/question-bank-lms-import.html)
 - [Using AI as a critical reader](topics/critical-reader.html)
 - [Reviewing Canvas course content outside the LMS](topics/canvas-content-review.html)
 - [Iterative collaboration with AI](topics/iterative-collaboration.html)

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "scope": "All tracked .html files in the repository, including landing pages, reference readers, interactive activities, maintenance pages and legacy redirects.",
   "pages": [
     {
@@ -787,6 +787,12 @@
       "path": "knowledge-library/topics/project-knowledge-reuse.html",
       "title": "Developing New Resources from Existing Project Knowledge",
       "purpose": "Explain how structured project knowledge can be retrieved and adapted into presentations, workshops, reports and toolkits.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/question-bank-lms-import.html",
+      "title": "Generating a Question Bank for Import into the LMS",
+      "purpose": "Explain AI-assisted assessment item development, structured question banks, QTI packaging and LMS import verification.",
       "type": "Reference document"
     }
   ]
