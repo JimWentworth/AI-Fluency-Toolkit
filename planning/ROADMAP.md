@@ -19,11 +19,11 @@ The AAC&U conference introduces the toolkit, rather than concluding the initiati
 
 | Period | Focus |
 | --- | --- |
-| Dec 7–13 | Website architecture and institutional starter kit |
-| Dec 14–20 | Knowledge library and asynchronous training |
-| Dec 21–27 | Faculty workshop package |
-| Dec 28–Jan 3 | Faculty institute package |
-| Jan 4–10 | Integration, testing and presentation |
+| Dec 7–13 | Asynchronous training: planning, project context and source recovery |
+| Dec 14–20 | Asynchronous training: remaining stages, visuals, shared knowledge and prompts |
+| Dec 21–27 | Faculty workshop: original examples and stage-level guidance |
+| Dec 28–Jan 3 | Faculty institute: proposal, support structure and five-phase activities |
+| Jan 4–10 | Integration, validation and Seattle seminar preparation |
 | Jan 11–15 | Quality assurance and MVP release |
 
 ## Public homepage transition (December 6, 2026)
@@ -52,6 +52,12 @@ Maintain the current public architecture. Move from expanding the libraries in i
 - **Single maintained source:** Reuse existing knowledge pages, prompt entries, examples and editable sources through stable links. One artifact may serve more than one instructional or development purpose.
 - **Illinois Experience:** Use optional, collapsed narratives where the rationale, lessons, revisions or provenance add value. Keep practical instructions lean. Preserve fuller case studies and source records.
 - **Educational purpose and review:** Each new resource should have a clear development use, practical guidance, grounded provenance, and appropriate human review, accessibility, accuracy and permissions checks. Distinguish demonstrated practice, proposed adaptation and unverified effectiveness.
+
+### Framework established (December 6, 2026)
+
+The public overview and three visual development pathways are in place, with institutional context and independently searchable, cross-pathway knowledge and prompt resources. The framework is established as a working architecture, not a release-ready or validated product. Stop restructuring by default and develop details at the stage level. Use the [development dashboard](../development.html#next-steps) for current priorities.
+
+Begin with the seven asynchronous stages: recover the original curriculum map and canonical project documents, then proceed through instructional content, visual identity (including banners and thumbnails), learning materials, evidence of learning, and implementation review. Next recover original workshop materials and develop the six workshop stages; then refine the institute program design and documented five-phase Studio journey using planning, delivery and evaluation records. Make relevant library resources available at the point of need, and recover authentic prompts as gaps arise. Keep proposed adaptations and unverified outcomes clearly labeled.
 
 ### Next integration pass
 

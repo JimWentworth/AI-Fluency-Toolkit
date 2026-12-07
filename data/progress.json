@@ -15,14 +15,14 @@
       "title": "Repository architecture",
       "status": "committed",
       "path": "README.md",
-      "note": "Directory scaffold with documented responsibilities."
+      "note": "Working toolkit structure established: public overview, institutional context, three visually coordinated development pathways and shared knowledge and prompt libraries. Preserve the architecture while developing stage-level content."
     },
     {
       "id": "dashboard",
       "title": "Visual progress dashboard",
       "status": "committed",
       "path": "development.html",
-      "note": "Development dashboard preserved separately; toolkit overview is now the public homepage."
+      "note": "Development dashboard now leads with the next integration priorities and stage-level working standard."
     },
     {
       "id": "framework",
@@ -85,7 +85,7 @@
       "title": "AAC&U seminar and demonstration",
       "status": "planned",
       "path": "dissemination/README.md",
-      "note": "Prepare and test conference materials."
+      "note": "Prepare the original 75-minute pedagogical inquiry seminar, AI Lenses Activity, Course Design Sprint, transferable facilitation kit and concise toolkit walkthrough; test before Seattle."
     },
     {
       "id": "evaluation",
@@ -114,35 +114,35 @@
       "label": "Dec 7–13",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "title": "Website architecture and institutional starter kit",
-      "item_id": "starter-kit"
+      "title": "Asynchronous training: planning, project context and source recovery",
+      "item_id": "async"
     },
     {
       "label": "Dec 14–20",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "title": "Knowledge library and asynchronous training",
+      "title": "Asynchronous training: remaining stages, visuals, shared knowledge and prompts",
       "item_id": "async"
     },
     {
       "label": "Dec 21–27",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "title": "Faculty workshop package",
+      "title": "Faculty workshop: original examples and stage-level guidance",
       "item_id": "workshop"
     },
     {
       "label": "Dec 28–Jan 3",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "title": "Faculty institute package",
+      "title": "Faculty institute: proposal, support structure and five-phase activities",
       "item_id": "institute"
     },
     {
       "label": "Jan 4–10",
       "start": "2027-01-04",
       "end": "2027-01-10",
-      "title": "Integration, validation and presentation",
+      "title": "Integration, validation and Seattle seminar preparation",
       "item_id": "canvas"
     },
     {
@@ -163,7 +163,7 @@
   "reports": [
     {
       "date": "2026-12-06",
-      "title": "Toolkit foundations and three priority task packages developed",
+      "title": "Toolkit framework established and detailed development priorities recorded",
       "path": "planning/progress/2026-12-06.md"
     }
   ]
