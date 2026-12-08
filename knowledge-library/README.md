@@ -2,7 +2,7 @@
 
 [Browse the library](index.html) · [Structured catalog](../data/knowledge.json) · [Taxonomy](TAXONOMY.md) · [Curation queue](CURATION-QUEUE.md)
 
-Working draft · December 7, 2026
+Working draft · December 8, 2026
 
 The library introduces key AI concepts and practical educational development workflows, drawing first on the Illinois AI Fluency Certificate. Each new topic is a concise, self-contained HTML page. Optional, collapsed Illinois Experience sections explain the purpose and lessons behind a practice and link to the maintained case study or crosswalk. Tool-specific guidance describes transferable workflows, not current feature guarantees.
 
@@ -21,6 +21,7 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 - [Creating a Project Dashboard for Tracking and Reporting](topics/project-dashboards.html)
 - [Organizing educational development with ChatGPT Projects](topics/chatgpt-projects.html)
 - [Creating media resources with NotebookLM](topics/notebooklm-media.html)
+- [Using Design Specifications to Guide Gemini Notebook Slide Decks](topics/gemini-notebook-slide-design.html)
 - [Generating Video Transcripts and Overviews with Gemini Notebook](topics/gemini-notebook-video-transcripts.html)
 - [Scripted video production with HeyGen](topics/heygen-video.html)
 - [AI-assisted Canvas development with DesignPLUS](topics/canvas-designplus.html)

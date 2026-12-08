@@ -1,0 +1,33 @@
+# Illustrative academic presentation style
+style:
+  tone: clear, thoughtful, professional
+  canvas: widescreen 16:9
+  colors:
+    background: "#FFFFFF"
+    primary_text: "#13294B"
+    accent: "#FF5F05"
+    neutral: "#F4F6F9"
+  typography:
+    family: accessible sans-serif
+    titles: large, bold, left-aligned
+    body: readable at presentation distance
+  composition:
+    - one main idea per slide
+    - generous whitespace and clear hierarchy
+    - vary layouts to fit the content
+    - use orange sparingly for emphasis
+  visuals:
+    - prefer meaningful diagrams and simple icons
+    - avoid decorative graphics that obscure meaning
+    - label charts and diagrams directly
+  layout_patterns:
+    opening: short title with restrained graphic
+    explanation: headline, concise text, visual
+    comparison: two balanced columns
+    process: labeled sequence or flow diagram
+    closing: key takeaway and next action
+  avoid:
+    - dense paragraphs and tiny text
+    - invented numbers, quotations, or citations
+    - identical layouts on every slide
+    - unofficial or generated institutional logos

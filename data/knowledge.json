@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "fundamentals",
@@ -1166,6 +1166,36 @@
       "source": "User-described direct video upload workflow, December 7, 2026; Google Gemini Notebook Help source import and summary documentation reviewed December 7, 2026. Illustrative example, not an inspected historical transcript.",
       "reviewed_on": null,
       "rights": "Working draft; illustrative example, no original recordings or transcripts redistributed"
+    },
+    {
+      "id": "gemini-notebook-slide-design",
+      "title": "Using Design Specifications to Guide Gemini Notebook Slide Decks",
+      "category": "content",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/gemini-notebook-slide-design.html"
+      },
+      "summary": "Use reusable YAML-style design briefs and community examples to guide Gemini Notebook slide generation, review results and export to PowerPoint.",
+      "tags": [
+        "Gemini Notebook",
+        "NotebookLM",
+        "slide deck",
+        "PowerPoint",
+        "YAML",
+        "design specification",
+        "style guide",
+        "branding",
+        "visual identity"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "Google Gemini Notebook slide generation and source import documentation and public YamilAyma/notebooklm-prompt-styles, serenakeyitan/awesome-notebookLM-prompts, Tony-Myers/NotebookLM-slide-deck-theme-builder repositories reviewed December 8, 2026. Proposed workflow and original illustrative design specification; live generation and export not tested.",
+      "reviewed_on": null,
+      "rights": "Working draft; original illustrative style text; community examples linked, not redistributed"
     }
   ]
 }

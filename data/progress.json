@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "target": "2027-01-15",
   "items": [
     {
@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "28 knowledge topics, including Gemini Notebook video transcription and source overviews; 16 supporting resources preserved. Browser, media workflow, native H5P/LMS import and contributor review pending."
+      "note": "29 knowledge topics, including Gemini Notebook slide design specifications and video transcription; 16 supporting resources preserved. Browser, media generation/export, native H5P/LMS import and contributor review pending."
     },
     {
       "id": "prompts",
