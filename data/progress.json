@@ -43,7 +43,7 @@
       "title": "Knowledge library",
       "status": "draft",
       "path": "knowledge-library/README.md",
-      "note": "29 knowledge topics, including Gemini Notebook slide design specifications and video transcription; 16 supporting resources preserved. Browser, media generation/export, native H5P/LMS import and contributor review pending."
+      "note": "31 knowledge topics, including Google Workspace connectors, Canvas API/MCP integrations and Gemini Notebook slide design; 16 supporting resources preserved. Browser, connector setup and authorized Canvas testing, media generation/export, native H5P/LMS import and contributor review pending."
     },
     {
       "id": "prompts",

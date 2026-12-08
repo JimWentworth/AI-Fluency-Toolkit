@@ -842,6 +842,18 @@
       "title": "Using Design Specifications to Guide Gemini Notebook Slide Decks",
       "purpose": "Explain reusable presentation design specifications, community style libraries, slide customization and PowerPoint export review.",
       "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/google-workspace-connectors.html",
+      "title": "Using Google Workspace Connectors in AI Development",
+      "purpose": "Connect authorized Google Workspace resources to AI tools, recover existing project knowledge and create or revise shared development materials.",
+      "type": "Reference document"
+    },
+    {
+      "path": "knowledge-library/topics/canvas-api-mcp.html",
+      "title": "Connecting AI Tools to Canvas: APIs and MCP",
+      "purpose": "Understand how Canvas APIs and MCP servers connect AI tools to course content, and evaluate a safe read-first development workflow.",
+      "type": "Reference document"
     }
   ]
 }

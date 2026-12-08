@@ -43,6 +43,8 @@ See the [development-led integration decision](../planning/ROADMAP.md#developmen
 - [Generating H5P and H5P-Style Interactive Learning Activities](topics/generating-h5p-interactions.html)
 - [Getting Started with GitHub: Accounts, Repositories and Version History](topics/getting-started-github.html)
 - [Using Apps and Plugins in Generative AI Tools](topics/ai-apps-plugins.html)
+- [Using Google Workspace Connectors in AI Development](topics/google-workspace-connectors.html)
+- [Connecting AI Tools to Canvas: APIs and MCP](topics/canvas-api-mcp.html)
 - [Using GitHub Pages to Publish Educational Resources](topics/github-pages.html)
 - [Connecting GitHub and ChatGPT for Iterative Editing](topics/chatgpt-github-editing.html)
 

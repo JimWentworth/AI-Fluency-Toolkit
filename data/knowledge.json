@@ -1196,6 +1196,67 @@
       "source": "Google Gemini Notebook slide generation and source import documentation and public YamilAyma/notebooklm-prompt-styles, serenakeyitan/awesome-notebookLM-prompts, Tony-Myers/NotebookLM-slide-deck-theme-builder repositories reviewed December 8, 2026. Proposed workflow and original illustrative design specification; live generation and export not tested.",
       "reviewed_on": null,
       "rights": "Working draft; original illustrative style text; community examples linked, not redistributed"
+    },
+    {
+      "id": "google-workspace-connectors",
+      "title": "Using Google Workspace Connectors in AI Development",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/google-workspace-connectors.html"
+      },
+      "summary": "Connect authorized Google Workspace resources to AI tools, recover existing project knowledge and create or revise shared development materials.",
+      "tags": [
+        "Google Drive",
+        "Google Workspace",
+        "Google Docs",
+        "Google Sheets",
+        "Google Slides",
+        "connectors",
+        "ChatGPT",
+        "Claude",
+        "project knowledge",
+        "OAuth"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-workshop",
+        "faculty-institute"
+      ],
+      "source": "OpenAI Google Drive setup and Google app data controls; Anthropic Google Workspace connectors documentation reviewed December 8, 2026; documented toolkit retrieval of Summer AI Studio planning and role materials; illustrative writing workflow.",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples and public documentation links; no private documents or credentials redistributed"
+    },
+    {
+      "id": "canvas-api-mcp",
+      "title": "Connecting AI Tools to Canvas: APIs and MCP",
+      "category": "infrastructure",
+      "kind": "implementation-guide",
+      "status": "draft",
+      "locator": {
+        "path": "knowledge-library/topics/canvas-api-mcp.html"
+      },
+      "summary": "Understand how Canvas APIs and MCP servers connect AI tools to course content, and evaluate a safe read-first development workflow.",
+      "tags": [
+        "Canvas",
+        "API",
+        "REST",
+        "MCP",
+        "Canvas MCP",
+        "Vishal Sachdev",
+        "course review",
+        "authentication",
+        "FERPA",
+        "permissions"
+      ],
+      "tasks": [
+        "asynchronous-training",
+        "faculty-institute"
+      ],
+      "source": "Vishal Sachdev Canvas MCP repository README and Educator Guide, Instructure API documentation, MCP documentation, and public Illinois privacy/data governance guidance reviewed December 8, 2026. Illinois token request form and Answers KB 150325 linked by project guide, inaccessible without authorization; campus token procedure not independently verified. Proposed read-first workflow, not tested.",
+      "reviewed_on": null,
+      "rights": "Working draft; original examples and public documentation links; no private documents or credentials redistributed"
     }
   ]
 }
